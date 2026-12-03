@@ -3,6 +3,7 @@
     "id": "ja-a1-saudacoes",
     "language": "ja",
     "level": "iniciante",
+    "track": "essencial",
     "order": 1,
     "title": "Etiqueta e Cumprimentos em Tóquio",
     "scenario": "Saudações corteses ao entrar em lojas e conhecer pessoas",
@@ -16,6 +17,7 @@
         "promptPt": "Apresente-se com cortesia: 'Prazer em conhecer, muito obrigado pela atenção.'",
         "targetText": "はじめまして、よろしくお願いします",
         "reading": "Hajimemashite, yoroshiku onegaishimasu",
+        "meaningPt": "Muito prazer, conto com você.",
         "acceptedVariants": ["初めましてよろしくお願いします", "hajimemashite yoroshiku onegaishimasu"],
         "phoneticTip": "O 'u' em 'masu' é quase sussurrado no japonês natural (onegaishimas)."
       },
@@ -25,6 +27,7 @@
         "promptPt": "Monte a frase: 'Com licença, eu gostaria de pedir um chá verde.'",
         "targetText": "すみません、お茶をください",
         "reading": "Sumimasen, ocha o kudasai",
+        "meaningPt": "Com licença, um chá, por favor.",
         "tokens": ["すみません、", "お茶", "を", "ください", "ありがとう"],
         "phoneticTip": "A partícula を é escrita como 'wo', mas pronunciada simplesmente como 'o'."
       },
@@ -34,6 +37,7 @@
         "promptPt": "Ouça o atendente em Kyoto e escolha a resposta adequada.",
         "targetText": "いらっしゃいませ、何名様ですか",
         "reading": "Irasshaimase, nanmeisama desu ka?",
+        "meaningPt": "Bem-vindo! Quantas pessoas?",
         "phoneticTip": "'Nanmeisama' pergunta educadamente para quantas pessoas é a mesa.",
         "choices": [
           {
@@ -62,6 +66,7 @@
         "promptPt": "Agradeça educadamente pela ajuda.",
         "targetText": "ありがとうございます",
         "reading": "Arigatou gozaimasu",
+        "meaningPt": "Muito obrigado.",
         "acceptedVariants": ["arigatou gozaimasu", "arigato gozaimasu"],
         "phoneticTip": "Prolongue levemente o 'o' em 'arigatou' (a-ri-ga-tôo) para manter o ritmo certo."
       }
@@ -71,6 +76,7 @@
     "id": "ja-a1-izakaya",
     "language": "ja",
     "level": "iniciante",
+    "track": "viagem",
     "order": 2,
     "title": "Pedindo Ramen e Chá",
     "scenario": "Fazer pedidos em restaurantes e pedir a conta",
@@ -84,6 +90,7 @@
         "promptPt": "Diga: 'Um ramen e uma água, por favor.'",
         "targetText": "ラーメンと水をください",
         "reading": "Rāmen to mizu o kudasai",
+        "meaningPt": "Um ramen e uma água, por favor.",
         "acceptedVariants": ["ラーメンとみずをください", "ramen to mizu o kudasai"],
         "phoneticTip": "A vogal longa em 'Rāmen' dura dois tempos curtos ('raa-men')."
       },
@@ -93,6 +100,7 @@
         "promptPt": "Elogie a comida: 'Está muito delicioso!'",
         "targetText": "とてもおいしいです",
         "reading": "Totemo oishii desu",
+        "meaningPt": "Está muito gostoso.",
         "acceptedVariants": ["とても美味しいです", "totemo oishii desu"],
         "phoneticTip": "Mantenha os dois 'i' finais em 'oishii' audíveis antes de 'desu'."
       },
@@ -102,8 +110,38 @@
         "promptPt": "Monte a frase: 'A conta, por favor.'",
         "targetText": "お会計をお願いします",
         "reading": "Okaikei o onegaishimasu",
+        "meaningPt": "A conta, por favor.",
         "tokens": ["お会計", "を", "お願いします", "すみません"],
         "phoneticTip": "'Okaikei' é a forma polida padrão para pedir a conta em qualquer restaurante."
+      },
+      {
+        "id": "ja-a1-izakaya-x1",
+        "kind": "listen_choice",
+        "promptPt": "O atendente faz uma pergunta. Escolha a resposta.",
+        "targetText": "ご注文はお決まりですか",
+        "reading": "Gochūmon wa okimari desu ka?",
+        "meaningPt": "Já decidiu o pedido?",
+        "phoneticTip": "'注文' (chūmon) = pedido.",
+        "choices": [
+          {
+            "text": "はい、ラーメンを一つください。",
+            "reading": "Hai, rāmen o hitotsu kudasai.",
+            "meaningPt": "Sim, um ramen, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "駅はあちらです。",
+            "reading": "Eki wa achira desu.",
+            "meaningPt": "A estação é por ali.",
+            "isCorrect": false
+          },
+          {
+            "text": "おやすみなさい。",
+            "reading": "Oyasuminasai.",
+            "meaningPt": "Boa noite (ao dormir).",
+            "isCorrect": false
+          }
+        ]
       }
     ]
   },
@@ -111,6 +149,7 @@
     "id": "ja-a2-shinkansen",
     "language": "ja",
     "level": "basico",
+    "track": "viagem",
     "order": 3,
     "title": "Estação e Trem-Bala",
     "scenario": "Confirmar plataformas, horários e destinos",
@@ -124,6 +163,7 @@
         "promptPt": "Pergunte onde fica a plataforma do trem para Kyoto.",
         "targetText": "京都行きのホームはどこですか",
         "reading": "Kyōto-iki no hōmu wa doko desu ka",
+        "meaningPt": "Onde fica a plataforma para Kyoto?",
         "acceptedVariants": ["きょうといきのホームはどこですか", "kyoto iki no homu wa doko desu ka"],
         "phoneticTip": "Suba levemente a entonação na partícula 'ka' para sinalizar pergunta."
       },
@@ -133,8 +173,48 @@
         "promptPt": "Diga que você está estudando japonês todos os dias.",
         "targetText": "毎日日本語を勉強しています",
         "reading": "Mainichi nihongo o benkyou shite imasu",
+        "meaningPt": "Estudo japonês todos os dias.",
         "acceptedVariants": ["まいにちにほんごをべんきょうしています", "mainichi nihongo o benkyou shite imasu"],
         "phoneticTip": "O ritmo do japonês é silábico regular: evite acentuar forte demais uma única sílaba."
+      },
+      {
+        "id": "ja-a2-shinkansen-x1",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'A que horas é o próximo shinkansen?'",
+        "targetText": "次の新幹線は何時ですか",
+        "reading": "Tsugi no shinkansen wa nanji desu ka?",
+        "meaningPt": "A que horas é o próximo shinkansen?",
+        "tokens": ["次の", "新幹線は", "何時", "ですか", "どこ"],
+        "phoneticTip": "'次の' (tsugi no) = o próximo."
+      },
+      {
+        "id": "ja-a2-shinkansen-x2",
+        "kind": "listen_choice",
+        "promptPt": "Na bilheteria perguntam algo. Escolha a resposta.",
+        "targetText": "指定席と自由席、どちらにしますか",
+        "reading": "Shiteiseki to jiyūseki, dochira ni shimasu ka?",
+        "meaningPt": "Assento reservado ou livre, qual prefere?",
+        "phoneticTip": "'指定席' = assento reservado; '自由席' = assento livre.",
+        "choices": [
+          {
+            "text": "指定席でお願いします。",
+            "reading": "Shiteiseki de onegaishimasu.",
+            "meaningPt": "Reservado, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "二番線です。",
+            "reading": "Nibansen desu.",
+            "meaningPt": "É a plataforma 2.",
+            "isCorrect": false
+          },
+          {
+            "text": "東京から来ました。",
+            "reading": "Tōkyō kara kimashita.",
+            "meaningPt": "Vim de Tóquio.",
+            "isCorrect": false
+          }
+        ]
       }
     ]
   },
@@ -142,6 +222,7 @@
     "id": "ja-a1-konbini",
     "language": "ja",
     "level": "iniciante",
+    "track": "essencial",
     "order": 4,
     "title": "Compras na Konbini",
     "scenario": "Preços, sacola e formas de pagamento",
@@ -214,6 +295,7 @@
     "id": "ja-a1-apresentacao",
     "language": "ja",
     "level": "iniciante",
+    "track": "essencial",
     "order": 5,
     "title": "Apresentando-se",
     "scenario": "Nome, origem e profissão",
@@ -286,6 +368,7 @@
     "id": "ja-a2-direcoes",
     "language": "ja",
     "level": "basico",
+    "track": "viagem",
     "order": 6,
     "title": "Pedindo Direções",
     "scenario": "Encontrar a estação e entender o caminho",
@@ -358,6 +441,7 @@
     "id": "ja-a2-hotel",
     "language": "ja",
     "level": "basico",
+    "track": "viagem",
     "order": 7,
     "title": "Hotel e Ryokan",
     "scenario": "Check-in, horários e bagagem",
@@ -430,6 +514,7 @@
     "id": "ja-a2-rotina",
     "language": "ja",
     "level": "basico",
+    "track": "cotidiano",
     "order": 8,
     "title": "Rotina e Tempo",
     "scenario": "Horários, passado e conversa sobre o clima",
@@ -502,6 +587,7 @@
     "id": "ja-b1-opiniao",
     "language": "ja",
     "level": "intermediario",
+    "track": "conversa",
     "order": 9,
     "title": "Opiniões e Planos",
     "scenario": "Interesses, desejos e pedir para falarem devagar",
@@ -567,6 +653,751 @@
         "meaningPt": "Poderia falar um pouco mais devagar?",
         "acceptedVariants": ["mou sukoshi yukkuri hanashite moraemasu ka", "mo sukoshi yukkuri hanashite moraemasu ka"],
         "phoneticTip": "Frase salva-vidas em conversas reais."
+      }
+    ]
+  },
+  {
+    "id": "ja-es-hiragana1",
+    "language": "ja",
+    "level": "iniciante",
+    "track": "escrita",
+    "order": 10,
+    "title": "Hiragana: Vogais e K",
+    "scenario": "あいうえお e かきくけこ",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 38,
+    "exercises": [
+      {
+        "id": "ja-es-hiragana1-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "あ",
+        "reading": "a",
+        "meaningPt": "a (vogal)",
+        "phoneticTip": "あ tem um traço horizontal, um vertical e uma volta.",
+        "choices": [
+          {
+            "text": "あ",
+            "reading": "a",
+            "meaningPt": "som \"a\"",
+            "isCorrect": true
+          },
+          {
+            "text": "お",
+            "reading": "o",
+            "meaningPt": "som \"o\"",
+            "isCorrect": false
+          },
+          {
+            "text": "め",
+            "reading": "me",
+            "meaningPt": "som \"me\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana1-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "き",
+        "reading": "ki",
+        "meaningPt": "ki (sílaba)",
+        "phoneticTip": "き parece さ com um traço horizontal a mais.",
+        "choices": [
+          {
+            "text": "き",
+            "reading": "ki",
+            "meaningPt": "som \"ki\"",
+            "isCorrect": true
+          },
+          {
+            "text": "さ",
+            "reading": "sa",
+            "meaningPt": "som \"sa\"",
+            "isCorrect": false
+          },
+          {
+            "text": "ち",
+            "reading": "chi",
+            "meaningPt": "som \"chi\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana1-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "こ",
+        "reading": "ko",
+        "meaningPt": "ko (sílaba)",
+        "phoneticTip": "こ tem dois traços horizontais; い, dois verticais.",
+        "choices": [
+          {
+            "text": "こ",
+            "reading": "ko",
+            "meaningPt": "som \"ko\"",
+            "isCorrect": true
+          },
+          {
+            "text": "い",
+            "reading": "i",
+            "meaningPt": "som \"i\"",
+            "isCorrect": false
+          },
+          {
+            "text": "に",
+            "reading": "ni",
+            "meaningPt": "som \"ni\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana1-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'vermelho'",
+        "targetText": "あかい",
+        "reading": "akai",
+        "meaningPt": "vermelho",
+        "tokens": ["あ", "か", "い", "き"],
+        "phoneticTip": "Leia sílaba por sílaba: a-ka-i."
+      },
+      {
+        "id": "ja-es-hiragana1-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'casa'",
+        "targetText": "いえ",
+        "reading": "ie",
+        "meaningPt": "casa",
+        "acceptedVariants": ["ie", "家"],
+        "phoneticTip": "Leia em voz alta: i-e."
+      },
+      {
+        "id": "ja-es-hiragana1-6",
+        "kind": "speak",
+        "promptPt": "Diga: 'rosto'",
+        "targetText": "かお",
+        "reading": "kao",
+        "meaningPt": "rosto",
+        "acceptedVariants": ["kao", "顔"],
+        "phoneticTip": "ka-o: duas sílabas curtas."
+      }
+    ]
+  },
+  {
+    "id": "ja-es-hiragana2",
+    "language": "ja",
+    "level": "iniciante",
+    "track": "escrita",
+    "order": 11,
+    "title": "Hiragana: S, T, N",
+    "scenario": "さ た な: mais sílabas e as primeiras palavras",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 38,
+    "exercises": [
+      {
+        "id": "ja-es-hiragana2-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "す",
+        "reading": "su",
+        "meaningPt": "su (sílaba)",
+        "phoneticTip": "す tem uma voltinha no meio do traço vertical.",
+        "choices": [
+          {
+            "text": "す",
+            "reading": "su",
+            "meaningPt": "som \"su\"",
+            "isCorrect": true
+          },
+          {
+            "text": "む",
+            "reading": "mu",
+            "meaningPt": "som \"mu\"",
+            "isCorrect": false
+          },
+          {
+            "text": "あ",
+            "reading": "a",
+            "meaningPt": "som \"a\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana2-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "た",
+        "reading": "ta",
+        "meaningPt": "ta (sílaba)",
+        "phoneticTip": "た parece uma cruz com こ ao lado.",
+        "choices": [
+          {
+            "text": "た",
+            "reading": "ta",
+            "meaningPt": "som \"ta\"",
+            "isCorrect": true
+          },
+          {
+            "text": "に",
+            "reading": "ni",
+            "meaningPt": "som \"ni\"",
+            "isCorrect": false
+          },
+          {
+            "text": "な",
+            "reading": "na",
+            "meaningPt": "som \"na\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana2-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "ぬ",
+        "reading": "nu",
+        "meaningPt": "nu (sílaba)",
+        "phoneticTip": "ぬ termina com uma voltinha; め não.",
+        "choices": [
+          {
+            "text": "ぬ",
+            "reading": "nu",
+            "meaningPt": "som \"nu\"",
+            "isCorrect": true
+          },
+          {
+            "text": "め",
+            "reading": "me",
+            "meaningPt": "som \"me\"",
+            "isCorrect": false
+          },
+          {
+            "text": "の",
+            "reading": "no",
+            "meaningPt": "som \"no\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-hiragana2-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'peixe'",
+        "targetText": "さかな",
+        "reading": "sakana",
+        "meaningPt": "peixe",
+        "tokens": ["さ", "か", "な", "た"],
+        "phoneticTip": "sa-ka-na."
+      },
+      {
+        "id": "ja-es-hiragana2-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'verão'",
+        "targetText": "なつ",
+        "reading": "natsu",
+        "meaningPt": "verão",
+        "acceptedVariants": ["natsu", "夏"],
+        "phoneticTip": "つ (tsu) soa como em 'tsunami'."
+      },
+      {
+        "id": "ja-es-hiragana2-6",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'gato'",
+        "targetText": "ねこ",
+        "reading": "neko",
+        "meaningPt": "gato",
+        "tokens": ["ね", "こ", "れ"],
+        "phoneticTip": "ね (ne) e れ (re) são parecidos: ね termina com uma voltinha."
+      }
+    ]
+  },
+  {
+    "id": "ja-es-katakana",
+    "language": "ja",
+    "level": "iniciante",
+    "track": "escrita",
+    "order": 12,
+    "title": "Katakana: Palavras Estrangeiras",
+    "scenario": "O alfabeto das palavras importadas",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ja-es-katakana-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "コーヒー",
+        "reading": "kōhī",
+        "meaningPt": "café",
+        "phoneticTip": "O traço 'ー' alonga a vogal anterior.",
+        "choices": [
+          {
+            "text": "コーヒー",
+            "reading": "kōhī",
+            "meaningPt": "café",
+            "isCorrect": true
+          },
+          {
+            "text": "コーラ",
+            "reading": "kōra",
+            "meaningPt": "refrigerante de cola",
+            "isCorrect": false
+          },
+          {
+            "text": "ケーキ",
+            "reading": "kēki",
+            "meaningPt": "bolo",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-katakana-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "テレビ",
+        "reading": "terebi",
+        "meaningPt": "televisão",
+        "phoneticTip": "Os dois pontinhos (゛) transformam ヒ (hi) em ビ (bi).",
+        "choices": [
+          {
+            "text": "テレビ",
+            "reading": "terebi",
+            "meaningPt": "televisão",
+            "isCorrect": true
+          },
+          {
+            "text": "ホテル",
+            "reading": "hoteru",
+            "meaningPt": "hotel",
+            "isCorrect": false
+          },
+          {
+            "text": "タクシー",
+            "reading": "takushī",
+            "meaningPt": "táxi",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-katakana-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'pão'",
+        "targetText": "パン",
+        "reading": "pan",
+        "meaningPt": "pão",
+        "tokens": ["パ", "ン", "ソ"],
+        "phoneticTip": "パン veio do português \"pão\"! ン e ソ são parecidos: ン tem o traço de baixo mais deitado."
+      },
+      {
+        "id": "ja-es-katakana-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Brasil'",
+        "targetText": "ブラジル",
+        "reading": "Burajiru",
+        "meaningPt": "Brasil",
+        "tokens": ["ブ", "ラ", "ジ", "ル", "レ"],
+        "phoneticTip": "Bu-ra-ji-ru: o japonês coloca vogal depois de cada consoante."
+      },
+      {
+        "id": "ja-es-katakana-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'sorvete'",
+        "targetText": "アイスクリーム",
+        "reading": "aisukurīmu",
+        "meaningPt": "sorvete",
+        "acceptedVariants": ["aisukurimu", "アイスクリーム"],
+        "phoneticTip": "Ai-su-ku-rī-mu: \"ice cream\" à japonesa."
+      }
+    ]
+  },
+  {
+    "id": "ja-es-kanji",
+    "language": "ja",
+    "level": "basico",
+    "track": "escrita",
+    "order": 13,
+    "title": "Primeiros Kanji",
+    "scenario": "Números, dia, pessoa, montanha e rio",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ja-es-kanji-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "三",
+        "reading": "san",
+        "meaningPt": "três",
+        "phoneticTip": "一, 二, 三: um, dois e três traços.",
+        "choices": [
+          {
+            "text": "三",
+            "reading": "san",
+            "meaningPt": "três",
+            "isCorrect": true
+          },
+          {
+            "text": "二",
+            "reading": "ni",
+            "meaningPt": "dois",
+            "isCorrect": false
+          },
+          {
+            "text": "川",
+            "reading": "kawa",
+            "meaningPt": "rio",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-kanji-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "日本",
+        "reading": "Nihon",
+        "meaningPt": "Japão",
+        "phoneticTip": "日 = sol; 本 = origem. \"Origem do sol\".",
+        "choices": [
+          {
+            "text": "日本",
+            "reading": "Nihon",
+            "meaningPt": "Japão",
+            "isCorrect": true
+          },
+          {
+            "text": "中国",
+            "reading": "Chūgoku",
+            "meaningPt": "China",
+            "isCorrect": false
+          },
+          {
+            "text": "本日",
+            "reading": "honjitsu",
+            "meaningPt": "hoje (formal)",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-kanji-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "人",
+        "reading": "hito",
+        "meaningPt": "pessoa",
+        "phoneticTip": "人 parece uma pessoa andando.",
+        "choices": [
+          {
+            "text": "人",
+            "reading": "hito",
+            "meaningPt": "pessoa",
+            "isCorrect": true
+          },
+          {
+            "text": "入",
+            "reading": "hairu",
+            "meaningPt": "entrar",
+            "isCorrect": false
+          },
+          {
+            "text": "大",
+            "reading": "ōkii",
+            "meaningPt": "grande",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ja-es-kanji-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'domingo'",
+        "targetText": "日曜日",
+        "reading": "nichiyōbi",
+        "meaningPt": "domingo",
+        "tokens": ["日", "曜", "日", "月"],
+        "phoneticTip": "日 = sol/dia; 月 = lua/mês. 月曜日 é segunda-feira."
+      },
+      {
+        "id": "ja-es-kanji-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'montanha e rio'",
+        "targetText": "山と川",
+        "reading": "yama to kawa",
+        "meaningPt": "montanha e rio",
+        "acceptedVariants": ["yama to kawa", "やまとかわ"],
+        "phoneticTip": "山 parece três picos; 川, água correndo."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-trabalho",
+    "language": "ja",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 14,
+    "title": "Trabalho e Estudos",
+    "scenario": "Profissão, faculdade e expressões do escritório",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ja-a2-trabalho-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Sou funcionário(a) de empresa.'",
+        "targetText": "会社員です",
+        "reading": "Kaishain desu",
+        "meaningPt": "Sou funcionário(a) de empresa.",
+        "acceptedVariants": ["kaishain desu", "かいしゃいんです"],
+        "phoneticTip": "'会社' (kaisha) = empresa."
+      },
+      {
+        "id": "ja-a2-trabalho-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Estudo economia na universidade.'",
+        "targetText": "大学で経済を勉強しています",
+        "reading": "Daigaku de keizai o benkyō shite imasu",
+        "meaningPt": "Estudo economia na universidade.",
+        "tokens": ["大学で", "経済を", "勉強して", "います", "でした"],
+        "phoneticTip": "'で' indica onde a ação acontece."
+      },
+      {
+        "id": "ja-a2-trabalho-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta que faz sentido.",
+        "targetText": "何時に仕事が終わりますか",
+        "reading": "Nanji ni shigoto ga owarimasu ka?",
+        "meaningPt": "A que horas termina o trabalho?",
+        "phoneticTip": "'終わる' (owaru) = terminar.",
+        "choices": [
+          {
+            "text": "六時に終わります。",
+            "reading": "Rokuji ni owarimasu.",
+            "meaningPt": "Termino às seis.",
+            "isCorrect": true
+          },
+          {
+            "text": "電車で行きます。",
+            "reading": "Densha de ikimasu.",
+            "meaningPt": "Vou de trem.",
+            "isCorrect": false
+          },
+          {
+            "text": "月曜日です。",
+            "reading": "Getsuyōbi desu.",
+            "meaningPt": "É segunda-feira.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-trabalho-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Hoje estou um pouco ocupado(a).'",
+        "targetText": "今日は少し忙しいです",
+        "reading": "Kyō wa sukoshi isogashii desu",
+        "meaningPt": "Hoje estou um pouco ocupado(a).",
+        "acceptedVariants": ["kyou wa sukoshi isogashii desu", "kyo wa sukoshi isogashii desu"],
+        "phoneticTip": "'忙しい' (isogashii) = ocupado."
+      },
+      {
+        "id": "ja-a2-trabalho-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Bom trabalho (cumprimento entre colegas).'",
+        "targetText": "お疲れ様です",
+        "reading": "Otsukaresama desu",
+        "meaningPt": "Bom trabalho (cumprimento entre colegas).",
+        "acceptedVariants": ["otsukaresama desu", "おつかれさまです"],
+        "phoneticTip": "Usada o tempo todo no trabalho para reconhecer o esforço do outro."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-saude",
+    "language": "ja",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 15,
+    "title": "Saúde e Farmácia",
+    "scenario": "Sintomas, remédios e como tomar",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ja-a2-saude-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou com dor de cabeça.'",
+        "targetText": "頭が痛いです",
+        "reading": "Atama ga itai desu",
+        "meaningPt": "Estou com dor de cabeça.",
+        "acceptedVariants": ["atama ga itai desu", "あたまがいたいです"],
+        "phoneticTip": "Parte do corpo + が痛いです = \"dói ~\"."
+      },
+      {
+        "id": "ja-a2-saude-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Tem remédio para gripe?'",
+        "targetText": "風邪薬はありますか",
+        "reading": "Kazegusuri wa arimasu ka?",
+        "meaningPt": "Tem remédio para gripe?",
+        "tokens": ["風邪薬は", "あります", "か", "です"],
+        "phoneticTip": "'風邪' (kaze) = resfriado; '薬' (kusuri) = remédio."
+      },
+      {
+        "id": "ja-a2-saude-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o farmacêutico e escolha a orientação certa.",
+        "targetText": "一日三回、食後に飲んでください",
+        "reading": "Ichinichi sankai, shokugo ni nonde kudasai",
+        "meaningPt": "Tome três vezes ao dia, depois das refeições.",
+        "phoneticTip": "'食後' (shokugo) = depois da refeição.",
+        "choices": [
+          {
+            "text": "Três vezes ao dia, depois das refeições.",
+            "reading": "sankai · shokugo",
+            "meaningPt": "Orientação correta.",
+            "isCorrect": true
+          },
+          {
+            "text": "Uma vez, antes de dormir.",
+            "reading": "nemae ni ikkai",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Não tome com álcool.",
+            "reading": "osake to issho ni",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-saude-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou com febre.'",
+        "targetText": "熱があります",
+        "reading": "Netsu ga arimasu",
+        "meaningPt": "Estou com febre.",
+        "acceptedVariants": ["netsu ga arimasu", "ねつがあります"],
+        "phoneticTip": "'熱' (netsu) = febre."
+      },
+      {
+        "id": "ja-a2-saude-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Onde fica o hospital?'",
+        "targetText": "病院はどこですか",
+        "reading": "Byōin wa doko desu ka?",
+        "meaningPt": "Onde fica o hospital?",
+        "acceptedVariants": ["byouin wa doko desu ka", "byoin wa doko desu ka"],
+        "phoneticTip": "Cuidado: 病院 (byōin, hospital) × 美容院 (biyōin, salão de beleza)!"
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-fimdesemana",
+    "language": "ja",
+    "level": "basico",
+    "track": "conversa",
+    "order": 16,
+    "title": "Contando o Fim de Semana",
+    "scenario": "Passado educado e como foi",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ja-a2-fimdesemana-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'No fim de semana fui a Kyoto.'",
+        "targetText": "週末は京都に行きました",
+        "reading": "Shūmatsu wa Kyōto ni ikimashita",
+        "meaningPt": "No fim de semana fui a Kyoto.",
+        "acceptedVariants": ["shuumatsu wa kyouto ni ikimashita", "shumatsu wa kyoto ni ikimashita"],
+        "phoneticTip": "'〜ました' = passado educado."
+      },
+      {
+        "id": "ja-a2-fimdesemana-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Entrei no onsen com amigos.'",
+        "targetText": "友達と温泉に入りました",
+        "reading": "Tomodachi to onsen ni hairimashita",
+        "meaningPt": "Entrei no onsen com amigos.",
+        "tokens": ["友達と", "温泉に", "入りました", "行きます"],
+        "phoneticTip": "Onsen = fontes termais."
+      },
+      {
+        "id": "ja-a2-fimdesemana-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "週末はどうでしたか",
+        "reading": "Shūmatsu wa dō deshita ka?",
+        "meaningPt": "Como foi o fim de semana?",
+        "phoneticTip": "'どうでしたか' = como foi?",
+        "choices": [
+          {
+            "text": "とても楽しかったです。",
+            "reading": "Totemo tanoshikatta desu.",
+            "meaningPt": "Foi muito divertido.",
+            "isCorrect": true
+          },
+          {
+            "text": "来週の月曜日です。",
+            "reading": "Raishū no getsuyōbi desu.",
+            "meaningPt": "É na segunda que vem.",
+            "isCorrect": false
+          },
+          {
+            "text": "はい、学生です。",
+            "reading": "Hai, gakusei desu.",
+            "meaningPt": "Sim, sou estudante.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-fimdesemana-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Foi muito divertido.'",
+        "targetText": "とても楽しかったです",
+        "reading": "Totemo tanoshikatta desu",
+        "meaningPt": "Foi muito divertido.",
+        "acceptedVariants": ["totemo tanoshikatta desu"],
+        "phoneticTip": "Adjetivos com い no passado: 楽しい → 楽しかった."
+      },
+      {
+        "id": "ja-a2-fimdesemana-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Fiquei um pouco cansado(a).'",
+        "targetText": "ちょっと疲れました",
+        "reading": "Chotto tsukaremashita",
+        "meaningPt": "Fiquei um pouco cansado(a).",
+        "acceptedVariants": ["chotto tsukaremashita"],
+        "phoneticTip": "'ちょっと' = um pouco; muito usado para suavizar."
       }
     ]
   }

@@ -118,7 +118,7 @@ export function cardSeedsFromExercise(ex: ExerciseItem, language: LanguageCode):
     const correct = ex.choices?.find((c) => c.isCorrect);
     // Só vira cartão se a alternativa correta estiver escrita no idioma-alvo
     // (em francês e em alguns exercícios as alternativas são em português).
-    if (correct && language !== 'fr' && /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/.test(correct.text)) {
+    if (correct && correct.text !== ex.targetText && language !== 'fr' && /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/.test(correct.text)) {
       seeds.push({
         id: `${ex.id}-resp`,
         language,

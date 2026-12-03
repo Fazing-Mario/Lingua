@@ -21,6 +21,8 @@ import {
   ALL_LESSONS,
   getDialogsForLanguage,
   getLessonsForLanguage,
+  getTrack,
+  getTracksForLanguage,
 } from './data/curriculum';
 import {useOnlineStatus} from './hooks/useOnlineStatus';
 import {
@@ -32,7 +34,15 @@ import {
   syncOfflinePackToCache,
 } from './storage/progress';
 import {addCards, cardSeedsFromDialog, cardSeedsFromLesson, getDueCards, gradeCard} from './storage/review';
-import type {LanguageCode, LessonUnit, NavTab, ProficiencyLevel, ReviewGrade, UserProgress} from './types/language';
+import type {
+  LanguageCode,
+  LessonUnit,
+  NavTab,
+  ProficiencyLevel,
+  ReviewGrade,
+  TrackId,
+  UserProgress,
+} from './types/language';
 import {AIConversationStudio} from './ui/AIConversationStudio';
 import {DialogStudio} from './ui/DialogStudio';
 import {LessonPlayer} from './ui/LessonPlayer';
@@ -55,6 +65,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<NavTab>('trilha');
   const [activeLesson, setActiveLesson] = useState<LessonUnit | null>(null);
   const [lessonFilter, setLessonFilter] = useState<'all' | 'offline'>('all');
+  const [trackFilter, setTrackFilter] = useState<TrackId | 'all'>('all');
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [simulateOffline, setSimulateOffline] = useState(false);
   const [imageError, setImageError] = useState<Record<string, boolean>>({});
@@ -63,10 +74,21 @@ export default function App() {
 
   const isOfflineEffective = !isOnline || simulateOffline;
   const activeLang = LANGUAGES[progress.selectedLanguage];
-  const languageLessons = useMemo(
-    () => getLessonsForLanguage(progress.selectedLanguage),
+  const languageTracks = useMemo(
+    () => getTracksForLanguage(progress.selectedLanguage),
     [progress.selectedLanguage]
   );
+  // Ordem de estudo: nível (A1 → B1), depois trilha, depois a ordem da lição.
+  const languageLessons = useMemo(() => {
+    const levelRank: Record<ProficiencyLevel, number> = {iniciante: 0, basico: 1, intermediario: 2};
+    const trackRank = new Map(languageTracks.map((t, i) => [t.id, i]));
+    return [...getLessonsForLanguage(progress.selectedLanguage)].sort(
+      (a, b) =>
+        levelRank[a.level] - levelRank[b.level] ||
+        (trackRank.get(a.track) ?? 0) - (trackRank.get(b.track) ?? 0) ||
+        a.order - b.order
+    );
+  }, [progress.selectedLanguage, languageTracks]);
 
   // Persist user progress to localStorage whenever it changes
   useEffect(() => {
@@ -94,6 +116,7 @@ export default function App() {
 
   const handleSelectLanguage = (code: LanguageCode) => {
     setActiveLesson(null);
+    setTrackFilter('all');
     setProgress((prev) => ({...prev, selectedLanguage: code}));
   };
 
@@ -230,15 +253,17 @@ export default function App() {
   };
 
   const nextRecommendedLesson = useMemo(() => {
+    const inTrack =
+      trackFilter === 'all' ? languageLessons : languageLessons.filter((l) => l.track === trackFilter);
     const playable = isOfflineEffective
-      ? languageLessons.filter((l) => progress.offlinePackIds.includes(l.id))
-      : languageLessons;
+      ? inTrack.filter((l) => progress.offlinePackIds.includes(l.id))
+      : inTrack;
     return (
       playable.find((l) => !progress.completedLessonIds.includes(l.id)) ||
       playable[0] ||
       languageLessons[0]
     );
-  }, [languageLessons, progress.completedLessonIds, progress.offlinePackIds, isOfflineEffective]);
+  }, [languageLessons, trackFilter, progress.completedLessonIds, progress.offlinePackIds, isOfflineEffective]);
 
   const handleStartRecommended = () => {
     if (!nextRecommendedLesson) return;
@@ -254,11 +279,21 @@ export default function App() {
   };
 
   const visibleLessons = useMemo(() => {
-    if (lessonFilter === 'offline') {
-      return languageLessons.filter((l) => progress.offlinePackIds.includes(l.id));
-    }
-    return languageLessons;
-  }, [languageLessons, lessonFilter, progress.offlinePackIds]);
+    let list = languageLessons;
+    if (trackFilter !== 'all') list = list.filter((l) => l.track === trackFilter);
+    if (lessonFilter === 'offline') list = list.filter((l) => progress.offlinePackIds.includes(l.id));
+    return list;
+  }, [languageLessons, trackFilter, lessonFilter, progress.offlinePackIds]);
+
+  const trackProgress = useMemo(
+    () =>
+      languageTracks.map((track) => {
+        const lessons = languageLessons.filter((l) => l.track === track.id);
+        const done = lessons.filter((l) => progress.completedLessonIds.includes(l.id)).length;
+        return {track, total: lessons.length, done};
+      }),
+    [languageTracks, languageLessons, progress.completedLessonIds]
+  );
 
   const dailyPct = Math.min(100, Math.round((progress.dailyXp / progress.dailyGoalXp) * 100));
   const avgPronunciation = getAveragePronunciation(progress.pronunciationScores);
@@ -605,10 +640,12 @@ export default function App() {
                   <div className="flex flex-wrap items-center justify-between gap-4">
                     <div className="space-y-1">
                       <h2 className="text-xl md:text-2xl font-semibold text-[#141619]">
-                        Trilha interativa de {activeLang.name}
+                        Trilhas de {activeLang.name}
                       </h2>
                       <p className="text-xs text-[#64748B]">
-                        Sem cartões estáticos — cada lição combina fala guiada, montagem de frases e escuta contextual.
+                        {trackFilter === 'all'
+                          ? 'Escolha uma trilha temática ou siga todas na ordem sugerida (A1 → B1).'
+                          : getTrack(trackFilter).description}
                       </p>
                     </div>
 
@@ -622,7 +659,7 @@ export default function App() {
                             : 'text-[#64748B] hover:text-[#141619]'
                         }`}
                       >
-                        Todas ({languageLessons.length})
+                        Todas
                       </button>
                       <button
                         type="button"
@@ -638,10 +675,49 @@ export default function App() {
                     </div>
                   </div>
 
+                  <div
+                    role="group"
+                    aria-label="Escolher trilha"
+                    className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2"
+                  >
+                    {[
+                      {
+                        id: 'all' as const,
+                        title: 'Todas',
+                        done: trackProgress.reduce((n, t) => n + t.done, 0),
+                        total: languageLessons.length,
+                      },
+                      ...trackProgress.map((t) => ({id: t.track.id, title: t.track.title, done: t.done, total: t.total})),
+                    ].map((item) => {
+                      const selected = trackFilter === item.id;
+                      const pct = item.total ? Math.round((item.done / item.total) * 100) : 0;
+                      return (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() => setTrackFilter(item.id)}
+                          className={`rounded-xl border px-3 py-2.5 text-left transition-colors ${
+                            selected
+                              ? 'border-[#2563EB] bg-[#EFF6FF]'
+                              : 'border-[#E4E6EA] bg-white hover:border-[#2563EB]/50'
+                          }`}
+                        >
+                          <span className="block text-xs font-semibold text-[#141619] truncate">{item.title}</span>
+                          <span className="block font-mono text-[11px] tabular-nums text-[#64748B]">
+                            {item.done}/{item.total} lições
+                          </span>
+                          <span className="mt-1.5 block h-1 w-full overflow-hidden rounded-full bg-[#ECEEEB]">
+                            <span className="block h-full rounded-full bg-[#2563EB]" style={{width: `${pct}%`}} />
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
                   {visibleLessons.length === 0 ? (
                     <div className="rounded-2xl border border-[#E4E6EA] bg-white p-8 text-center space-y-3">
                       <p className="text-sm font-medium text-[#141619]">
-                        Nenhuma lição de {activeLang.name} salva offline ainda.
+                        Nenhuma lição {trackFilter === 'all' ? '' : `da trilha ${getTrack(trackFilter).title} `}de {activeLang.name} salva offline ainda.
                       </p>
                       <button
                         type="button"
@@ -666,7 +742,7 @@ export default function App() {
                             <div className="space-y-2">
                               <div className="flex items-center justify-between gap-2 text-xs text-[#64748B]">
                                 <span className="font-mono tabular-nums">
-                                  {String(lesson.order).padStart(2, '0')}. {LEVEL_LABELS[lesson.level].code} · {lesson.durationMin} min · +{lesson.xpReward} XP
+                                  {getTrack(lesson.track).title} · {LEVEL_LABELS[lesson.level].code} · {lesson.durationMin} min · +{lesson.xpReward} XP
                                 </span>
                                 {completed && (
                                   <span className="inline-flex items-center gap-1 font-medium text-[#059669]">

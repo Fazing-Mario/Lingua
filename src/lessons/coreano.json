@@ -3,6 +3,7 @@
     "id": "ko-a1-seul",
     "language": "ko",
     "level": "iniciante",
+    "track": "essencial",
     "order": 1,
     "title": "Chegada em Seul",
     "scenario": "Cumprimentos formais, agradecimentos e apresentações",
@@ -16,6 +17,7 @@
         "promptPt": "Cumprimente alguém e diga prazer em conhecer.",
         "targetText": "안녕하세요 만나서 반갑습니다",
         "reading": "Annyeonghaseyo, mannaseo bangapseumnida",
+        "meaningPt": "Olá, prazer em conhecer.",
         "acceptedVariants": ["annyeonghaseyo mannaseo bangapseumnida", "안녕하세요, 만나서 반갑습니다"],
         "phoneticTip": "Em '반갑습니다', o 'ㅂ' antes de 'ㄴ' soa como 'm': 'ban-gap-seum-ni-da'."
       },
@@ -25,6 +27,7 @@
         "promptPt": "Monte a frase: 'Um café americano gelado, por favor.'",
         "targetText": "아이스 아메리카노 한 잔 주세요",
         "reading": "Aiseu amerikano han jan juseyo",
+        "meaningPt": "Um americano gelado, por favor.",
         "tokens": ["아이스", "아메리카노", "한 잔", "주세요", "감사합니다"],
         "phoneticTip": "'한 잔' significa 'um copo/xícara' e vem logo antes de '주세요' (por favor, dê-me)."
       },
@@ -34,6 +37,7 @@
         "promptPt": "Ouça a pergunta na cafeteria em Hongdae e responda.",
         "targetText": "매장에서 드시고 가시나요",
         "reading": "Maejang-eseo deusigo gasinayo?",
+        "meaningPt": "Vai consumir aqui na loja?",
         "phoneticTip": "Pergunta padrão em cafeterias coreanas: 'Vai consumir aqui no local?'",
         "choices": [
           {
@@ -62,6 +66,7 @@
         "promptPt": "Agradeça educadamente: 'Muito obrigado.'",
         "targetText": "정말 감사합니다",
         "reading": "Jeongmal gamsahamnida",
+        "meaningPt": "Muito obrigado.",
         "acceptedVariants": ["jeongmal gamsahamnida", "감사합니다"],
         "phoneticTip": "'감사합니다' soa como 'gam-sa-ham-ni-da', com o final suave e estável."
       }
@@ -71,6 +76,7 @@
     "id": "ko-a2-mercado",
     "language": "ko",
     "level": "basico",
+    "track": "viagem",
     "order": 2,
     "title": "Mercado de Comida em Myeongdong",
     "scenario": "Perguntar preços, elogiar pratos e pedir recomendações",
@@ -84,6 +90,7 @@
         "promptPt": "Pergunte quanto custa este item.",
         "targetText": "이거 얼마예요",
         "reading": "Igeo eolmayeyo?",
+        "meaningPt": "Quanto custa isto?",
         "acceptedVariants": ["igeo eolmayeyo", "이것 얼마예요"],
         "phoneticTip": "O 'eo' (ㅓ) é uma vogal aberta parecida com 'ó' relaxado, sem arredondar os lábios."
       },
@@ -93,8 +100,48 @@
         "promptPt": "Diga que a comida coreana é muito gostosa.",
         "targetText": "한국 음식이 정말 맛있어요",
         "reading": "Hanguk eumsig-i jeongmal masisseoyo",
+        "meaningPt": "A comida coreana é muito gostosa.",
         "acceptedVariants": ["hanguk eumsigi jeongmal masisseoyo"],
         "phoneticTip": "Ligue as sílabas em '맛있어요' -> pronuncie 'ma-si-sseo-yo'."
+      },
+      {
+        "id": "ko-a2-mercado-x1",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Uma porção de tteokbokki, por favor.'",
+        "targetText": "떡볶이 일 인분 주세요",
+        "reading": "Tteokbokki il inbun juseyo",
+        "meaningPt": "Uma porção de tteokbokki, por favor.",
+        "tokens": ["떡볶이", "일", "인분", "주세요", "이"],
+        "phoneticTip": "'인분' (inbun) = porção."
+      },
+      {
+        "id": "ko-a2-mercado-x2",
+        "kind": "listen_choice",
+        "promptPt": "A vendedora faz uma pergunta. Escolha a resposta.",
+        "targetText": "포장해 드릴까요",
+        "reading": "Pojanghae deurilkkayo?",
+        "meaningPt": "Quer para viagem?",
+        "phoneticTip": "'포장' (pojang) = embalar, para viagem.",
+        "choices": [
+          {
+            "text": "네, 포장해 주세요.",
+            "reading": "Ne, pojanghae juseyo.",
+            "meaningPt": "Sim, para viagem, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "아니요, 안 매워요.",
+            "reading": "Aniyo, an maewoyo.",
+            "meaningPt": "Não, não é apimentado.",
+            "isCorrect": false
+          },
+          {
+            "text": "카드 있어요.",
+            "reading": "Kadeu isseoyo.",
+            "meaningPt": "Tenho cartão.",
+            "isCorrect": false
+          }
+        ]
       }
     ]
   },
@@ -102,6 +149,7 @@
     "id": "ko-a1-apresentacao",
     "language": "ko",
     "level": "iniciante",
+    "track": "essencial",
     "order": 3,
     "title": "Apresentações",
     "scenario": "Nome, nacionalidade e profissão",
@@ -174,6 +222,7 @@
     "id": "ko-a1-conveniencia",
     "language": "ko",
     "level": "iniciante",
+    "track": "essencial",
     "order": 4,
     "title": "Loja de Conveniência",
     "scenario": "Preços, sacola e pagamento",
@@ -246,6 +295,7 @@
     "id": "ko-a1-transporte",
     "language": "ko",
     "level": "iniciante",
+    "track": "viagem",
     "order": 5,
     "title": "Metrô e Táxi em Seul",
     "scenario": "Chegar ao destino e descer no lugar certo",
@@ -318,6 +368,7 @@
     "id": "ko-a2-restaurante",
     "language": "ko",
     "level": "basico",
+    "track": "viagem",
     "order": 6,
     "title": "Restaurante Coreano",
     "scenario": "Cardápio, pedido e nível de pimenta",
@@ -390,6 +441,7 @@
     "id": "ko-a2-rotina",
     "language": "ko",
     "level": "basico",
+    "track": "cotidiano",
     "order": 7,
     "title": "Rotina e Fim de Semana",
     "scenario": "Horários, passado e o tempo",
@@ -462,6 +514,7 @@
     "id": "ko-a2-compras",
     "language": "ko",
     "level": "basico",
+    "track": "cotidiano",
     "order": 8,
     "title": "Compras de Roupas",
     "scenario": "Provar, pedir tamanho e negociar",
@@ -534,6 +587,7 @@
     "id": "ko-b1-opiniao",
     "language": "ko",
     "level": "intermediario",
+    "track": "conversa",
     "order": 9,
     "title": "Planos e Opiniões",
     "scenario": "Interesses, desejos e pedir calma na conversa",
@@ -599,6 +653,710 @@
         "meaningPt": "Poderia falar mais devagar, por favor?",
         "acceptedVariants": ["cheoncheonhi malsseumhae jusigesseoyo", "천천히 말해 주세요"],
         "phoneticTip": "Forma bem educada, ideal com desconhecidos."
+      }
+    ]
+  },
+  {
+    "id": "ko-es-vogais",
+    "language": "ko",
+    "level": "iniciante",
+    "track": "escrita",
+    "order": 10,
+    "title": "Hangul: Vogais Básicas",
+    "scenario": "ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ko-es-vogais-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "아",
+        "reading": "a",
+        "meaningPt": "a (vogal)",
+        "phoneticTip": "ㅏ: traço para a direita = 'a'; ㅓ: para a esquerda = 'eo' (ó aberto).",
+        "choices": [
+          {
+            "text": "아",
+            "reading": "a",
+            "meaningPt": "som \"a\"",
+            "isCorrect": true
+          },
+          {
+            "text": "어",
+            "reading": "eo",
+            "meaningPt": "som \"ó\"",
+            "isCorrect": false
+          },
+          {
+            "text": "오",
+            "reading": "o",
+            "meaningPt": "som \"o\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-vogais-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "우",
+        "reading": "u",
+        "meaningPt": "u (vogal)",
+        "phoneticTip": "ㅜ: traço para baixo = 'u'; ㅗ: para cima = 'o'.",
+        "choices": [
+          {
+            "text": "우",
+            "reading": "u",
+            "meaningPt": "som \"u\"",
+            "isCorrect": true
+          },
+          {
+            "text": "오",
+            "reading": "o",
+            "meaningPt": "som \"o\"",
+            "isCorrect": false
+          },
+          {
+            "text": "으",
+            "reading": "eu",
+            "meaningPt": "som \"ɯ\" (u sem arredondar)",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-vogais-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "이",
+        "reading": "i",
+        "meaningPt": "i (vogal)",
+        "phoneticTip": "ㅣ é só um traço vertical: 'i'.",
+        "choices": [
+          {
+            "text": "이",
+            "reading": "i",
+            "meaningPt": "som \"i\"",
+            "isCorrect": true
+          },
+          {
+            "text": "의",
+            "reading": "ui",
+            "meaningPt": "som \"ui\"",
+            "isCorrect": false
+          },
+          {
+            "text": "애",
+            "reading": "ae",
+            "meaningPt": "som \"é\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-vogais-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'criança'",
+        "targetText": "아이",
+        "reading": "ai",
+        "meaningPt": "criança",
+        "tokens": ["아", "이", "오"],
+        "phoneticTip": "O ㅇ no início da sílaba é mudo: só ocupa o lugar da consoante."
+      },
+      {
+        "id": "ko-es-vogais-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'pepino'",
+        "targetText": "오이",
+        "reading": "oi",
+        "meaningPt": "pepino",
+        "acceptedVariants": ["oi"],
+        "phoneticTip": "o + i: 오이."
+      }
+    ]
+  },
+  {
+    "id": "ko-es-consoantes",
+    "language": "ko",
+    "level": "iniciante",
+    "track": "escrita",
+    "order": 11,
+    "title": "Hangul: Consoantes Básicas",
+    "scenario": "ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 38,
+    "exercises": [
+      {
+        "id": "ko-es-consoantes-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "나",
+        "reading": "na",
+        "meaningPt": "na (sílaba)",
+        "phoneticTip": "ㄴ (n) tem forma de \"L\".",
+        "choices": [
+          {
+            "text": "나",
+            "reading": "na",
+            "meaningPt": "som \"na\"",
+            "isCorrect": true
+          },
+          {
+            "text": "다",
+            "reading": "da",
+            "meaningPt": "som \"da\"",
+            "isCorrect": false
+          },
+          {
+            "text": "라",
+            "reading": "ra",
+            "meaningPt": "som \"ra\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-consoantes-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "마",
+        "reading": "ma",
+        "meaningPt": "ma (sílaba)",
+        "phoneticTip": "ㅁ (m) é um quadrado, como uma boca fechada.",
+        "choices": [
+          {
+            "text": "마",
+            "reading": "ma",
+            "meaningPt": "som \"ma\"",
+            "isCorrect": true
+          },
+          {
+            "text": "바",
+            "reading": "ba",
+            "meaningPt": "som \"ba\"",
+            "isCorrect": false
+          },
+          {
+            "text": "사",
+            "reading": "sa",
+            "meaningPt": "som \"sa\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-consoantes-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "고",
+        "reading": "go",
+        "meaningPt": "go (sílaba)",
+        "phoneticTip": "ㄱ (g/k) tem forma de \"7\".",
+        "choices": [
+          {
+            "text": "고",
+            "reading": "go",
+            "meaningPt": "som \"go\"",
+            "isCorrect": true
+          },
+          {
+            "text": "노",
+            "reading": "no",
+            "meaningPt": "som \"no\"",
+            "isCorrect": false
+          },
+          {
+            "text": "소",
+            "reading": "so",
+            "meaningPt": "som \"so\"",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-consoantes-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'árvore'",
+        "targetText": "나무",
+        "reading": "namu",
+        "meaningPt": "árvore",
+        "tokens": ["나", "무", "마"],
+        "phoneticTip": "na-mu."
+      },
+      {
+        "id": "ko-es-consoantes-5",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'mar'",
+        "targetText": "바다",
+        "reading": "bada",
+        "meaningPt": "mar",
+        "tokens": ["바", "다", "파"],
+        "phoneticTip": "ㅂ (b) e ㅍ (p aspirado) são parecidos."
+      },
+      {
+        "id": "ko-es-consoantes-6",
+        "kind": "speak",
+        "promptPt": "Diga: 'cantor(a)'",
+        "targetText": "가수",
+        "reading": "gasu",
+        "meaningPt": "cantor(a)",
+        "acceptedVariants": ["gasu"],
+        "phoneticTip": "ㄱ no início soa entre 'g' e 'k'."
+      }
+    ]
+  },
+  {
+    "id": "ko-es-palavras",
+    "language": "ko",
+    "level": "basico",
+    "track": "escrita",
+    "order": 12,
+    "title": "Hangul: Lendo Palavras",
+    "scenario": "Sílabas com consoante final (batchim)",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 38,
+    "exercises": [
+      {
+        "id": "ko-es-palavras-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "한국",
+        "reading": "Hanguk",
+        "meaningPt": "Coreia",
+        "phoneticTip": "Batchim: a consoante embaixo fecha a sílaba (한 = ㅎ+ㅏ+ㄴ).",
+        "choices": [
+          {
+            "text": "한국",
+            "reading": "Hanguk",
+            "meaningPt": "Coreia",
+            "isCorrect": true
+          },
+          {
+            "text": "중국",
+            "reading": "Jungguk",
+            "meaningPt": "China",
+            "isCorrect": false
+          },
+          {
+            "text": "미국",
+            "reading": "Miguk",
+            "meaningPt": "Estados Unidos",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-palavras-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o som e escolha a escrita correta.",
+        "targetText": "사랑",
+        "reading": "sarang",
+        "meaningPt": "amor",
+        "phoneticTip": "ㅇ embaixo da sílaba soa \"ng\".",
+        "choices": [
+          {
+            "text": "사랑",
+            "reading": "sarang",
+            "meaningPt": "amor",
+            "isCorrect": true
+          },
+          {
+            "text": "사람",
+            "reading": "saram",
+            "meaningPt": "pessoa",
+            "isCorrect": false
+          },
+          {
+            "text": "가방",
+            "reading": "gabang",
+            "meaningPt": "bolsa",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "ko-es-palavras-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'escola'",
+        "targetText": "학교",
+        "reading": "hakgyo",
+        "meaningPt": "escola",
+        "tokens": ["학", "교", "국"],
+        "phoneticTip": "학 = ㅎ + ㅏ + ㄱ."
+      },
+      {
+        "id": "ko-es-palavras-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'kimchi'",
+        "targetText": "김치",
+        "reading": "gimchi",
+        "meaningPt": "kimchi",
+        "tokens": ["김", "치", "지"],
+        "phoneticTip": "ㅊ (ch) é como ㅈ (j) com um tracinho em cima: aspirado."
+      },
+      {
+        "id": "ko-es-palavras-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'café'",
+        "targetText": "커피",
+        "reading": "keopi",
+        "meaningPt": "café",
+        "acceptedVariants": ["keopi"],
+        "phoneticTip": "ㅋ e ㅍ são aspirados: solte um pouco de ar."
+      },
+      {
+        "id": "ko-es-palavras-6",
+        "kind": "speak",
+        "promptPt": "Diga: 'água'",
+        "targetText": "물",
+        "reading": "mul",
+        "meaningPt": "água",
+        "acceptedVariants": ["mul"],
+        "phoneticTip": "ㄹ no final da sílaba soa como 'l'."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-trabalho",
+    "language": "ko",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 13,
+    "title": "Trabalho e Estudos",
+    "scenario": "Profissão, faculdade e expressões do escritório",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ko-a2-trabalho-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu trabalho numa empresa.'",
+        "targetText": "저는 회사에 다녀요",
+        "reading": "Jeoneun hoesae danyeoyo",
+        "meaningPt": "Eu trabalho numa empresa.",
+        "acceptedVariants": ["jeoneun hoesae danyeoyo"],
+        "phoneticTip": "'회사에 다니다' = trabalhar numa empresa (literalmente, frequentar)."
+      },
+      {
+        "id": "ko-a2-trabalho-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Estudo economia na universidade.'",
+        "targetText": "대학교에서 경제를 공부해요",
+        "reading": "Daehakgyoeseo gyeongjereul gongbuhaeyo",
+        "meaningPt": "Estudo economia na universidade.",
+        "tokens": ["대학교에서", "경제를", "공부해요", "가요"],
+        "phoneticTip": "'에서' marca o lugar da ação."
+      },
+      {
+        "id": "ko-a2-trabalho-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta que faz sentido.",
+        "targetText": "몇 시에 퇴근해요",
+        "reading": "Myeot sie toegeunhaeyo?",
+        "meaningPt": "A que horas você sai do trabalho?",
+        "phoneticTip": "'퇴근' (toegeun) = sair do trabalho.",
+        "choices": [
+          {
+            "text": "여섯 시에 퇴근해요.",
+            "reading": "Yeoseot sie toegeunhaeyo.",
+            "meaningPt": "Saio às seis.",
+            "isCorrect": true
+          },
+          {
+            "text": "버스로 가요.",
+            "reading": "Beoseuro gayo.",
+            "meaningPt": "Vou de ônibus.",
+            "isCorrect": false
+          },
+          {
+            "text": "월요일이에요.",
+            "reading": "Woryoirieyo.",
+            "meaningPt": "É segunda-feira.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-trabalho-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Hoje estou meio ocupado(a).'",
+        "targetText": "오늘 좀 바빠요",
+        "reading": "Oneul jom bappayo",
+        "meaningPt": "Hoje estou meio ocupado(a).",
+        "acceptedVariants": ["oneul jom bappayo"],
+        "phoneticTip": "'바빠요' tem ㅃ tenso: 'ba-ppa-yo'."
+      },
+      {
+        "id": "ko-a2-trabalho-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Bom trabalho (obrigado pelo esforço).'",
+        "targetText": "수고하셨습니다",
+        "reading": "Sugohasyeotseumnida",
+        "meaningPt": "Bom trabalho (obrigado pelo esforço).",
+        "acceptedVariants": ["sugohasyeotseumnida", "수고하셨어요"],
+        "phoneticTip": "Dito aos colegas ao fim do expediente."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-saude",
+    "language": "ko",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 14,
+    "title": "Saúde e Farmácia",
+    "scenario": "Sintomas, remédios e como tomar",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ko-a2-saude-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou com dor de cabeça.'",
+        "targetText": "머리가 아파요",
+        "reading": "Meoriga apayo",
+        "meaningPt": "Estou com dor de cabeça.",
+        "acceptedVariants": ["meoriga apayo"],
+        "phoneticTip": "Parte do corpo + 이/가 아파요 = \"dói ~\"."
+      },
+      {
+        "id": "ko-a2-saude-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Tem remédio para gripe?'",
+        "targetText": "감기약 있어요",
+        "reading": "Gamgiyak isseoyo?",
+        "meaningPt": "Tem remédio para gripe?",
+        "tokens": ["감기약", "있어요", "없어요"],
+        "phoneticTip": "'감기' = gripe/resfriado; '약' = remédio."
+      },
+      {
+        "id": "ko-a2-saude-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o farmacêutico e escolha a orientação certa.",
+        "targetText": "하루에 세 번 식후에 드세요",
+        "reading": "Harue se beon sikhue deuseyo",
+        "meaningPt": "Tome três vezes ao dia, depois das refeições.",
+        "phoneticTip": "'식후' (sikhu) = depois da refeição.",
+        "choices": [
+          {
+            "text": "Três vezes ao dia, depois das refeições.",
+            "reading": "se beon · sikhu",
+            "meaningPt": "Orientação correta.",
+            "isCorrect": true
+          },
+          {
+            "text": "Uma vez, antes de dormir.",
+            "reading": "jagi jeone",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Só quando tiver dor.",
+            "reading": "apeul ttaeman",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-saude-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou com febre.'",
+        "targetText": "열이 나요",
+        "reading": "Yeori nayo",
+        "meaningPt": "Estou com febre.",
+        "acceptedVariants": ["yeori nayo"],
+        "phoneticTip": "'열' (yeol) = febre."
+      },
+      {
+        "id": "ko-a2-saude-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Onde fica o hospital?'",
+        "targetText": "병원이 어디에 있어요",
+        "reading": "Byeongwoni eodie isseoyo?",
+        "meaningPt": "Onde fica o hospital?",
+        "acceptedVariants": ["byeongwoni eodie isseoyo"],
+        "phoneticTip": "'병원' = hospital/clínica; '약국' = farmácia."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-fimdesemana",
+    "language": "ko",
+    "level": "basico",
+    "track": "conversa",
+    "order": 15,
+    "title": "Contando o Fim de Semana",
+    "scenario": "Passado e como foi",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ko-a2-fimdesemana-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'No fim de semana fui a Busan.'",
+        "targetText": "주말에 부산에 갔어요",
+        "reading": "Jumare Busane gasseoyo",
+        "meaningPt": "No fim de semana fui a Busan.",
+        "acceptedVariants": ["jumare busane gasseoyo"],
+        "phoneticTip": "'갔어요' é o passado de '가요' (ir)."
+      },
+      {
+        "id": "ko-a2-fimdesemana-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Me diverti na praia com um amigo.'",
+        "targetText": "친구하고 바다에서 놀았어요",
+        "reading": "Chinguhago badaeseo norasseoyo",
+        "meaningPt": "Me diverti na praia com um amigo.",
+        "tokens": ["친구하고", "바다에서", "놀았어요", "가요"],
+        "phoneticTip": "'하고' = com (companhia)."
+      },
+      {
+        "id": "ko-a2-fimdesemana-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "주말 잘 보냈어요",
+        "reading": "Jumal jal bonaesseoyo?",
+        "meaningPt": "Passou bem o fim de semana?",
+        "phoneticTip": "'보내다' = passar (o tempo).",
+        "choices": [
+          {
+            "text": "네, 정말 재미있었어요.",
+            "reading": "Ne, jeongmal jaemiisseosseoyo.",
+            "meaningPt": "Sim, foi muito divertido.",
+            "isCorrect": true
+          },
+          {
+            "text": "다음 주 월요일이에요.",
+            "reading": "Daeum ju woryoirieyo.",
+            "meaningPt": "É na segunda que vem.",
+            "isCorrect": false
+          },
+          {
+            "text": "학생이에요.",
+            "reading": "Haksaengieyo.",
+            "meaningPt": "Sou estudante.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-fimdesemana-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Foi muito divertido.'",
+        "targetText": "정말 재미있었어요",
+        "reading": "Jeongmal jaemiisseosseoyo",
+        "meaningPt": "Foi muito divertido.",
+        "acceptedVariants": ["jeongmal jaemiisseosseoyo"],
+        "phoneticTip": "'재미있다' = ser divertido; passado: 재미있었어요."
+      },
+      {
+        "id": "ko-a2-fimdesemana-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Fiquei um pouco cansado(a).'",
+        "targetText": "좀 피곤했어요",
+        "reading": "Jom pigonhaesseoyo",
+        "meaningPt": "Fiquei um pouco cansado(a).",
+        "acceptedVariants": ["jom pigonhaesseoyo"],
+        "phoneticTip": "'피곤하다' = estar cansado."
+      }
+    ]
+  },
+  {
+    "id": "ko-b1-debate",
+    "language": "ko",
+    "level": "intermediario",
+    "track": "conversa",
+    "order": 16,
+    "title": "Concordar e Discordar",
+    "scenario": "Opinar com educação",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "ko-b1-debate-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu também penso assim.'",
+        "targetText": "저도 그렇게 생각해요",
+        "reading": "Jeodo geureoke saenggakhaeyo",
+        "meaningPt": "Eu também penso assim.",
+        "acceptedVariants": ["jeodo geureoke saenggakhaeyo"],
+        "phoneticTip": "'저도' = eu também."
+      },
+      {
+        "id": "ko-b1-debate-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a resposta e escolha o sentido.",
+        "targetText": "글쎄요, 잘 모르겠어요",
+        "reading": "Geulsseyo, jal moreugesseoyo",
+        "meaningPt": "Hmm, não sei bem.",
+        "phoneticTip": "'글쎄요' mostra hesitação, como 'hmm…'.",
+        "choices": [
+          {
+            "text": "Hmm, não sei bem.",
+            "reading": "geulsseyo",
+            "meaningPt": "Sentido correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Concordo totalmente.",
+            "reading": "jeongmal majayo",
+            "meaningPt": "É o contrário.",
+            "isCorrect": false
+          },
+          {
+            "text": "Já decidi.",
+            "reading": "gyeoljeonghaesseoyo",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-b1-debate-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Tem pontos bons, mas também tem desvantagens.'",
+        "targetText": "좋은 점도 있지만 단점도 있어요",
+        "reading": "Joeun jeomdo itjiman danjeomdo isseoyo",
+        "meaningPt": "Tem pontos bons, mas também tem desvantagens.",
+        "tokens": ["좋은", "점도", "있지만", "단점도", "있어요", "없어요"],
+        "phoneticTip": "'~지만' = mas, porém."
+      },
+      {
+        "id": "ko-b1-debate-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Minha opinião é um pouco diferente.'",
+        "targetText": "제 생각은 조금 달라요",
+        "reading": "Je saenggageun jogeum dallayo",
+        "meaningPt": "Minha opinião é um pouco diferente.",
+        "acceptedVariants": ["je saenggageun jogeum dallayo"],
+        "phoneticTip": "Forma educada de discordar."
+      },
+      {
+        "id": "ko-b1-debate-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'No fim, é uma questão de escolha.'",
+        "targetText": "결국 선택의 문제예요",
+        "reading": "Gyeolguk seontaegui munjeyeyo",
+        "meaningPt": "No fim, é uma questão de escolha.",
+        "acceptedVariants": ["gyeolguk seontaegui munjeyeyo"],
+        "phoneticTip": "'결국' = no fim das contas."
       }
     ]
   }

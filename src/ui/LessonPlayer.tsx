@@ -559,7 +559,9 @@ export function LessonPlayer({
                       <div className="flex items-start justify-between gap-3">
                         <div className="space-y-1">
                           <p className="text-base font-medium text-[#141619]">{choice.text}</p>
-                          <p className="font-mono text-xs text-[#64748B]">{choice.reading}</p>
+                          {(!currentExercise.hideChoiceReading || isSelected || stepCompleted) && (
+                            <p className="font-mono text-xs text-[#64748B]">{choice.reading}</p>
+                          )}
                           {isSelected && (
                             <p
                               className={`text-xs font-medium pt-1 ${
@@ -621,7 +623,11 @@ export function LessonPlayer({
 
           <div className="border-t border-[#E4E6EA] pt-4 space-y-2">
             <p className="text-xs font-semibold text-[#141619]">Guia de pronúncia</p>
-            <p className="text-sm text-[#475569] leading-relaxed">{currentExercise.phoneticTip}</p>
+            <p className="text-sm text-[#475569] leading-relaxed">
+              {currentExercise.hideChoiceReading && !stepCompleted && selectedChoiceIdx === null
+                ? 'A dica aparece depois que você responder.'
+                : currentExercise.phoneticTip}
+            </p>
           </div>
 
           <div className="border-t border-[#E4E6EA] pt-4 space-y-2">

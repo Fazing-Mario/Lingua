@@ -20,6 +20,14 @@ export interface LanguageMeta {
   accentHex: string;
 }
 
+export type TrackId = 'essencial' | 'viagem' | 'cotidiano' | 'conversa' | 'escrita' | 'pronuncia';
+
+export interface TrackMeta {
+  id: TrackId;
+  title: string;
+  description: string;
+}
+
 export type ExerciseKind = 'speak' | 'build' | 'listen_choice';
 
 export interface ExerciseItem {
@@ -30,6 +38,8 @@ export interface ExerciseItem {
   reading: string;
   /** Significado da frase em português, usado nos cartões de revisão. */
   meaningPt?: string;
+  /** Esconde a leitura (romaji, pinyin…) das alternativas até responder. */
+  hideChoiceReading?: boolean;
   acceptedVariants?: string[];
   phoneticTip: string;
   tokens?: string[];
@@ -45,6 +55,7 @@ export interface LessonUnit {
   id: string;
   language: LanguageCode;
   level: ProficiencyLevel;
+  track: TrackId;
   order: number;
   title: string;
   scenario: string;

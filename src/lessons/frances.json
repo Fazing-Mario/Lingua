@@ -3,6 +3,7 @@
     "id": "fr-a1-cafe",
     "language": "fr",
     "level": "iniciante",
+    "track": "essencial",
     "order": 1,
     "title": "Primeiro Café em Paris",
     "scenario": "Cumprimentos e pedidos educados na boulangerie",
@@ -16,6 +17,7 @@
         "promptPt": "Cumprimente o atendente e peça um café expresso, por favor.",
         "targetText": "Bonjour, un café s'il vous plaît",
         "reading": "bôn-jur, ãn ca-fê sil vu plé",
+        "meaningPt": "Bom dia, um café, por favor.",
         "acceptedVariants": ["Bonjour un cafe s'il vous plait", "Bonjour un café s'il vous plaît"],
         "phoneticTip": "O 'r' em 'bonjour' nasce suave na garganta e o 't' final de 'plaît' não é pronunciado."
       },
@@ -25,6 +27,7 @@
         "promptPt": "Monte a frase: 'Eu gostaria de um croissant, por favor.'",
         "targetText": "Je voudrais un croissant s'il vous plaît",
         "reading": "jê vu-dré ãn croa-ssãn sil vu plé",
+        "meaningPt": "Eu gostaria de um croissant, por favor.",
         "tokens": ["Je", "voudrais", "un", "croissant", "s'il vous plaît", "merci"],
         "phoneticTip": "Em 'voudrais', a terminação '-ais' soa aberta como 'é', sem pronunciar o 's'."
       },
@@ -34,6 +37,7 @@
         "promptPt": "Ouça a frase do garçom e escolha a resposta mais natural.",
         "targetText": "Vous prenez autre chose ?",
         "reading": "vu prê-nê ô-trê chô-ze?",
+        "meaningPt": "Deseja mais alguma coisa?",
         "phoneticTip": "A pergunta sobe suavemente a entonação na última sílaba ('chose').",
         "choices": [
           {
@@ -62,6 +66,7 @@
         "promptPt": "Agradeça e deseje um bom dia ao sair do café.",
         "targetText": "Merci beaucoup, bonne journée",
         "reading": "mer-ci bô-cu, bôn jur-nê",
+        "meaningPt": "Muito obrigado, tenha um bom dia.",
         "acceptedVariants": ["Merci beaucoup bonne journee"],
         "phoneticTip": "'Eau' em 'beaucoup' sempre soa como 'ô' fechado; o 'p' final é mudo."
       }
@@ -71,6 +76,7 @@
     "id": "fr-a1-apresentacao",
     "language": "fr",
     "level": "iniciante",
+    "track": "essencial",
     "order": 2,
     "title": "Apresentações com Naturalidade",
     "scenario": "Dizer quem você é, de onde vem e perguntar sobre a outra pessoa",
@@ -84,6 +90,7 @@
         "promptPt": "Diga que você vem do Brasil e está aprendendo francês.",
         "targetText": "Je viens du Brésil et j'apprends le français",
         "reading": "jê vi-ãn du brê-zil ê ja-prãn lê frãn-cé",
+        "meaningPt": "Eu venho do Brasil e estou aprendendo francês.",
         "acceptedVariants": ["Je viens du Bresil et j'apprends le francais"],
         "phoneticTip": "Faça a ligação natural em 'j'apprends' e não pronuncie o 'ds' final."
       },
@@ -93,6 +100,7 @@
         "promptPt": "Monte a frase: 'Prazer em conhecer você, tudo bem?'",
         "targetText": "Enchanté de vous rencontrer, comment allez-vous",
         "reading": "ãn-chãn-tê dê vu rãn-côn-trê, co-mãn ta-lê vu",
+        "meaningPt": "Prazer em conhecê-lo, como vai?",
         "tokens": ["Enchanté", "de", "vous", "rencontrer,", "comment", "allez-vous", "bonsoir"],
         "phoneticTip": "Faça a liaison em 'comment allez-vous': o 't' liga com 'allez' (co-mãn ta-lê-vu)."
       },
@@ -102,8 +110,38 @@
         "promptPt": "Peça educadamente para a pessoa falar um pouco mais devagar.",
         "targetText": "Pouvez-vous parler plus lentement",
         "reading": "pu-vê vu par-lê plu lãn-tê-mãn",
+        "meaningPt": "O senhor pode falar mais devagar?",
         "acceptedVariants": ["Pouvez vous parler plus lentement"],
         "phoneticTip": "O 'ou' em 'pouvez' soa como 'u' em português; o 'u' de 'plus' exige lábios arredondados."
+      },
+      {
+        "id": "fr-a1-apresentacao-x1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "Comment vous appelez-vous",
+        "reading": "co-mãn vu za-plê vu",
+        "meaningPt": "Como o senhor se chama?",
+        "phoneticTip": "'vous appelez' tem ligação: 'vu-za-plê'.",
+        "choices": [
+          {
+            "text": "Je m'appelle Maria.",
+            "reading": "jê ma-pél Maria",
+            "meaningPt": "Eu me chamo Maria.",
+            "isCorrect": true
+          },
+          {
+            "text": "J'ai vingt ans.",
+            "reading": "jé vẽn tãn",
+            "meaningPt": "Tenho vinte anos.",
+            "isCorrect": false
+          },
+          {
+            "text": "J'habite à Lyon.",
+            "reading": "ja-bit a liõn",
+            "meaningPt": "Moro em Lyon.",
+            "isCorrect": false
+          }
+        ]
       }
     ]
   },
@@ -111,6 +149,7 @@
     "id": "fr-a2-metro",
     "language": "fr",
     "level": "basico",
+    "track": "viagem",
     "order": 3,
     "title": "Metrô e Direções em Lyon",
     "scenario": "Comprar bilhetes, perguntar baldeações e localizar ruas",
@@ -124,6 +163,7 @@
         "promptPt": "Pergunte com licença onde fica a estação de metrô mais próxima.",
         "targetText": "Excusez-moi, où est la station de métro",
         "reading": "eks-cu-zê moá, u é la sta-ci-ôn dê mê-trô",
+        "meaningPt": "Com licença, onde fica a estação de metrô?",
         "acceptedVariants": ["Excusez moi ou est la station de metro"],
         "phoneticTip": "O dígrafo 'oi' em 'moi' sempre soa como 'oá'."
       },
@@ -133,6 +173,7 @@
         "promptPt": "Ouça a orientação de um morador e identifique o caminho correto.",
         "targetText": "Allez tout droit puis tournez à droite",
         "reading": "a-lê tu droá pui tur-nê á droá-te",
+        "meaningPt": "Siga em frente e depois vire à direita.",
         "phoneticTip": "Note a diferença: 'droit' termina sem 't' sonoro, já 'droite' pronuncia o 't' suavemente.",
         "choices": [
           {
@@ -161,8 +202,19 @@
         "promptPt": "Diga que você precisa descer na próxima parada.",
         "targetText": "Je dois descendre au prochain arrêt",
         "reading": "jê doá dê-ssãn-drê ô prô-chãn na-ré",
+        "meaningPt": "Preciso descer na próxima parada.",
         "acceptedVariants": ["Je dois descendre au prochain arret"],
         "phoneticTip": "A ligação sonora 'prochain arrêt' soa quase junta: 'prô-chãn na-ré'."
+      },
+      {
+        "id": "fr-a2-metro-x1",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Qual linha vai para a estação de trem?'",
+        "targetText": "Quelle ligne va à la gare",
+        "reading": "kél li-nhê va a la gár",
+        "meaningPt": "Qual linha vai para a estação de trem?",
+        "tokens": ["Quelle", "ligne", "va", "à", "la", "gare", "où"],
+        "phoneticTip": "'gare' = estação de trem; 'station' = estação de metrô."
       }
     ]
   },
@@ -170,6 +222,7 @@
     "id": "fr-b1-opiniao",
     "language": "fr",
     "level": "intermediario",
+    "track": "conversa",
     "order": 4,
     "title": "Conversa Cultural e Opiniões",
     "scenario": "Expressar preferências sobre cinema, viagens e trabalho",
@@ -183,6 +236,7 @@
         "promptPt": "Diga que, na sua opinião, aprender línguas abre novas perspectivas.",
         "targetText": "À mon avis, apprendre des langues ouvre l'esprit",
         "reading": "á môn na-vi, a-prãn-drê dê lãn-gu u-vrê les-pri",
+        "meaningPt": "Na minha opinião, aprender línguas abre a mente.",
         "acceptedVariants": ["A mon avis apprendre des langues ouvre l'esprit"],
         "phoneticTip": "Faça a liaison em 'mon avis' (môn na-vi) e mantenha 'l'esprit' fluido sem pausar."
       },
@@ -192,8 +246,48 @@
         "promptPt": "Monte a frase: 'Eu prefiro viajar de trem porque é mais calmo.'",
         "targetText": "Je préfère voyager en train parce que c'est plus calme",
         "reading": "jê prê-fér voa-ia-jê ãn trãn par-cê quê cé plu cal-me",
+        "meaningPt": "Prefiro viajar de trem porque é mais tranquilo.",
         "tokens": ["Je", "préfère", "voyager", "en train", "parce que", "c'est", "plus calme", "demain"],
         "phoneticTip": "Em 'parce que', o 'e' do meio quase desaparece na fala cotidiana ('par-s-quê')."
+      },
+      {
+        "id": "fr-b1-opiniao-x1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a reação do seu colega e escolha o sentido.",
+        "targetText": "Je ne suis pas tout à fait d'accord",
+        "reading": "jê nê sui pa tu ta fé da-cór",
+        "meaningPt": "Não concordo totalmente.",
+        "phoneticTip": "'pas tout à fait' = não totalmente.",
+        "choices": [
+          {
+            "text": "Não concordo totalmente.",
+            "reading": "pas tout à fait d'accord",
+            "meaningPt": "Sentido correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Concordo plenamente.",
+            "reading": "tout à fait d'accord",
+            "meaningPt": "É o contrário.",
+            "isCorrect": false
+          },
+          {
+            "text": "Não entendi a pergunta.",
+            "reading": "je n'ai pas compris",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-b1-opiniao-x2",
+        "kind": "speak",
+        "promptPt": "Diga: 'Entendo seu ponto de vista, mas penso diferente.'",
+        "targetText": "Je comprends ton point de vue, mais je pense autrement",
+        "reading": "jê cõn-prãn tõn puẽn dê vü, mé jê pãns ô-trê-mãn",
+        "meaningPt": "Entendo seu ponto de vista, mas penso diferente.",
+        "acceptedVariants": ["je comprends ton point de vue mais je pense autrement"],
+        "phoneticTip": "Jeito educado de discordar."
       }
     ]
   },
@@ -201,6 +295,7 @@
     "id": "fr-a1-boulangerie",
     "language": "fr",
     "level": "iniciante",
+    "track": "essencial",
     "order": 5,
     "title": "Padaria e Preços",
     "scenario": "Pedir pães, entender valores e pagar",
@@ -273,6 +368,7 @@
     "id": "fr-a1-rotina",
     "language": "fr",
     "level": "iniciante",
+    "track": "cotidiano",
     "order": 6,
     "title": "Família e Rotina",
     "scenario": "Falar de irmãos, horários e fim de semana",
@@ -345,6 +441,7 @@
     "id": "fr-a2-hotel",
     "language": "fr",
     "level": "basico",
+    "track": "viagem",
     "order": 7,
     "title": "Check-in no Hotel",
     "scenario": "Reserva, horários e problemas no quarto",
@@ -417,6 +514,7 @@
     "id": "fr-a2-restaurante",
     "language": "fr",
     "level": "basico",
+    "track": "viagem",
     "order": 8,
     "title": "Reserva e Pedido no Restaurante",
     "scenario": "Reservar, pedir recomendação e avisar alergias",
@@ -489,6 +587,7 @@
     "id": "fr-a2-farmacia",
     "language": "fr",
     "level": "basico",
+    "track": "cotidiano",
     "order": 9,
     "title": "Saúde e Farmácia",
     "scenario": "Descrever sintomas e entender a posologia",
@@ -561,6 +660,7 @@
     "id": "fr-b1-planos",
     "language": "fr",
     "level": "intermediario",
+    "track": "conversa",
     "order": 10,
     "title": "Planos, Desejos e Hipóteses",
     "scenario": "Condicional, opiniões e planos de viagem",
@@ -626,6 +726,632 @@
         "meaningPt": "Na minha opinião, é melhor viajar fora de temporada.",
         "acceptedVariants": ["a mon avis il vaut mieux voyager hors saison"],
         "phoneticTip": "'il vaut mieux' = é melhor. Em 'hors', o 'h' e o 's' são mudos: 'ór'."
+      }
+    ]
+  },
+  {
+    "id": "fr-pr-nasais",
+    "language": "fr",
+    "level": "iniciante",
+    "track": "pronuncia",
+    "order": 11,
+    "title": "Vogais Nasais",
+    "scenario": "an, on, in: sons que mudam o sentido da palavra",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-pr-nasais-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha a palavra que você ouviu.",
+        "targetText": "vent",
+        "reading": "vãn",
+        "meaningPt": "vento",
+        "phoneticTip": "'an/en' é um 'ã' com a boca bem aberta.",
+        "choices": [
+          {
+            "text": "vent",
+            "reading": "vãn",
+            "meaningPt": "vento",
+            "isCorrect": true
+          },
+          {
+            "text": "vin",
+            "reading": "vẽn",
+            "meaningPt": "vinho",
+            "isCorrect": false
+          },
+          {
+            "text": "vont",
+            "reading": "võn",
+            "meaningPt": "vão (eles vão)",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "fr-pr-nasais-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha a palavra que você ouviu.",
+        "targetText": "bon",
+        "reading": "bõn",
+        "meaningPt": "bom",
+        "phoneticTip": "'on' é um 'õ' com os lábios arredondados.",
+        "choices": [
+          {
+            "text": "bon",
+            "reading": "bõn",
+            "meaningPt": "bom",
+            "isCorrect": true
+          },
+          {
+            "text": "banc",
+            "reading": "bãn",
+            "meaningPt": "banco (assento)",
+            "isCorrect": false
+          },
+          {
+            "text": "bain",
+            "reading": "bẽn",
+            "meaningPt": "banho",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "fr-pr-nasais-3",
+        "kind": "speak",
+        "promptPt": "Diga: 'Um bom vinho branco.'",
+        "targetText": "Un bon vin blanc",
+        "reading": "ẽn bõn vẽn blãn",
+        "meaningPt": "Um bom vinho branco.",
+        "acceptedVariants": ["un bon vin blanc"],
+        "phoneticTip": "Frase clássica com os nasais 'un, on, in, an'. O 'n' final nunca soa."
+      },
+      {
+        "id": "fr-pr-nasais-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu como pão.'",
+        "targetText": "Je mange du pain",
+        "reading": "jê mãnj du pẽn",
+        "meaningPt": "Eu como pão.",
+        "tokens": ["Je", "mange", "du", "pain", "bain"],
+        "phoneticTip": "'pain' (pão) e 'bain' (banho) só mudam a primeira letra."
+      },
+      {
+        "id": "fr-pr-nasais-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'O tempo muda com frequência.'",
+        "targetText": "Le temps change souvent",
+        "reading": "lê tãn chãnj su-vãn",
+        "meaningPt": "O tempo muda com frequência.",
+        "acceptedVariants": ["le temps change souvent"],
+        "phoneticTip": "Em 'temps', o 'p' e o 's' são mudos: 'tãn'."
+      }
+    ]
+  },
+  {
+    "id": "fr-pr-u-r",
+    "language": "fr",
+    "level": "iniciante",
+    "track": "pronuncia",
+    "order": 12,
+    "title": "U, OU e o R Francês",
+    "scenario": "O 'ü' que não existe em português e o R raspado",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-pr-u-r-1",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha a palavra que você ouviu.",
+        "targetText": "dessus",
+        "reading": "dê-ssü",
+        "meaningPt": "em cima",
+        "phoneticTip": "'u' francês: diga 'i' e arredonde os lábios como para 'u'.",
+        "choices": [
+          {
+            "text": "dessus",
+            "reading": "dê-ssü",
+            "meaningPt": "em cima",
+            "isCorrect": true
+          },
+          {
+            "text": "dessous",
+            "reading": "dê-ssu",
+            "meaningPt": "embaixo",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "fr-pr-u-r-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha a palavra que você ouviu.",
+        "targetText": "roue",
+        "reading": "ru",
+        "meaningPt": "roda",
+        "phoneticTip": "'ou' = 'u' do português; 'u' sozinho = 'ü'.",
+        "choices": [
+          {
+            "text": "roue",
+            "reading": "ru",
+            "meaningPt": "roda",
+            "isCorrect": true
+          },
+          {
+            "text": "rue",
+            "reading": "rü",
+            "meaningPt": "rua",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "fr-pr-u-r-3",
+        "kind": "speak",
+        "promptPt": "Diga: 'Você viu a rua?'",
+        "targetText": "Tu as vu la rue",
+        "reading": "tü a vü la rü",
+        "meaningPt": "Você viu a rua?",
+        "acceptedVariants": ["tu as vu la rue"],
+        "phoneticTip": "Três 'ü' seguidos: mantenha os lábios arredondados."
+      },
+      {
+        "id": "fr-pr-u-r-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Onde fica a rua do Louvre?'",
+        "targetText": "Où est la rue du Louvre",
+        "reading": "u é la rü dü lu-vrê",
+        "meaningPt": "Onde fica a rua do Louvre?",
+        "tokens": ["Où", "est", "la", "rue", "du", "Louvre", "roue"],
+        "phoneticTip": "'où' (onde) soa 'u'; 'rue' (rua) soa 'rü'."
+      },
+      {
+        "id": "fr-pr-u-r-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Encontro às três horas.'",
+        "targetText": "Rendez-vous à trois heures",
+        "reading": "rãn-dê vu a troá zêr",
+        "meaningPt": "Encontro às três horas.",
+        "acceptedVariants": ["rendez vous a trois heures"],
+        "phoneticTip": "O 'r' francês é raspado no fundo da garganta, parecido com o 'rr' carioca."
+      }
+    ]
+  },
+  {
+    "id": "fr-pr-liaison",
+    "language": "fr",
+    "level": "basico",
+    "track": "pronuncia",
+    "order": 13,
+    "title": "Ligações e Letras Mudas",
+    "scenario": "Quando a consoante final aparece e quando some",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-pr-liaison-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'As crianças chegaram.'",
+        "targetText": "Les enfants sont arrivés",
+        "reading": "lé zãn-fãn sõn ta-ri-vê",
+        "meaningPt": "As crianças chegaram.",
+        "acceptedVariants": ["les enfants sont arrives"],
+        "phoneticTip": "Ligação: 'les enfants' = 'lé-zãn-fãn'; 'sont arrivés' = 'sõn-ta-ri-vê'."
+      },
+      {
+        "id": "fr-pr-liaison-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha o que foi dito.",
+        "targetText": "Ils ont",
+        "reading": "il zõn",
+        "meaningPt": "Eles têm",
+        "phoneticTip": "Com som de 'z' (ils ont) = ter; com 's' (ils sont) = ser. A ligação muda o sentido!",
+        "choices": [
+          {
+            "text": "Ils ont",
+            "reading": "il zõn",
+            "meaningPt": "Eles têm",
+            "isCorrect": true
+          },
+          {
+            "text": "Ils sont",
+            "reading": "il sõn",
+            "meaningPt": "Eles são",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      },
+      {
+        "id": "fr-pr-liaison-3",
+        "kind": "speak",
+        "promptPt": "Diga: 'Nós temos um apartamento pequeno.'",
+        "targetText": "Nous avons un petit appartement",
+        "reading": "nu za-võn ẽn pê-ti ta-par-tê-mãn",
+        "meaningPt": "Nós temos um apartamento pequeno.",
+        "acceptedVariants": ["nous avons un petit appartement"],
+        "phoneticTip": "'petit appartement' liga com som de 't': 'pê-ti-ta-par…'."
+      },
+      {
+        "id": "fr-pr-liaison-4",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eles moram em Paris.'",
+        "targetText": "Ils habitent à Paris",
+        "reading": "il za-bit a pa-ri",
+        "meaningPt": "Eles moram em Paris.",
+        "tokens": ["Ils", "habitent", "à", "Paris", "sont"],
+        "phoneticTip": "O 'h' de 'habitent' é mudo, então há ligação: 'il-za-bit'. O '-ent' final também é mudo."
+      },
+      {
+        "id": "fr-pr-liaison-5",
+        "kind": "listen_choice",
+        "promptPt": "Ouça e escolha o sentido.",
+        "targetText": "Je suis en retard",
+        "reading": "jê sui zãn rê-tár",
+        "meaningPt": "Estou atrasado.",
+        "phoneticTip": "'suis en' tem ligação: 'sui-zãn'.",
+        "choices": [
+          {
+            "text": "Estou atrasado.",
+            "reading": "en retard",
+            "meaningPt": "Sentido correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Estou adiantado.",
+            "reading": "en avance",
+            "meaningPt": "É o contrário.",
+            "isCorrect": false
+          },
+          {
+            "text": "Estou cansado.",
+            "reading": "fatigué",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ],
+        "hideChoiceReading": true
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-trabalho",
+    "language": "fr",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 14,
+    "title": "Trabalho e Estudos",
+    "scenario": "Profissão, reuniões, faculdade e home office",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-a2-trabalho-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Trabalho em uma empresa de tecnologia.'",
+        "targetText": "Je travaille dans une entreprise de technologie",
+        "reading": "jê tra-vái dãn zün ãn-trê-priz dê ték-nô-lô-ji",
+        "meaningPt": "Trabalho em uma empresa de tecnologia.",
+        "acceptedVariants": ["je travaille dans une entreprise de technologie"],
+        "phoneticTip": "'dans une' tem ligação: 'dãn-zün'."
+      },
+      {
+        "id": "fr-a2-trabalho-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Tenho uma reunião às dez horas.'",
+        "targetText": "J'ai une réunion à dix heures",
+        "reading": "jé ün rê-ü-niõn a di-zêr",
+        "meaningPt": "Tenho uma reunião às dez horas.",
+        "tokens": ["J'ai", "une", "réunion", "à", "dix", "heures", "demain"],
+        "phoneticTip": "'dix heures' se liga: 'di-zêr'."
+      },
+      {
+        "id": "fr-a2-trabalho-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "Tu fais quoi dans la vie",
+        "reading": "tü fé kuá dãn la vi",
+        "meaningPt": "O que você faz da vida (profissão)?",
+        "phoneticTip": "Pergunta informal sobre profissão.",
+        "choices": [
+          {
+            "text": "Je suis développeur.",
+            "reading": "jê sui dêv-lô-pêr",
+            "meaningPt": "Sou desenvolvedor.",
+            "isCorrect": true
+          },
+          {
+            "text": "J'ai trente ans.",
+            "reading": "jé trãn-tãn",
+            "meaningPt": "Tenho trinta anos.",
+            "isCorrect": false
+          },
+          {
+            "text": "Je vais bien, merci.",
+            "reading": "jê vé biẽn, mér-ci",
+            "meaningPt": "Estou bem, obrigado.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-trabalho-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu estudo medicina.'",
+        "targetText": "Je fais des études de médecine",
+        "reading": "jê fé dé zê-tüd dê mêd-cin",
+        "meaningPt": "Eu estudo medicina.",
+        "acceptedVariants": ["je fais des etudes de medecine"],
+        "phoneticTip": "'faire des études de' = cursar uma faculdade."
+      },
+      {
+        "id": "fr-a2-trabalho-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou em home office hoje.'",
+        "targetText": "Je suis en télétravail aujourd'hui",
+        "reading": "jê sui zãn tê-lê-tra-vái ô-jur-dui",
+        "meaningPt": "Estou em home office hoje.",
+        "acceptedVariants": ["je suis en teletravail aujourd'hui"],
+        "phoneticTip": "'télétravail' = trabalho remoto."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-clima",
+    "language": "fr",
+    "level": "basico",
+    "track": "cotidiano",
+    "order": 15,
+    "title": "Clima e Tempo Livre",
+    "scenario": "Falar do tempo, hobbies e fazer convites",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-a2-clima-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'O tempo está bom hoje.'",
+        "targetText": "Il fait beau aujourd'hui",
+        "reading": "il fé bô ô-jur-dui",
+        "meaningPt": "O tempo está bom hoje.",
+        "acceptedVariants": ["il fait beau aujourd'hui"],
+        "phoneticTip": "Para o clima se usa 'il fait': 'il fait froid' (frio), 'il fait chaud' (calor)."
+      },
+      {
+        "id": "fr-a2-clima-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a previsão e escolha o sentido.",
+        "targetText": "Il va pleuvoir demain",
+        "reading": "il va plê-voár dê-mẽn",
+        "meaningPt": "Vai chover amanhã.",
+        "phoneticTip": "'pleuvoir' = chover.",
+        "choices": [
+          {
+            "text": "Vai chover amanhã.",
+            "reading": "il va pleuvoir",
+            "meaningPt": "Previsão correta.",
+            "isCorrect": true
+          },
+          {
+            "text": "Vai fazer sol amanhã.",
+            "reading": "il va faire beau",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Choveu ontem.",
+            "reading": "il a plu hier",
+            "meaningPt": "Tempo verbal errado.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-clima-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Gosto de ler e de andar de bicicleta.'",
+        "targetText": "J'aime lire et faire du vélo",
+        "reading": "jém lir ê fér dü vê-lô",
+        "meaningPt": "Gosto de ler e de andar de bicicleta.",
+        "tokens": ["J'aime", "lire", "et", "faire", "du", "vélo", "jouer"],
+        "phoneticTip": "'faire du vélo' = andar de bicicleta."
+      },
+      {
+        "id": "fr-a2-clima-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Vamos ao cinema hoje à noite?'",
+        "targetText": "On va au cinéma ce soir",
+        "reading": "õn va ô ci-nê-ma sê soár",
+        "meaningPt": "Vamos ao cinema hoje à noite?",
+        "acceptedVariants": ["on va au cinema ce soir"],
+        "phoneticTip": "'On' substitui 'nous' (nós) no dia a dia."
+      },
+      {
+        "id": "fr-a2-clima-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Está quente demais para sair.'",
+        "targetText": "Il fait trop chaud pour sortir",
+        "reading": "il fé trô chô pur sor-tir",
+        "meaningPt": "Está quente demais para sair.",
+        "acceptedVariants": ["il fait trop chaud pour sortir"],
+        "phoneticTip": "'trop' = demais; o 'p' final é mudo."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-passe",
+    "language": "fr",
+    "level": "basico",
+    "track": "conversa",
+    "order": 16,
+    "title": "Contando o Fim de Semana",
+    "scenario": "Passé composé: o que você fez",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-a2-passe-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'No sábado, eu fui à feira.'",
+        "targetText": "Samedi, je suis allé au marché",
+        "reading": "sam-di, jê sui za-lê ô mar-chê",
+        "meaningPt": "No sábado, eu fui à feira.",
+        "acceptedVariants": ["samedi je suis alle au marche", "samedi je suis allee au marche"],
+        "phoneticTip": "Verbos de movimento usam 'être' no passado: 'je suis allé(e)'."
+      },
+      {
+        "id": "fr-a2-passe-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Vi um filme com minha irmã.'",
+        "targetText": "J'ai vu un film avec ma sœur",
+        "reading": "jé vü ẽn film a-vék ma sêr",
+        "meaningPt": "Vi um filme com minha irmã.",
+        "tokens": ["J'ai", "vu", "un", "film", "avec", "ma", "sœur", "suis"],
+        "phoneticTip": "A maioria dos verbos usa 'avoir': 'j'ai vu' (eu vi)."
+      },
+      {
+        "id": "fr-a2-passe-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "Tu as passé un bon week-end",
+        "reading": "tü a pa-ssê ẽn bõn ui-kénd",
+        "meaningPt": "Você teve um bom fim de semana?",
+        "phoneticTip": "'passer un bon week-end' = ter um bom fim de semana.",
+        "choices": [
+          {
+            "text": "Oui, c'était super !",
+            "reading": "ui, sê-té sü-pér",
+            "meaningPt": "Sim, foi ótimo!",
+            "isCorrect": true
+          },
+          {
+            "text": "Non, je n'ai pas faim.",
+            "reading": "nõn, jê né pa fẽn",
+            "meaningPt": "Não, não estou com fome.",
+            "isCorrect": false
+          },
+          {
+            "text": "À demain !",
+            "reading": "a dê-mẽn",
+            "meaningPt": "Até amanhã!",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-passe-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'No domingo, fizemos um piquenique.'",
+        "targetText": "Dimanche, on a fait un pique-nique",
+        "reading": "di-mãnch, õn a fé ẽn pik-nik",
+        "meaningPt": "No domingo, fizemos um piquenique.",
+        "acceptedVariants": ["dimanche on a fait un pique nique"],
+        "phoneticTip": "'on a fait' = nós fizemos (coloquial)."
+      },
+      {
+        "id": "fr-a2-passe-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'Foi realmente incrível.'",
+        "targetText": "C'était vraiment génial",
+        "reading": "sê-té vré-mãn jê-nial",
+        "meaningPt": "Foi realmente incrível.",
+        "acceptedVariants": ["c'etait vraiment genial"],
+        "phoneticTip": "'C'était' descreve como algo foi."
+      }
+    ]
+  },
+  {
+    "id": "fr-b1-debate",
+    "language": "fr",
+    "level": "intermediario",
+    "track": "conversa",
+    "order": 17,
+    "title": "Concordar, Discordar e Argumentar",
+    "scenario": "Pesar prós e contras com naturalidade",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 35,
+    "exercises": [
+      {
+        "id": "fr-b1-debate-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Concordo totalmente com você.'",
+        "targetText": "Je suis tout à fait d'accord avec toi",
+        "reading": "jê sui tu ta fé da-cór a-vék toá",
+        "meaningPt": "Concordo totalmente com você.",
+        "acceptedVariants": ["je suis tout a fait d'accord avec toi"],
+        "phoneticTip": "'tout à fait' liga: 'tu-ta-fé'."
+      },
+      {
+        "id": "fr-b1-debate-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a resposta e escolha o sentido.",
+        "targetText": "Je ne suis pas sûr que ce soit une bonne idée",
+        "reading": "jê nê sui pa sür kê sê soá ün bón i-dê",
+        "meaningPt": "Não tenho certeza de que seja uma boa ideia.",
+        "phoneticTip": "Depois de 'pas sûr que' vem o subjuntivo: 'ce soit'.",
+        "choices": [
+          {
+            "text": "Não tenho certeza de que seja uma boa ideia.",
+            "reading": "pas sûr que",
+            "meaningPt": "Sentido correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Tenho certeza de que é uma ótima ideia.",
+            "reading": "j'en suis sûr",
+            "meaningPt": "É o contrário.",
+            "isCorrect": false
+          },
+          {
+            "text": "Já tive essa ideia antes.",
+            "reading": "j'ai déjà eu cette idée",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-b1-debate-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Por um lado é prático, por outro é caro.'",
+        "targetText": "D'un côté c'est pratique, de l'autre c'est cher",
+        "reading": "dẽn cô-tê sé pra-tik, dê lô-trê sé chér",
+        "meaningPt": "Por um lado é prático, por outro é caro.",
+        "tokens": ["D'un", "côté", "c'est", "pratique,", "de", "l'autre", "c'est", "cher", "mais"],
+        "phoneticTip": "Estrutura clássica para pesar prós e contras."
+      },
+      {
+        "id": "fr-b1-debate-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Mesmo assim, é preciso reconhecer que é útil.'",
+        "targetText": "Pourtant, il faut reconnaître que c'est utile",
+        "reading": "pur-tãn, il fô rê-cô-né-trê kê sé ü-til",
+        "meaningPt": "Mesmo assim, é preciso reconhecer que é útil.",
+        "acceptedVariants": ["pourtant il faut reconnaitre que c'est utile"],
+        "phoneticTip": "'pourtant' = no entanto, mesmo assim."
+      },
+      {
+        "id": "fr-b1-debate-5",
+        "kind": "speak",
+        "promptPt": "Diga: 'No fim das contas, tudo depende das nossas prioridades.'",
+        "targetText": "En fin de compte, tout dépend de nos priorités",
+        "reading": "ãn fẽn dê cõnt, tu dê-pãn dê nô pri-ô-ri-tê",
+        "meaningPt": "No fim das contas, tudo depende das nossas prioridades.",
+        "acceptedVariants": ["en fin de compte tout depend de nos priorites"],
+        "phoneticTip": "'en fin de compte' = no fim das contas."
       }
     ]
   }

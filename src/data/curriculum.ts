@@ -9,6 +9,8 @@ import type {
   LessonUnit,
   ProficiencyLevel,
   ScriptedDialog,
+  TrackId,
+  TrackMeta,
 } from '../types/language';
 
 export const LANGUAGES: Record<LanguageCode, LanguageMeta> = {
@@ -86,6 +88,26 @@ export const LEVEL_LABELS: Record<ProficiencyLevel, {label: string; code: string
   basico: {label: 'Básico', code: 'A2'},
   intermediario: {label: 'Intermediário', code: 'B1'},
 };
+
+const TRACK_ORDER: TrackId[] = ['essencial', 'viagem', 'cotidiano', 'conversa', 'escrita', 'pronuncia'];
+
+const TRACK_INFO: Record<TrackId, Omit<TrackMeta, 'id'>> = {
+  essencial: {title: 'Primeiros passos', description: 'Cumprimentos, apresentações, números e compras simples.'},
+  viagem: {title: 'Viagem', description: 'Transporte, hotel, restaurante e como se virar na rua.'},
+  cotidiano: {title: 'Dia a dia', description: 'Rotina, família, trabalho, estudos, clima e saúde.'},
+  conversa: {title: 'Conversa e opinião', description: 'Contar o que aconteceu, dar opinião, concordar e discordar.'},
+  escrita: {title: 'Escrita', description: 'Aprenda a ler o sistema de escrita, letra por letra.'},
+  pronuncia: {title: 'Pronúncia', description: 'Os sons mais difíceis: nasais, u × ou, o R e as ligações.'},
+};
+
+export function getTrack(id: TrackId): TrackMeta {
+  return {id, ...TRACK_INFO[id]};
+}
+
+export function getTracksForLanguage(language: LanguageCode): TrackMeta[] {
+  const present = new Set(ALL_LESSONS.filter((l) => l.language === language).map((l) => l.track));
+  return TRACK_ORDER.filter((id) => present.has(id)).map(getTrack);
+}
 
 export const ALL_LESSONS: LessonUnit[] = [
   ...(francesLessons as LessonUnit[]),
