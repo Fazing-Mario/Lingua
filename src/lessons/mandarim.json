@@ -97,5 +97,509 @@
         "phoneticTip": "'màn' é 4º tom descendente; 'yìdiǎn' suaviza o pedido ('um pouquinho')."
       }
     ]
+  },
+  {
+    "id": "zh-a1-apresentacao",
+    "language": "zh",
+    "level": "iniciante",
+    "order": 3,
+    "title": "Apresentações",
+    "scenario": "Nome, nacionalidade e profissão",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a1-apresentacao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Meu nome é Maria.'",
+        "targetText": "我叫玛丽亚",
+        "reading": "Wǒ jiào Mǎlìyà",
+        "meaningPt": "Meu nome é Maria.",
+        "acceptedVariants": ["wo jiao maliya"],
+        "phoneticTip": "'叫' (jiào, 4º tom, descendente) = chamar-se. Troque pelo seu nome."
+      },
+      {
+        "id": "zh-a1-apresentacao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu sou brasileiro(a).'",
+        "targetText": "我是巴西人",
+        "reading": "Wǒ shì Bāxī rén",
+        "meaningPt": "Eu sou brasileiro(a).",
+        "tokens": ["我", "是", "巴西", "人", "中国"],
+        "phoneticTip": "País + 人 (rén) = nacionalidade."
+      },
+      {
+        "id": "zh-a1-apresentacao-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha uma resposta adequada.",
+        "targetText": "你做什么工作",
+        "reading": "Nǐ zuò shénme gōngzuò?",
+        "meaningPt": "Qual é o seu trabalho?",
+        "phoneticTip": "'工作' (gōngzuò) = trabalho.",
+        "choices": [
+          {
+            "text": "我是老师。",
+            "reading": "Wǒ shì lǎoshī.",
+            "meaningPt": "Sou professor(a).",
+            "isCorrect": true
+          },
+          {
+            "text": "我二十五岁。",
+            "reading": "Wǒ èrshíwǔ suì.",
+            "meaningPt": "Tenho 25 anos.",
+            "isCorrect": false
+          },
+          {
+            "text": "我住在上海。",
+            "reading": "Wǒ zhù zài Shànghǎi.",
+            "meaningPt": "Moro em Xangai.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a1-apresentacao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Muito prazer em te conhecer.'",
+        "targetText": "很高兴认识你",
+        "reading": "Hěn gāoxìng rènshi nǐ",
+        "meaningPt": "Muito prazer em te conhecer.",
+        "acceptedVariants": ["hen gaoxing renshi ni"],
+        "phoneticTip": "'高兴' (gāoxìng) = contente: 1º tom alto e reto, depois 4º descendente."
+      }
+    ]
+  },
+  {
+    "id": "zh-a1-mercado",
+    "language": "zh",
+    "level": "iniciante",
+    "order": 4,
+    "title": "Números e Preços no Mercado",
+    "scenario": "Perguntar preço, pechinchar e pagar",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a1-mercado-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Quanto custa isto?'",
+        "targetText": "这个多少钱",
+        "reading": "Zhège duōshao qián?",
+        "meaningPt": "Quanto custa isto?",
+        "acceptedVariants": ["zhege duoshao qian"],
+        "phoneticTip": "'钱' (qián) sobe: 2º tom."
+      },
+      {
+        "id": "zh-a1-mercado-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Está muito caro, faz um pouco mais barato?'",
+        "targetText": "太贵了便宜一点吧",
+        "reading": "Tài guì le, piányi yìdiǎn ba",
+        "meaningPt": "Está muito caro, faz um pouco mais barato?",
+        "tokens": ["太贵了", "便宜", "一点", "吧", "很"],
+        "phoneticTip": "'太…了' = demais. Pechinchar é comum em mercados."
+      },
+      {
+        "id": "zh-a1-mercado-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o vendedor e escolha o valor total.",
+        "targetText": "一共三十五块",
+        "reading": "Yígòng sānshíwǔ kuài",
+        "meaningPt": "Ao todo são 35 yuans.",
+        "phoneticTip": "'块' (kuài) é o jeito coloquial de dizer yuan.",
+        "choices": [
+          {
+            "text": "35 yuans",
+            "reading": "sānshíwǔ",
+            "meaningPt": "Valor do áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "53 yuans",
+            "reading": "wǔshísān",
+            "meaningPt": "Ordem invertida.",
+            "isCorrect": false
+          },
+          {
+            "text": "3,50 yuans",
+            "reading": "sān kuài wǔ",
+            "meaningPt": "Valor errado.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a1-mercado-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Posso pagar pelo celular?'",
+        "targetText": "可以用手机支付吗",
+        "reading": "Kěyǐ yòng shǒujī zhīfù ma?",
+        "meaningPt": "Posso pagar pelo celular?",
+        "acceptedVariants": ["keyi yong shouji zhifu ma"],
+        "phoneticTip": "'吗' (ma) no final transforma em pergunta de sim/não."
+      }
+    ]
+  },
+  {
+    "id": "zh-a1-familia",
+    "language": "zh",
+    "level": "iniciante",
+    "order": 5,
+    "title": "Família e Idade",
+    "scenario": "Irmãos, idade e profissões",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a1-familia-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Tenho um irmão mais velho e uma irmã mais nova.'",
+        "targetText": "我有一个哥哥和一个妹妹",
+        "reading": "Wǒ yǒu yí ge gēge hé yí ge mèimei",
+        "meaningPt": "Tenho um irmão mais velho e uma irmã mais nova.",
+        "acceptedVariants": ["wo you yi ge gege he yi ge meimei"],
+        "phoneticTip": "Irmãos mais velhos e mais novos têm palavras diferentes: 哥哥, 弟弟, 姐姐, 妹妹."
+      },
+      {
+        "id": "zh-a1-familia-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Quantos anos você tem?'",
+        "targetText": "你今年多大",
+        "reading": "Nǐ jīnnián duō dà?",
+        "meaningPt": "Quantos anos você tem?",
+        "tokens": ["你", "今年", "多大", "几岁"],
+        "phoneticTip": "Para crianças se usa '几岁'; para adultos, '多大'."
+      },
+      {
+        "id": "zh-a1-familia-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta certa.",
+        "targetText": "你家有几口人",
+        "reading": "Nǐ jiā yǒu jǐ kǒu rén?",
+        "meaningPt": "Quantas pessoas há na sua família?",
+        "phoneticTip": "'口' (kǒu) é o classificador para membros da família.",
+        "choices": [
+          {
+            "text": "我家有四口人。",
+            "reading": "Wǒ jiā yǒu sì kǒu rén.",
+            "meaningPt": "Na minha família há quatro pessoas.",
+            "isCorrect": true
+          },
+          {
+            "text": "我家在北京。",
+            "reading": "Wǒ jiā zài Běijīng.",
+            "meaningPt": "Minha casa fica em Pequim.",
+            "isCorrect": false
+          },
+          {
+            "text": "我喜欢喝茶。",
+            "reading": "Wǒ xǐhuan hē chá.",
+            "meaningPt": "Gosto de tomar chá.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a1-familia-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Meu pai é médico.'",
+        "targetText": "我爸爸是医生",
+        "reading": "Wǒ bàba shì yīshēng",
+        "meaningPt": "Meu pai é médico.",
+        "acceptedVariants": ["wo baba shi yisheng"],
+        "phoneticTip": "'是' (shì) liga sujeito e profissão: A 是 B."
+      }
+    ]
+  },
+  {
+    "id": "zh-a2-direcoes",
+    "language": "zh",
+    "level": "basico",
+    "order": 6,
+    "title": "Direções e Táxi",
+    "scenario": "Achar o metrô e conversar com o motorista",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a2-direcoes-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Com licença, onde fica a estação de metrô?'",
+        "targetText": "请问地铁站在哪儿",
+        "reading": "Qǐngwèn dìtiězhàn zài nǎr?",
+        "meaningPt": "Com licença, onde fica a estação de metrô?",
+        "acceptedVariants": ["qingwen ditiezhan zai nar", "请问地铁站在哪里"],
+        "phoneticTip": "'请问' (qǐngwèn) = com licença, posso perguntar?"
+      },
+      {
+        "id": "zh-a2-direcoes-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Siga em frente e depois vire à direita.'",
+        "targetText": "一直往前走然后右转",
+        "reading": "Yìzhí wǎng qián zǒu, ránhòu yòu zhuǎn",
+        "meaningPt": "Siga em frente e depois vire à direita.",
+        "tokens": ["一直", "往前走", "然后", "右转", "左"],
+        "phoneticTip": "'右' (yòu) = direita; '左' (zuǒ) = esquerda."
+      },
+      {
+        "id": "zh-a2-direcoes-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta adequada.",
+        "targetText": "离这儿远吗",
+        "reading": "Lí zhèr yuǎn ma?",
+        "meaningPt": "É longe daqui?",
+        "phoneticTip": "'离' (lí) indica distância a partir de um ponto.",
+        "choices": [
+          {
+            "text": "不远，走路五分钟。",
+            "reading": "Bù yuǎn, zǒulù wǔ fēnzhōng.",
+            "meaningPt": "Não, cinco minutos a pé.",
+            "isCorrect": true
+          },
+          {
+            "text": "我不喝咖啡。",
+            "reading": "Wǒ bù hē kāfēi.",
+            "meaningPt": "Não tomo café.",
+            "isCorrect": false
+          },
+          {
+            "text": "今天星期三。",
+            "reading": "Jīntiān xīngqīsān.",
+            "meaningPt": "Hoje é quarta-feira.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a2-direcoes-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Motorista, para o Bund, por favor.'",
+        "targetText": "师傅，请去外滩",
+        "reading": "Shīfu, qǐng qù Wàitān",
+        "meaningPt": "Motorista, para o Bund, por favor.",
+        "acceptedVariants": ["shifu qing qu waitan"],
+        "phoneticTip": "'师傅' (shīfu) é o jeito respeitoso de chamar motoristas."
+      }
+    ]
+  },
+  {
+    "id": "zh-a2-restaurante",
+    "language": "zh",
+    "level": "basico",
+    "order": 7,
+    "title": "Pedindo Comida",
+    "scenario": "Chamar o garçom, pedir e pagar",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a2-restaurante-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Garçom, quero fazer o pedido.'",
+        "targetText": "服务员，点菜",
+        "reading": "Fúwùyuán, diǎn cài",
+        "meaningPt": "Garçom, quero fazer o pedido.",
+        "acceptedVariants": ["fuwuyuan dian cai"],
+        "phoneticTip": "'点菜' (diǎn cài) = pedir pratos."
+      },
+      {
+        "id": "zh-a2-restaurante-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Quero uma tigela de macarrão com carne.'",
+        "targetText": "我要一碗牛肉面",
+        "reading": "Wǒ yào yì wǎn niúròu miàn",
+        "meaningPt": "Quero uma tigela de macarrão com carne.",
+        "tokens": ["我要", "一碗", "牛肉面", "一杯"],
+        "phoneticTip": "'碗' (wǎn) é o classificador de tigelas."
+      },
+      {
+        "id": "zh-a2-restaurante-3",
+        "kind": "listen_choice",
+        "promptPt": "O garçom faz uma pergunta. Escolha a resposta.",
+        "targetText": "要辣的吗",
+        "reading": "Yào là de ma?",
+        "meaningPt": "Quer apimentado?",
+        "phoneticTip": "'辣' (là) = apimentado.",
+        "choices": [
+          {
+            "text": "不要辣，谢谢。",
+            "reading": "Bú yào là, xièxie.",
+            "meaningPt": "Sem pimenta, obrigado.",
+            "isCorrect": true
+          },
+          {
+            "text": "两个人。",
+            "reading": "Liǎng ge rén.",
+            "meaningPt": "Duas pessoas.",
+            "isCorrect": false
+          },
+          {
+            "text": "在那儿。",
+            "reading": "Zài nàr.",
+            "meaningPt": "Fica ali.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a2-restaurante-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Garçom, a conta!'",
+        "targetText": "服务员，买单",
+        "reading": "Fúwùyuán, mǎidān",
+        "meaningPt": "Garçom, a conta!",
+        "acceptedVariants": ["fuwuyuan maidan"],
+        "phoneticTip": "'买单' (mǎidān) = pedir a conta."
+      }
+    ]
+  },
+  {
+    "id": "zh-a2-hotel",
+    "language": "zh",
+    "level": "basico",
+    "order": 8,
+    "title": "No Hotel",
+    "scenario": "Reserva, documentos e problemas no quarto",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-a2-hotel-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu reservei um quarto.'",
+        "targetText": "我预订了一个房间",
+        "reading": "Wǒ yùdìng le yí ge fángjiān",
+        "meaningPt": "Eu reservei um quarto.",
+        "acceptedVariants": ["wo yuding le yi ge fangjian"],
+        "phoneticTip": "'了' (le) depois do verbo indica ação concluída."
+      },
+      {
+        "id": "zh-a2-hotel-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'A que horas começa o café da manhã?'",
+        "targetText": "早餐几点开始",
+        "reading": "Zǎocān jǐ diǎn kāishǐ?",
+        "meaningPt": "A que horas começa o café da manhã?",
+        "tokens": ["早餐", "几点", "开始", "结束"],
+        "phoneticTip": "'几点' (jǐ diǎn) = que horas."
+      },
+      {
+        "id": "zh-a2-hotel-3",
+        "kind": "listen_choice",
+        "promptPt": "A recepcionista pede algo. Escolha a resposta.",
+        "targetText": "请出示您的护照",
+        "reading": "Qǐng chūshì nín de hùzhào",
+        "meaningPt": "Por favor, mostre seu passaporte.",
+        "phoneticTip": "'护照' (hùzhào) = passaporte.",
+        "choices": [
+          {
+            "text": "好的，给您。",
+            "reading": "Hǎo de, gěi nín.",
+            "meaningPt": "Certo, aqui está.",
+            "isCorrect": true
+          },
+          {
+            "text": "我要一杯茶。",
+            "reading": "Wǒ yào yì bēi chá.",
+            "meaningPt": "Quero um chá.",
+            "isCorrect": false
+          },
+          {
+            "text": "我不知道。",
+            "reading": "Wǒ bù zhīdào.",
+            "meaningPt": "Não sei.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a2-hotel-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'O ar-condicionado do quarto quebrou.'",
+        "targetText": "房间的空调坏了",
+        "reading": "Fángjiān de kōngtiáo huài le",
+        "meaningPt": "O ar-condicionado do quarto quebrou.",
+        "acceptedVariants": ["fangjian de kongtiao huai le"],
+        "phoneticTip": "'坏了' (huài le) = quebrou."
+      }
+    ]
+  },
+  {
+    "id": "zh-b1-opiniao",
+    "language": "zh",
+    "level": "intermediario",
+    "order": 9,
+    "title": "Planos e Opiniões",
+    "scenario": "Interesses, hipóteses e opinião",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "zh-b1-opiniao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Tenho muito interesse pela cultura chinesa.'",
+        "targetText": "我对中国文化很感兴趣",
+        "reading": "Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù",
+        "meaningPt": "Tenho muito interesse pela cultura chinesa.",
+        "acceptedVariants": ["wo dui zhongguo wenhua hen gan xingqu"],
+        "phoneticTip": "Estrutura: 对 + assunto + 感兴趣 = interessar-se por."
+      },
+      {
+        "id": "zh-b1-opiniao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Se eu tiver tempo, quero ir a Pequim.'",
+        "targetText": "如果有时间我想去北京",
+        "reading": "Rúguǒ yǒu shíjiān, wǒ xiǎng qù Běijīng",
+        "meaningPt": "Se eu tiver tempo, quero ir a Pequim.",
+        "tokens": ["如果", "有时间", "我想", "去北京", "因为"],
+        "phoneticTip": "'如果…' = se… (hipótese)."
+      },
+      {
+        "id": "zh-b1-opiniao-3",
+        "kind": "listen_choice",
+        "promptPt": "Um amigo pede sua opinião. Escolha a resposta.",
+        "targetText": "你觉得怎么样",
+        "reading": "Nǐ juéde zěnmeyàng?",
+        "meaningPt": "O que você acha?",
+        "phoneticTip": "'觉得' (juéde) = achar, sentir.",
+        "choices": [
+          {
+            "text": "我觉得很好。",
+            "reading": "Wǒ juéde hěn hǎo.",
+            "meaningPt": "Acho que está ótimo.",
+            "isCorrect": true
+          },
+          {
+            "text": "我坐地铁。",
+            "reading": "Wǒ zuò dìtiě.",
+            "meaningPt": "Vou de metrô.",
+            "isCorrect": false
+          },
+          {
+            "text": "三点半。",
+            "reading": "Sān diǎn bàn.",
+            "meaningPt": "Três e meia.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-b1-opiniao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Meu chinês ainda não é muito bom.'",
+        "targetText": "我的中文还不太好",
+        "reading": "Wǒ de Zhōngwén hái bú tài hǎo",
+        "meaningPt": "Meu chinês ainda não é muito bom.",
+        "acceptedVariants": ["wo de zhongwen hai bu tai hao"],
+        "phoneticTip": "Sândi: 不 (bù) vira 2º tom (bú) antes de 4º tom, como em 不太."
+      }
+    ]
   }
 ]

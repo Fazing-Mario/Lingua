@@ -2,7 +2,7 @@ export type LanguageCode = 'fr' | 'ja' | 'ko' | 'zh';
 
 export type ProficiencyLevel = 'iniciante' | 'basico' | 'intermediario';
 
-export type NavTab = 'trilha' | 'dialogos' | 'desafio' | 'conversa' | 'ranking';
+export type NavTab = 'trilha' | 'revisao' | 'dialogos' | 'desafio' | 'conversa';
 
 export interface LanguageMeta {
   code: LanguageCode;
@@ -28,6 +28,8 @@ export interface ExerciseItem {
   promptPt: string;
   targetText: string;
   reading: string;
+  /** Significado da frase em português, usado nos cartões de revisão. */
+  meaningPt?: string;
   acceptedVariants?: string[];
   phoneticTip: string;
   tokens?: string[];
@@ -92,15 +94,24 @@ export interface PronunciationComparison {
   feedbackPt: string;
 }
 
-export interface WeakPhraseRecord {
+export type ReviewGrade = 'again' | 'hard' | 'good' | 'easy';
+
+export interface ReviewCard {
   id: string;
   language: LanguageCode;
   targetText: string;
   reading: string;
   meaningPt: string;
-  lastAccuracy: number;
-  attempts: number;
-  updatedAt: string;
+  acceptedVariants?: string[];
+  phoneticTip?: string;
+  /** Caixa de Leitner: 0 = acabou de aprender, quanto maior mais espaçada. */
+  box: number;
+  /** Data (AAAA-MM-DD) da próxima revisão. */
+  dueDate: string;
+  reps: number;
+  lapses: number;
+  lastReviewed: string | null;
+  lastAccuracy?: number;
 }
 
 export interface ReminderSettings {
@@ -112,7 +123,6 @@ export interface ReminderSettings {
 }
 
 export interface UserProgress {
-  displayName: string;
   selectedLanguage: LanguageCode;
   selectedLevel: ProficiencyLevel;
   totalXp: number;
@@ -130,7 +140,8 @@ export interface UserProgress {
   pronunciationScores: number[];
   bestSprintScore: number;
   studyHistory: Record<string, number>;
-  weakPhrases: WeakPhraseRecord[];
+  reviewCards: ReviewCard[];
+  reviewsDone: number;
   reminders: ReminderSettings;
 }
 

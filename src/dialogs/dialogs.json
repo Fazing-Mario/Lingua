@@ -216,5 +216,257 @@
         "hintPt": "A segunda sílaba de 'xièxie' tem tom neutro e curto."
       }
     ]
+  },
+  {
+    "id": "dlg-fr-hotel",
+    "language": "fr",
+    "level": "basico",
+    "title": "Check-in em um Hotel em Nice",
+    "location": "Nice, Côte d’Azur",
+    "summaryPt": "Confirme sua reserva, pergunte sobre o café da manhã e despeça-se com educação.",
+    "xpReward": 60,
+    "sizeKb": 24,
+    "turns": [
+      {
+        "id": "f1x",
+        "speaker": "partner",
+        "partnerName": "Réceptionniste",
+        "text": "Bonsoir ! Bienvenue à l'hôtel. Je peux vous aider ?",
+        "reading": "bôn-soár! biã-vê-nu a lô-tél. jê pê vu zé-dê?",
+        "translationPt": "Boa noite! Bem-vindo ao hotel. Posso ajudar?"
+      },
+      {
+        "id": "f2x",
+        "speaker": "user",
+        "text": "Bonsoir, j'ai une réservation au nom de Silva",
+        "reading": "bôn-soár, jé iun rê-zér-va-ciôn ô nôn dê Silva",
+        "translationPt": "Boa noite, tenho uma reserva no nome de Silva.",
+        "acceptedVariants": ["bonsoir j'ai une reservation au nom de silva"],
+        "hintPt": "'au nom de' = no nome de."
+      },
+      {
+        "id": "f3x",
+        "speaker": "partner",
+        "partnerName": "Réceptionniste",
+        "text": "Parfait. C'est pour trois nuits, c'est bien ça ?",
+        "reading": "par-fé. sé pur troá nui, sé biã ça?",
+        "translationPt": "Perfeito. São três noites, certo?"
+      },
+      {
+        "id": "f4x",
+        "speaker": "user",
+        "text": "Oui, c'est ça. Le petit-déjeuner est compris",
+        "reading": "ui, sé ça. lê pê-ti dê-jê-nê é côn-pri?",
+        "translationPt": "Sim, isso. O café da manhã está incluído?",
+        "acceptedVariants": ["oui c'est ca le petit dejeuner est compris"],
+        "hintPt": "'compris' = incluído."
+      },
+      {
+        "id": "f5x",
+        "speaker": "partner",
+        "partnerName": "Réceptionniste",
+        "text": "Oui, il est servi de sept heures à dix heures.",
+        "reading": "ui, il é sér-vi dê sé-têr a di-zêr.",
+        "translationPt": "Sim, é servido das sete às dez."
+      },
+      {
+        "id": "f6x",
+        "speaker": "user",
+        "text": "Merci beaucoup, bonne soirée",
+        "reading": "mér-ci bô-cu, bón soá-rê",
+        "translationPt": "Muito obrigado, boa noite.",
+        "acceptedVariants": ["merci beaucoup bonne soiree"],
+        "hintPt": "'bonne soirée' se diz ao se despedir à noite."
+      }
+    ]
+  },
+  {
+    "id": "dlg-ja-konbini",
+    "language": "ja",
+    "level": "iniciante",
+    "title": "Konbini em Osaka",
+    "location": "Namba, Osaka",
+    "summaryPt": "Pergunte o preço, aceite aquecer o bentô e recuse a sacola com educação.",
+    "xpReward": 55,
+    "sizeKb": 22,
+    "turns": [
+      {
+        "id": "j1x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "いらっしゃいませ！",
+        "reading": "Irasshaimase!",
+        "translationPt": "Bem-vindo!"
+      },
+      {
+        "id": "j2x",
+        "speaker": "user",
+        "text": "すみません、これはいくらですか",
+        "reading": "Sumimasen, kore wa ikura desu ka?",
+        "translationPt": "Com licença, quanto custa isto?",
+        "acceptedVariants": ["sumimasen kore wa ikura desu ka", "これはいくらですか"],
+        "hintPt": "'いくら' (ikura) = quanto."
+      },
+      {
+        "id": "j3x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "四百八十円です。温めますか？",
+        "reading": "Yonhyaku hachijū en desu. Atatamemasu ka?",
+        "translationPt": "São 480 ienes. Quer que esquente?"
+      },
+      {
+        "id": "j4x",
+        "speaker": "user",
+        "text": "はい、お願いします",
+        "reading": "Hai, onegaishimasu",
+        "translationPt": "Sim, por favor.",
+        "acceptedVariants": ["hai onegaishimasu"],
+        "hintPt": "'お願いします' aceita uma oferta com educação."
+      },
+      {
+        "id": "j5x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "袋はご利用ですか？",
+        "reading": "Fukuro wa goriyō desu ka?",
+        "translationPt": "Vai usar sacola?"
+      },
+      {
+        "id": "j6x",
+        "speaker": "user",
+        "text": "いいえ、大丈夫です",
+        "reading": "Iie, daijōbu desu",
+        "translationPt": "Não, tudo bem.",
+        "acceptedVariants": ["iie daijoubu desu", "iie daijobu desu"],
+        "hintPt": "'大丈夫です' é um jeito educado de recusar."
+      }
+    ]
+  },
+  {
+    "id": "dlg-ko-restaurante",
+    "language": "ko",
+    "level": "basico",
+    "title": "Jantar em Hongdae",
+    "location": "Hongdae, Seul",
+    "summaryPt": "Diga quantas pessoas são, peça os pratos e escolha o nível de pimenta.",
+    "xpReward": 60,
+    "sizeKb": 23,
+    "turns": [
+      {
+        "id": "k1x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "어서 오세요! 몇 분이세요?",
+        "reading": "Eoseo oseyo! Myeot buniseyo?",
+        "translationPt": "Bem-vindos! Quantas pessoas?"
+      },
+      {
+        "id": "k2x",
+        "speaker": "user",
+        "text": "두 명이에요",
+        "reading": "Du myeongieyo",
+        "translationPt": "Somos dois.",
+        "acceptedVariants": ["du myeongieyo", "두 명이요"],
+        "hintPt": "Pessoas se contam com números nativos: 한 명, 두 명."
+      },
+      {
+        "id": "k3x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "이쪽으로 앉으세요. 뭐 드릴까요?",
+        "reading": "Ijjogeuro anjeuseyo. Mwo deurilkkayo?",
+        "translationPt": "Sentem-se aqui. O que vão querer?"
+      },
+      {
+        "id": "k4x",
+        "speaker": "user",
+        "text": "비빔밥 두 개 주세요",
+        "reading": "Bibimbap du gae juseyo",
+        "translationPt": "Dois bibimbaps, por favor.",
+        "acceptedVariants": ["bibimbap du gae juseyo"],
+        "hintPt": "'개' (gae) é o classificador genérico."
+      },
+      {
+        "id": "k5x",
+        "speaker": "partner",
+        "partnerName": "Atendente",
+        "text": "네, 맵게 해 드릴까요?",
+        "reading": "Ne, maepge hae deurilkkayo?",
+        "translationPt": "Certo, quer apimentado?"
+      },
+      {
+        "id": "k6x",
+        "speaker": "user",
+        "text": "조금만 맵게 해 주세요",
+        "reading": "Jogeumman maepge hae juseyo",
+        "translationPt": "Só um pouco apimentado, por favor.",
+        "acceptedVariants": ["jogeumman maepge hae juseyo", "조금만 맵게 해주세요"],
+        "hintPt": "'조금만' = só um pouco."
+      }
+    ]
+  },
+  {
+    "id": "dlg-zh-taxi",
+    "language": "zh",
+    "level": "basico",
+    "title": "Táxi para o Bund",
+    "location": "Xangai",
+    "summaryPt": "Diga o destino, tranquilize o motorista sobre o trânsito e pague pelo celular.",
+    "xpReward": 60,
+    "sizeKb": 22,
+    "turns": [
+      {
+        "id": "z1x",
+        "speaker": "partner",
+        "partnerName": "Motorista",
+        "text": "你好，去哪儿？",
+        "reading": "Nǐ hǎo, qù nǎr?",
+        "translationPt": "Olá, para onde?"
+      },
+      {
+        "id": "z2x",
+        "speaker": "user",
+        "text": "师傅，请去外滩",
+        "reading": "Shīfu, qǐng qù Wàitān",
+        "translationPt": "Motorista, para o Bund, por favor.",
+        "acceptedVariants": ["shifu qing qu waitan"],
+        "hintPt": "'外滩' (Wàitān) é o Bund, a orla histórica de Xangai."
+      },
+      {
+        "id": "z3x",
+        "speaker": "partner",
+        "partnerName": "Motorista",
+        "text": "好的。现在有点儿堵车，大概二十分钟。",
+        "reading": "Hǎo de. Xiànzài yǒudiǎnr dǔchē, dàgài èrshí fēnzhōng.",
+        "translationPt": "Certo. Está com um pouco de trânsito, uns vinte minutos."
+      },
+      {
+        "id": "z4x",
+        "speaker": "user",
+        "text": "没关系，不着急",
+        "reading": "Méi guānxi, bù zháojí",
+        "translationPt": "Sem problema, não tenho pressa.",
+        "acceptedVariants": ["mei guanxi bu zhaoji"],
+        "hintPt": "'不着急' = não tenho pressa."
+      },
+      {
+        "id": "z5x",
+        "speaker": "partner",
+        "partnerName": "Motorista",
+        "text": "到了。一共四十二块。",
+        "reading": "Dào le. Yígòng sìshí’èr kuài.",
+        "translationPt": "Chegamos. Ao todo, 42 yuans."
+      },
+      {
+        "id": "z6x",
+        "speaker": "user",
+        "text": "可以用手机支付吗",
+        "reading": "Kěyǐ yòng shǒujī zhīfù ma?",
+        "translationPt": "Posso pagar pelo celular?",
+        "acceptedVariants": ["keyi yong shouji zhifu ma"],
+        "hintPt": "'手机支付' = pagamento pelo celular."
+      }
+    ]
   }
 ]

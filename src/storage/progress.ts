@@ -1,5 +1,6 @@
 import {ALL_DIALOGS, ALL_LESSONS} from '../data/curriculum';
-import type {LanguageCode, ProficiencyLevel, UserProgress, WeakPhraseRecord} from '../types/language';
+import type {LanguageCode, ProficiencyLevel, ReviewCard, UserProgress} from '../types/language';
+import {markWeakPronunciation} from './review';
 
 const STORAGE_KEY = 'parle_ori_progress_v1';
 const OFFLINE_CACHE_NAME = 'parle-ori-offline-packs-v1';
@@ -20,7 +21,6 @@ export function getDaysAgoKey(daysAgo: number): string {
 export function createDefaultProgress(): UserProgress {
   const today = getTodayKey();
   return {
-    displayName: 'Você',
     selectedLanguage: 'fr',
     selectedLevel: 'iniciante',
     totalXp: 0,
@@ -38,7 +38,8 @@ export function createDefaultProgress(): UserProgress {
     pronunciationScores: [],
     bestSprintScore: 0,
     studyHistory: {},
-    weakPhrases: [],
+    reviewCards: [],
+    reviewsDone: 0,
     reminders: {
       enabled: false,
       preferredTime: '19:30',
@@ -56,13 +57,25 @@ export function loadProgress(): UserProgress {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return fallback;
-    const parsed = JSON.parse(raw) as Partial<UserProgress>;
+    const parsed = JSON.parse(raw) as Partial<UserProgress> & {
+      weakPhrases?: Array<{
+        id: string;
+        language: LanguageCode;
+        targetText: string;
+        reading: string;
+        meaningPt: string;
+        lastAccuracy: number;
+      }>;
+    };
     const today = getTodayKey();
     const sameDay = parsed.dailyXpDate === today;
 
+    // Campos de versões antigas que não existem mais
+    const {weakPhrases, displayName: _displayName, ...rest} = parsed as typeof parsed & {displayName?: string};
+
     return {
       ...fallback,
-      ...parsed,
+      ...rest,
       dailyXp: sameDay ? (parsed.dailyXp ?? 0) : 0,
       dailyXpDate: today,
       reminders: {
@@ -70,7 +83,10 @@ export function loadProgress(): UserProgress {
         ...(parsed.reminders ?? {}),
       },
       studyHistory: parsed.studyHistory ?? {},
-      weakPhrases: Array.isArray(parsed.weakPhrases) ? parsed.weakPhrases : [],
+      reviewCards: Array.isArray(parsed.reviewCards)
+        ? parsed.reviewCards
+        : migrateWeakPhrases(weakPhrases, today),
+      reviewsDone: parsed.reviewsDone ?? 0,
       completedLessonIds: Array.isArray(parsed.completedLessonIds) ? parsed.completedLessonIds : [],
       completedDialogIds: Array.isArray(parsed.completedDialogIds) ? parsed.completedDialogIds : [],
       offlinePackIds: Array.isArray(parsed.offlinePackIds) ? parsed.offlinePackIds : fallback.offlinePackIds,
@@ -80,6 +96,27 @@ export function loadProgress(): UserProgress {
   } catch {
     return fallback;
   }
+}
+
+/** Versões antigas guardavam só as "frases fracas"; viram cartões para revisar hoje. */
+function migrateWeakPhrases(
+  weak: Array<{id: string; language: LanguageCode; targetText: string; reading: string; meaningPt: string; lastAccuracy: number}> | undefined,
+  today: string
+): ReviewCard[] {
+  if (!Array.isArray(weak)) return [];
+  return weak.map((w) => ({
+    id: w.id,
+    language: w.language,
+    targetText: w.targetText,
+    reading: w.reading,
+    meaningPt: w.meaningPt,
+    box: 0,
+    dueDate: today,
+    reps: 0,
+    lapses: 0,
+    lastReviewed: null,
+    lastAccuracy: w.lastAccuracy,
+  }));
 }
 
 export function saveProgress(progress: UserProgress): void {
@@ -147,38 +184,17 @@ export function recordPronunciationAttempt(
     targetText: string;
     reading: string;
     meaningPt: string;
+    acceptedVariants?: string[];
+    phoneticTip?: string;
     accuracy: number;
   }
 ): UserProgress {
   const scores = [...progress.pronunciationScores, item.accuracy].slice(-40);
-  const existingIdx = progress.weakPhrases.findIndex((w) => w.id === item.id);
-  let nextWeak = [...progress.weakPhrases];
-
-  if (item.accuracy < 85) {
-    const record: WeakPhraseRecord = {
-      id: item.id,
-      language: item.language,
-      targetText: item.targetText,
-      reading: item.reading,
-      meaningPt: item.meaningPt,
-      lastAccuracy: item.accuracy,
-      attempts: existingIdx >= 0 ? nextWeak[existingIdx].attempts + 1 : 1,
-      updatedAt: new Date().toISOString(),
-    };
-    if (existingIdx >= 0) {
-      nextWeak[existingIdx] = record;
-    } else {
-      nextWeak = [record, ...nextWeak].slice(0, 12);
-    }
-  } else if (existingIdx >= 0) {
-    // Mastered above 85% -> clear from weak review queue
-    nextWeak.splice(existingIdx, 1);
-  }
-
+  const {accuracy, ...seed} = item;
   return {
     ...progress,
     pronunciationScores: scores,
-    weakPhrases: nextWeak,
+    reviewCards: markWeakPronunciation(progress.reviewCards, seed, accuracy),
   };
 }
 

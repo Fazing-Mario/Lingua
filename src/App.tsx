@@ -8,7 +8,7 @@ import {
   MessageSquare,
   Mic,
   Play,
-  Trophy,
+  RotateCcw,
   WifiOff,
   X,
   Zap,
@@ -17,8 +17,9 @@ import {
   LANGUAGE_LIST,
   LANGUAGES,
   LEVEL_LABELS,
+  ALL_DIALOGS,
+  ALL_LESSONS,
   getDialogsForLanguage,
-  getLeagueInfo,
   getLessonsForLanguage,
 } from './data/curriculum';
 import {useOnlineStatus} from './hooks/useOnlineStatus';
@@ -30,21 +31,22 @@ import {
   saveProgress,
   syncOfflinePackToCache,
 } from './storage/progress';
-import type {LanguageCode, LessonUnit, NavTab, ProficiencyLevel, UserProgress} from './types/language';
+import {addCards, cardSeedsFromDialog, cardSeedsFromLesson, getDueCards, gradeCard} from './storage/review';
+import type {LanguageCode, LessonUnit, NavTab, ProficiencyLevel, ReviewGrade, UserProgress} from './types/language';
 import {AIConversationStudio} from './ui/AIConversationStudio';
 import {DialogStudio} from './ui/DialogStudio';
 import {LessonPlayer} from './ui/LessonPlayer';
 import {OfflineIndicator, PWAInstallButton} from './ui/PWAControls';
 import {QuickSprintView} from './ui/QuickSprintView';
-import {RankingRewardsView} from './ui/RankingRewardsView';
+import {ReviewView, XP_PER_REVIEW} from './ui/ReviewView';
 import {StudySettingsModal} from './ui/StudySettingsModal';
 
 const NAV_ITEMS: {id: NavTab; label: string}[] = [
   {id: 'trilha', label: 'Trilha'},
+  {id: 'revisao', label: 'Revisão'},
   {id: 'dialogos', label: 'Diálogos'},
   {id: 'desafio', label: 'Desafio'},
   {id: 'conversa', label: 'Conversa IA'},
-  {id: 'ranking', label: 'Ranking'},
 ];
 
 export default function App() {
@@ -140,6 +142,8 @@ export default function App() {
       targetText: string;
       reading: string;
       meaningPt: string;
+      acceptedVariants?: string[];
+      phoneticTip?: string;
       accuracy: number;
     }) => {
       setProgress((prev) => recordPronunciationAttempt(prev, payload));
@@ -154,7 +158,9 @@ export default function App() {
         const completedLessonIds = prev.completedLessonIds.includes(lessonId)
           ? prev.completedLessonIds
           : [...prev.completedLessonIds, lessonId];
-        return {...withXp, completedLessonIds};
+        const lesson = ALL_LESSONS.find((l) => l.id === lessonId);
+        const reviewCards = lesson ? addCards(withXp.reviewCards, cardSeedsFromLesson(lesson)) : withXp.reviewCards;
+        return {...withXp, completedLessonIds, reviewCards};
       });
     },
     []
@@ -166,9 +172,32 @@ export default function App() {
       const completedDialogIds = prev.completedDialogIds.includes(dialogId)
         ? prev.completedDialogIds
         : [...prev.completedDialogIds, dialogId];
-      return {...withXp, completedDialogIds};
+      const dialog = ALL_DIALOGS.find((d) => d.id === dialogId);
+      const reviewCards = dialog ? addCards(withXp.reviewCards, cardSeedsFromDialog(dialog)) : withXp.reviewCards;
+      return {...withXp, completedDialogIds, reviewCards};
     });
   }, []);
+
+  const handleGradeCard = useCallback((cardId: string, grade: ReviewGrade) => {
+    setProgress((prev) => {
+      const withXp = applyXpGain(prev, XP_PER_REVIEW);
+      return {
+        ...withXp,
+        reviewsDone: prev.reviewsDone + 1,
+        reviewCards: prev.reviewCards.map((c) => (c.id === cardId ? gradeCard(c, grade) : c)),
+      };
+    });
+  }, []);
+
+  const handleFinishReviewSession = useCallback(
+    (reviewed: number) => {
+      showNotification(
+        'Revisão concluída',
+        `${reviewed} frase(s) revisada(s), +${reviewed * XP_PER_REVIEW} XP. As próximas datas já foram agendadas.`
+      );
+    },
+    [showNotification]
+  );
 
   const handleFinishSprint = useCallback((score: number, xpEarned: number) => {
     setProgress((prev) => {
@@ -233,23 +262,22 @@ export default function App() {
 
   const dailyPct = Math.min(100, Math.round((progress.dailyXp / progress.dailyGoalXp) * 100));
   const avgPronunciation = getAveragePronunciation(progress.pronunciationScores);
-  const league = getLeagueInfo(progress.totalXp);
+  const dueToday = getDueCards(progress.reviewCards);
+  const dueTodayLang = dueToday.filter((c) => c.language === progress.selectedLanguage);
 
   const smartReminderHint = useMemo(() => {
     if (bannerDismissed) return null;
-    if (progress.weakPhrases.length > 0) {
-      const top = progress.weakPhrases[0];
+    if (dueToday.length > 0) {
+      const lang = dueTodayLang.length > 0 ? progress.selectedLanguage : dueToday[0].language;
+      const count = dueToday.filter((c) => c.language === lang).length;
       return {
-        label: 'Reforço inteligente de pronúncia',
-        text: `Sua precisão em “${top.targetText}” (${LANGUAGES[top.language].name}) foi ${top.lastAccuracy}%. Pratique novamente para consolidar.`,
-        actionLabel: 'Praticar agora',
+        label: 'Revisão espaçada do dia',
+        text: `${count} frase(s) de ${LANGUAGES[lang].name} vencem hoje. Revisar agora é o que fixa o que você já aprendeu.`,
+        actionLabel: 'Revisar agora',
         action: () => {
-          setProgress((prev) => ({...prev, selectedLanguage: top.language}));
-          setActiveTab('trilha');
-          const match = getLessonsForLanguage(top.language).find((l) =>
-            l.exercises.some((ex) => ex.id === top.id)
-          );
-          if (match) setActiveLesson(match);
+          setProgress((prev) => ({...prev, selectedLanguage: lang}));
+          setActiveLesson(null);
+          setActiveTab('revisao');
         },
       };
     }
@@ -266,7 +294,7 @@ export default function App() {
       };
     }
     return null;
-  }, [bannerDismissed, progress.weakPhrases, progress.dailyXp, progress.dailyGoalXp]);
+  }, [bannerDismissed, dueToday, dueTodayLang.length, progress.selectedLanguage, progress.dailyXp, progress.dailyGoalXp]);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F7F5] text-[#141619]">
@@ -303,6 +331,11 @@ export default function App() {
                   }`}
                 >
                   {item.label}
+                  {item.id === 'revisao' && dueTodayLang.length > 0 && (
+                    <span className="ml-1.5 rounded-full bg-[#2563EB] px-1.5 py-0.5 font-mono text-[10px] font-semibold text-white tabular-nums">
+                      {dueTodayLang.length}
+                    </span>
+                  )}
                   {active && (
                     <span className="absolute inset-x-0 bottom-0 h-0.5 bg-[#2563EB]" />
                   )}
@@ -403,7 +436,7 @@ export default function App() {
                   <div className="lg:col-span-7 rounded-2xl border border-[#E4E6EA] bg-white p-7 md:p-9 flex flex-col justify-between gap-6">
                     <div className="space-y-3">
                       <p className="text-xs font-medium text-[#64748B]">
-                        {activeLang.name} ({activeLang.nativeName}) · {LEVEL_LABELS[progress.selectedLevel].label} ({LEVEL_LABELS[progress.selectedLevel].code}) · {league.leagueName}
+                        {activeLang.name} ({activeLang.nativeName}) · {LEVEL_LABELS[progress.selectedLevel].label} ({LEVEL_LABELS[progress.selectedLevel].code})
                       </p>
                       <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-[#141619] leading-[1.15]">
                         Fale {activeLang.name.toLowerCase()} em voz alta com correção real desde o primeiro minuto
@@ -506,7 +539,7 @@ export default function App() {
                       {progress.totalXp} XP
                     </p>
                     <p className="text-xs text-[#64748B]">
-                      +{progress.dailyXp} XP hoje · {league.leagueName}
+                      +{progress.dailyXp} XP hoje
                     </p>
                   </div>
 
@@ -730,12 +763,12 @@ export default function App() {
               />
             )}
 
-            {activeTab === 'ranking' && (
-              <RankingRewardsView
+            {activeTab === 'revisao' && (
+              <ReviewView
                 progress={progress}
-                onUpdateDisplayName={(displayName) =>
-                  setProgress((prev) => ({...prev, displayName}))
-                }
+                onGradeCard={handleGradeCard}
+                onFinishSession={handleFinishReviewSession}
+                onSelectLanguage={handleSelectLanguage}
                 onClaimReward={handleClaimReward}
                 onJumpToPractice={() => setActiveTab('trilha')}
               />
@@ -760,10 +793,10 @@ export default function App() {
         <div className="grid grid-cols-5 h-14">
           {[
             {id: 'trilha' as NavTab, label: 'Trilha', icon: BookOpen},
+            {id: 'revisao' as NavTab, label: 'Revisão', icon: RotateCcw},
             {id: 'dialogos' as NavTab, label: 'Diálogos', icon: Mic},
             {id: 'desafio' as NavTab, label: 'Desafio', icon: Zap},
             {id: 'conversa' as NavTab, label: 'IA', icon: MessageSquare},
-            {id: 'ranking' as NavTab, label: 'Ranking', icon: Trophy},
           ].map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
@@ -779,7 +812,14 @@ export default function App() {
                   active ? 'text-[#2563EB]' : 'text-[#64748B]'
                 }`}
               >
-                <Icon className="h-4 w-4" />
+                <span className="relative">
+                  <Icon className="h-4 w-4" />
+                  {item.id === 'revisao' && dueTodayLang.length > 0 && (
+                    <span className="absolute -top-1.5 -right-2.5 rounded-full bg-[#2563EB] px-1 font-mono text-[9px] font-semibold leading-tight text-white tabular-nums">
+                      {dueTodayLang.length}
+                    </span>
+                  )}
+                </span>
                 <span>{item.label}</span>
               </button>
             );

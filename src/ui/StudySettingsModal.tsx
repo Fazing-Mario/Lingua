@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import {Bell, CheckCircle2, Download, Trash2, WifiOff, X} from 'lucide-react';
 import {ALL_DIALOGS, ALL_LESSONS, LANGUAGES} from '../data/curriculum';
+import {getDueCards} from '../storage/review';
 import type {ReminderSettings, UserProgress} from '../types/language';
 
 interface StudySettingsModalProps {
@@ -58,11 +59,11 @@ export function StudySettingsModal({
 
   const buildSmartMessage = () => {
     const remaining = Math.max(0, progress.dailyGoalXp - progress.dailyXp);
-    if (progress.reminders.weakPhraseReview && progress.weakPhrases.length > 0) {
-      const topWeak = progress.weakPhrases[0];
+    const due = getDueCards(progress.reviewCards);
+    if (progress.reminders.weakPhraseReview && due.length > 0) {
       return {
-        title: `Revisão rápida de ${LANGUAGES[topWeak.language].name}`,
-        body: `Reforce a pronúncia de "${topWeak.targetText}" (${topWeak.lastAccuracy}%) em menos de 2 minutos.`,
+        title: `${due.length} frase(s) para revisar hoje`,
+        body: `Sua revisão espaçada de ${LANGUAGES[due[0].language].name} está esperando. Leva poucos minutos.`,
       };
     }
     if (progress.reminders.streakGuard && remaining > 0) {
@@ -203,7 +204,7 @@ export function StudySettingsModal({
                 <div>
                   <p className="font-medium text-[#141619]">Revisão espaçada de pronúncia</p>
                   <p className="text-xs text-[#64748B]">
-                    Prioriza lembretes das frases em que sua precisão vocal ficou abaixo de 85%.
+                    Avisa quando há frases da revisão espaçada vencendo no dia.
                   </p>
                 </div>
                 <input

@@ -137,5 +137,437 @@
         "phoneticTip": "O ritmo do japonês é silábico regular: evite acentuar forte demais uma única sílaba."
       }
     ]
+  },
+  {
+    "id": "ja-a1-konbini",
+    "language": "ja",
+    "level": "iniciante",
+    "order": 4,
+    "title": "Compras na Konbini",
+    "scenario": "Preços, sacola e formas de pagamento",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-a1-konbini-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Quanto custa isto?'",
+        "targetText": "これはいくらですか",
+        "reading": "Kore wa ikura desu ka?",
+        "meaningPt": "Quanto custa isto?",
+        "acceptedVariants": ["kore wa ikura desu ka"],
+        "phoneticTip": "O 'ka' final transforma a frase em pergunta."
+      },
+      {
+        "id": "ja-a1-konbini-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Não preciso de sacola.'",
+        "targetText": "袋はいりません",
+        "reading": "Fukuro wa irimasen",
+        "meaningPt": "Não preciso de sacola.",
+        "tokens": ["袋は", "いりません", "ください"],
+        "phoneticTip": "'いりません' (irimasen) = 'não preciso'."
+      },
+      {
+        "id": "ja-a1-konbini-3",
+        "kind": "listen_choice",
+        "promptPt": "O atendente pergunta sobre o seu bentô. Escolha a resposta.",
+        "targetText": "温めますか",
+        "reading": "Atatamemasu ka?",
+        "meaningPt": "Quer que esquente?",
+        "phoneticTip": "Na konbini, perguntam se você quer o bentô aquecido.",
+        "choices": [
+          {
+            "text": "はい、お願いします。",
+            "reading": "Hai, onegaishimasu.",
+            "meaningPt": "Sim, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "三百円です。",
+            "reading": "Sanbyaku en desu.",
+            "meaningPt": "São 300 ienes.",
+            "isCorrect": false
+          },
+          {
+            "text": "駅はどこですか。",
+            "reading": "Eki wa doko desu ka?",
+            "meaningPt": "Onde fica a estação?",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a1-konbini-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Posso pagar com cartão?'",
+        "targetText": "カードで払えますか",
+        "reading": "Kādo de haraemasu ka?",
+        "meaningPt": "Posso pagar com cartão?",
+        "acceptedVariants": ["kado de haraemasu ka", "カードではらえますか"],
+        "phoneticTip": "'で' (de) indica o meio: 'カードで' = com cartão."
+      }
+    ]
+  },
+  {
+    "id": "ja-a1-apresentacao",
+    "language": "ja",
+    "level": "iniciante",
+    "order": 5,
+    "title": "Apresentando-se",
+    "scenario": "Nome, origem e profissão",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-a1-apresentacao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Muito prazer, sou a Maria.'",
+        "targetText": "はじめまして、マリアです",
+        "reading": "Hajimemashite, Maria desu",
+        "meaningPt": "Muito prazer, sou a Maria.",
+        "acceptedVariants": ["hajimemashite maria desu"],
+        "phoneticTip": "Troque 'Maria' pelo seu nome. O 'u' de 'desu' quase some: 'dess'."
+      },
+      {
+        "id": "ja-a1-apresentacao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu vim do Brasil.'",
+        "targetText": "ブラジルから来ました",
+        "reading": "Burajiru kara kimashita",
+        "meaningPt": "Eu vim do Brasil.",
+        "tokens": ["ブラジル", "から", "来ました", "へ"],
+        "phoneticTip": "'から' (kara) indica origem: 'de'."
+      },
+      {
+        "id": "ja-a1-apresentacao-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha uma resposta adequada.",
+        "targetText": "お仕事は何ですか",
+        "reading": "Oshigoto wa nan desu ka?",
+        "meaningPt": "Qual é o seu trabalho?",
+        "phoneticTip": "'仕事' (shigoto) = trabalho; o 'お' deixa a pergunta educada.",
+        "choices": [
+          {
+            "text": "エンジニアです。",
+            "reading": "Enjinia desu.",
+            "meaningPt": "Sou engenheiro(a).",
+            "isCorrect": true
+          },
+          {
+            "text": "二十五歳です。",
+            "reading": "Nijūgo-sai desu.",
+            "meaningPt": "Tenho 25 anos.",
+            "isCorrect": false
+          },
+          {
+            "text": "東京に住んでいます。",
+            "reading": "Tōkyō ni sunde imasu.",
+            "meaningPt": "Moro em Tóquio.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a1-apresentacao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Prazer, conto com você.'",
+        "targetText": "よろしくお願いします",
+        "reading": "Yoroshiku onegaishimasu",
+        "meaningPt": "Prazer, conto com você.",
+        "acceptedVariants": ["yoroshiku onegaishimasu", "よろしくおねがいします"],
+        "phoneticTip": "Frase que fecha qualquer apresentação no Japão."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-direcoes",
+    "language": "ja",
+    "level": "basico",
+    "order": 6,
+    "title": "Pedindo Direções",
+    "scenario": "Encontrar a estação e entender o caminho",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-a2-direcoes-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Com licença, onde fica a estação?'",
+        "targetText": "すみません、駅はどこですか",
+        "reading": "Sumimasen, eki wa doko desu ka?",
+        "meaningPt": "Com licença, onde fica a estação?",
+        "acceptedVariants": ["sumimasen eki wa doko desu ka"],
+        "phoneticTip": "'すみません' chama a atenção de alguém com educação."
+      },
+      {
+        "id": "ja-a2-direcoes-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Siga em frente, por favor.'",
+        "targetText": "まっすぐ行ってください",
+        "reading": "Massugu itte kudasai",
+        "meaningPt": "Siga em frente, por favor.",
+        "tokens": ["まっすぐ", "行って", "ください", "右"],
+        "phoneticTip": "Consoante dobrada: 'massugu' tem uma pausa curta antes do 's'."
+      },
+      {
+        "id": "ja-a2-direcoes-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a orientação e escolha o caminho certo.",
+        "targetText": "二つ目の角を右に曲がってください",
+        "reading": "Futatsume no kado o migi ni magatte kudasai",
+        "meaningPt": "Vire à direita na segunda esquina.",
+        "phoneticTip": "'右' (migi) = direita; '左' (hidari) = esquerda.",
+        "choices": [
+          {
+            "text": "Vire à direita na segunda esquina.",
+            "reading": "futatsume · migi",
+            "meaningPt": "Caminho correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Vire à esquerda na primeira esquina.",
+            "reading": "hitotsume · hidari",
+            "meaningPt": "Direção errada.",
+            "isCorrect": false
+          },
+          {
+            "text": "Atravesse a ponte e siga em frente.",
+            "reading": "hashi · massugu",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-direcoes-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Quantos minutos a pé daqui?'",
+        "targetText": "ここから歩いて何分ですか",
+        "reading": "Koko kara aruite nanpun desu ka?",
+        "meaningPt": "Quantos minutos a pé daqui?",
+        "acceptedVariants": ["koko kara aruite nanpun desu ka"],
+        "phoneticTip": "'何分' lê-se 'nanpun' (quantos minutos)."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-hotel",
+    "language": "ja",
+    "level": "basico",
+    "order": 7,
+    "title": "Hotel e Ryokan",
+    "scenario": "Check-in, horários e bagagem",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-a2-hotel-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'O check-in, por favor.'",
+        "targetText": "チェックインをお願いします",
+        "reading": "Chekkuin o onegaishimasu",
+        "meaningPt": "O check-in, por favor.",
+        "acceptedVariants": ["chekkuin o onegaishimasu", "ちぇっくいんをおねがいします"],
+        "phoneticTip": "'お願いします' é o jeito educado de pedir qualquer coisa."
+      },
+      {
+        "id": "ja-a2-hotel-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'A partir de que horas é o café da manhã?'",
+        "targetText": "朝ごはんは何時からですか",
+        "reading": "Asagohan wa nanji kara desu ka?",
+        "meaningPt": "A partir de que horas é o café da manhã?",
+        "tokens": ["朝ごはんは", "何時", "から", "ですか", "まで"],
+        "phoneticTip": "'何時' (nanji) = que horas; 'から' = a partir de."
+      },
+      {
+        "id": "ja-a2-hotel-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a recepção e escolha a informação certa.",
+        "targetText": "お部屋は三階です",
+        "reading": "Oheya wa sangai desu",
+        "meaningPt": "O quarto fica no terceiro andar.",
+        "phoneticTip": "Andares: 一階 (ikkai), 二階 (nikai), 三階 (sangai).",
+        "choices": [
+          {
+            "text": "O quarto fica no 3º andar.",
+            "reading": "sangai",
+            "meaningPt": "Informação do áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "O quarto fica no 1º andar.",
+            "reading": "ikkai",
+            "meaningPt": "Andar errado.",
+            "isCorrect": false
+          },
+          {
+            "text": "O quarto ainda não está pronto.",
+            "reading": "mada desu",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-hotel-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Vocês podem guardar minha bagagem?'",
+        "targetText": "荷物を預かってもらえますか",
+        "reading": "Nimotsu o azukatte moraemasu ka?",
+        "meaningPt": "Vocês podem guardar minha bagagem?",
+        "acceptedVariants": ["nimotsu o azukatte moraemasu ka"],
+        "phoneticTip": "'〜てもらえますか' é um jeito educado de pedir um favor."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-rotina",
+    "language": "ja",
+    "level": "basico",
+    "order": 8,
+    "title": "Rotina e Tempo",
+    "scenario": "Horários, passado e conversa sobre o clima",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-a2-rotina-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu acordo às sete toda manhã.'",
+        "targetText": "毎朝七時に起きます",
+        "reading": "Maiasa shichiji ni okimasu",
+        "meaningPt": "Eu acordo às sete toda manhã.",
+        "acceptedVariants": ["maiasa shichiji ni okimasu", "まいあさしちじにおきます"],
+        "phoneticTip": "'に' marca o horário: '七時に' = às sete."
+      },
+      {
+        "id": "ja-a2-rotina-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'No fim de semana vejo filmes com amigos.'",
+        "targetText": "週末は友達と映画を見ます",
+        "reading": "Shūmatsu wa tomodachi to eiga o mimasu",
+        "meaningPt": "No fim de semana vejo filmes com amigos.",
+        "tokens": ["週末は", "友達と", "映画を", "見ます", "行きます"],
+        "phoneticTip": "'と' (to) = com (companhia)."
+      },
+      {
+        "id": "ja-a2-rotina-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta que faz sentido.",
+        "targetText": "昨日は何をしましたか",
+        "reading": "Kinō wa nani o shimashita ka?",
+        "meaningPt": "O que você fez ontem?",
+        "phoneticTip": "'〜ました' indica passado.",
+        "choices": [
+          {
+            "text": "家で日本語を勉強しました。",
+            "reading": "Ie de nihongo o benkyō shimashita.",
+            "meaningPt": "Estudei japonês em casa.",
+            "isCorrect": true
+          },
+          {
+            "text": "明日は休みです。",
+            "reading": "Ashita wa yasumi desu.",
+            "meaningPt": "Amanhã é folga.",
+            "isCorrect": false
+          },
+          {
+            "text": "コーヒーが好きです。",
+            "reading": "Kōhī ga suki desu.",
+            "meaningPt": "Gosto de café.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a2-rotina-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Hoje está muito quente, né?'",
+        "targetText": "今日はとても暑いですね",
+        "reading": "Kyō wa totemo atsui desu ne",
+        "meaningPt": "Hoje está muito quente, né?",
+        "acceptedVariants": ["kyou wa totemo atsui desu ne", "kyo wa totemo atsui desu ne"],
+        "phoneticTip": "O 'ね' (ne) final funciona como o nosso 'né?'."
+      }
+    ]
+  },
+  {
+    "id": "ja-b1-opiniao",
+    "language": "ja",
+    "level": "intermediario",
+    "order": 9,
+    "title": "Opiniões e Planos",
+    "scenario": "Interesses, desejos e pedir para falarem devagar",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ja-b1-opiniao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Tenho muito interesse pela cultura japonesa.'",
+        "targetText": "日本の文化にとても興味があります",
+        "reading": "Nihon no bunka ni totemo kyōmi ga arimasu",
+        "meaningPt": "Tenho muito interesse pela cultura japonesa.",
+        "acceptedVariants": ["nihon no bunka ni totemo kyoumi ga arimasu", "nihon no bunka ni totemo kyomi ga arimasu"],
+        "phoneticTip": "'〜に興味があります' = tenho interesse em ~."
+      },
+      {
+        "id": "ja-b1-opiniao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Estou pensando em ir ao Japão no ano que vem.'",
+        "targetText": "来年日本に行きたいと思っています",
+        "reading": "Rainen Nihon ni ikitai to omotte imasu",
+        "meaningPt": "Estou pensando em ir ao Japão no ano que vem.",
+        "tokens": ["来年", "日本に", "行きたい", "と思っています", "でした"],
+        "phoneticTip": "'〜たいと思っています' expressa um desejo que você vem considerando."
+      },
+      {
+        "id": "ja-b1-opiniao-3",
+        "kind": "listen_choice",
+        "promptPt": "Um amigo pede sua opinião. Escolha a resposta adequada.",
+        "targetText": "どう思いますか",
+        "reading": "Dō omoimasu ka?",
+        "meaningPt": "O que você acha?",
+        "phoneticTip": "'思う' (omou) = pensar, achar.",
+        "choices": [
+          {
+            "text": "いいと思います。",
+            "reading": "Ii to omoimasu.",
+            "meaningPt": "Acho que é bom.",
+            "isCorrect": true
+          },
+          {
+            "text": "三時です。",
+            "reading": "Sanji desu.",
+            "meaningPt": "São três horas.",
+            "isCorrect": false
+          },
+          {
+            "text": "駅の前です。",
+            "reading": "Eki no mae desu.",
+            "meaningPt": "Fica em frente à estação.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-b1-opiniao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Poderia falar um pouco mais devagar?'",
+        "targetText": "もう少しゆっくり話してもらえますか",
+        "reading": "Mō sukoshi yukkuri hanashite moraemasu ka?",
+        "meaningPt": "Poderia falar um pouco mais devagar?",
+        "acceptedVariants": ["mou sukoshi yukkuri hanashite moraemasu ka", "mo sukoshi yukkuri hanashite moraemasu ka"],
+        "phoneticTip": "Frase salva-vidas em conversas reais."
+      }
+    ]
   }
 ]

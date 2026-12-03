@@ -196,5 +196,437 @@
         "phoneticTip": "Em 'parce que', o 'e' do meio quase desaparece na fala cotidiana ('par-s-quê')."
       }
     ]
+  },
+  {
+    "id": "fr-a1-boulangerie",
+    "language": "fr",
+    "level": "iniciante",
+    "order": 5,
+    "title": "Padaria e Preços",
+    "scenario": "Pedir pães, entender valores e pagar",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-a1-boulangerie-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu gostaria de uma baguete e dois croissants.'",
+        "targetText": "Je voudrais une baguette et deux croissants",
+        "reading": "jê vu-dré iun ba-guét ê dê croá-ssãn",
+        "meaningPt": "Eu gostaria de uma baguete e dois croissants.",
+        "acceptedVariants": ["je voudrais une baguette et deux croissants"],
+        "phoneticTip": "Em 'voudrais' o 's' final é mudo: 'vu-dré'."
+      },
+      {
+        "id": "fr-a1-boulangerie-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu pago com cartão.'",
+        "targetText": "Je paie par carte",
+        "reading": "jê pé par cárt",
+        "meaningPt": "Eu pago com cartão.",
+        "tokens": ["Je", "paie", "par", "carte", "avec"],
+        "phoneticTip": "Em francês se paga 'par carte' (por cartão), não 'avec carte'."
+      },
+      {
+        "id": "fr-a1-boulangerie-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o valor que a atendente diz e escolha o preço certo.",
+        "targetText": "Ça fait trois euros cinquante",
+        "reading": "ça fé troá zê-rô çãn-cãnt",
+        "meaningPt": "Dá três euros e cinquenta.",
+        "phoneticTip": "'trois euros' tem ligação: o 's' vira 'z' — 'troá-zê-rô'.",
+        "choices": [
+          {
+            "text": "3,50 €",
+            "reading": "trois euros cinquante",
+            "meaningPt": "Valor dito no áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "13,50 €",
+            "reading": "treize euros cinquante",
+            "meaningPt": "'treize' é 13.",
+            "isCorrect": false
+          },
+          {
+            "text": "3,15 €",
+            "reading": "trois euros quinze",
+            "meaningPt": "'quinze' é 15.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a1-boulangerie-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Vocês aceitam cartão?'",
+        "targetText": "Vous acceptez la carte",
+        "reading": "vu za-ssép-tê la cárt",
+        "meaningPt": "Vocês aceitam cartão?",
+        "acceptedVariants": ["vous acceptez la carte"],
+        "phoneticTip": "Ligação: 'vous acceptez' soa 'vu-za-ssép-tê'."
+      }
+    ]
+  },
+  {
+    "id": "fr-a1-rotina",
+    "language": "fr",
+    "level": "iniciante",
+    "order": 6,
+    "title": "Família e Rotina",
+    "scenario": "Falar de irmãos, horários e fim de semana",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-a1-rotina-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu tenho um irmão e uma irmã.'",
+        "targetText": "J'ai un frère et une sœur",
+        "reading": "jé ãn frér ê iun sêr",
+        "meaningPt": "Eu tenho um irmão e uma irmã.",
+        "acceptedVariants": ["j'ai un frere et une soeur", "jai un frere et une soeur"],
+        "phoneticTip": "'sœur' tem o som de 'ê' com os lábios arredondados, como um bico."
+      },
+      {
+        "id": "fr-a1-rotina-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu me levanto às sete horas.'",
+        "targetText": "Je me lève à sept heures",
+        "reading": "jê mê lév a sé-têr",
+        "meaningPt": "Eu me levanto às sete horas.",
+        "tokens": ["Je", "me", "lève", "à", "sept", "heures", "suis"],
+        "phoneticTip": "'sept heures' se liga: 'sé-têr'."
+      },
+      {
+        "id": "fr-a1-rotina-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta de um colega e escolha a tradução.",
+        "targetText": "Qu'est-ce que tu fais le week-end",
+        "reading": "kés-kê tu fé lê ui-kénd",
+        "meaningPt": "O que você faz no fim de semana?",
+        "phoneticTip": "'Qu'est-ce que' soa como uma palavra só: 'kés-kê'.",
+        "choices": [
+          {
+            "text": "O que você faz no fim de semana?",
+            "reading": "Qu'est-ce que tu fais le week-end ?",
+            "meaningPt": "Tradução correta.",
+            "isCorrect": true
+          },
+          {
+            "text": "Onde você mora?",
+            "reading": "Où est-ce que tu habites ?",
+            "meaningPt": "Outra pergunta.",
+            "isCorrect": false
+          },
+          {
+            "text": "Quantos anos você tem?",
+            "reading": "Tu as quel âge ?",
+            "meaningPt": "Outra pergunta.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a1-rotina-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'No fim de semana, eu pratico esporte com meus amigos.'",
+        "targetText": "Le week-end, je fais du sport avec mes amis",
+        "reading": "lê ui-kénd, jê fé du spór a-vék mé za-mi",
+        "meaningPt": "No fim de semana, eu pratico esporte com meus amigos.",
+        "acceptedVariants": ["le week end je fais du sport avec mes amis"],
+        "phoneticTip": "'mes amis' tem ligação: 'mé-za-mi'."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-hotel",
+    "language": "fr",
+    "level": "basico",
+    "order": 7,
+    "title": "Check-in no Hotel",
+    "scenario": "Reserva, horários e problemas no quarto",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-a2-hotel-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Bom dia, tenho uma reserva no nome de Silva.'",
+        "targetText": "Bonjour, j'ai une réservation au nom de Silva",
+        "reading": "bôn-jur, jé iun rê-zér-va-ciôn ô nôn dê Silva",
+        "meaningPt": "Bom dia, tenho uma reserva no nome de Silva.",
+        "acceptedVariants": ["bonjour j'ai une reservation au nom de silva"],
+        "phoneticTip": "O 'm' de 'nom' não soa, só nasaliza o 'o': 'nôn'."
+      },
+      {
+        "id": "fr-a2-hotel-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'A que horas é o café da manhã?'",
+        "targetText": "À quelle heure est le petit-déjeuner",
+        "reading": "a ké-lêr é lê pê-ti dê-jê-nê",
+        "meaningPt": "A que horas é o café da manhã?",
+        "tokens": ["À", "quelle", "heure", "est", "le", "petit-déjeuner", "où"],
+        "phoneticTip": "'quelle heure' se liga: 'ké-lêr'."
+      },
+      {
+        "id": "fr-a2-hotel-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a recepcionista e escolha a informação certa.",
+        "targetText": "Votre chambre est au troisième étage",
+        "reading": "vó-trê chãn-brê é tô troá-zi-ém ê-táj",
+        "meaningPt": "Seu quarto fica no terceiro andar.",
+        "phoneticTip": "'troisième' = terceiro; 'étage' = andar.",
+        "choices": [
+          {
+            "text": "Seu quarto fica no terceiro andar.",
+            "reading": "troisième étage",
+            "meaningPt": "Informação do áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "O café é servido até as dez.",
+            "reading": "jusqu'à dix heures",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "O elevador está quebrado.",
+            "reading": "l'ascenseur est en panne",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-hotel-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'O ar-condicionado não funciona.'",
+        "targetText": "La climatisation ne marche pas",
+        "reading": "la cli-ma-ti-za-ciôn nê márch pá",
+        "meaningPt": "O ar-condicionado não funciona.",
+        "acceptedVariants": ["la climatisation ne marche pas", "la clim ne marche pas"],
+        "phoneticTip": "'marcher' (andar) também significa 'funcionar' para aparelhos."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-restaurante",
+    "language": "fr",
+    "level": "basico",
+    "order": 8,
+    "title": "Reserva e Pedido no Restaurante",
+    "scenario": "Reservar, pedir recomendação e avisar alergias",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-a2-restaurante-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu gostaria de reservar uma mesa para duas pessoas hoje à noite.'",
+        "targetText": "Je voudrais réserver une table pour deux personnes ce soir",
+        "reading": "jê vu-dré rê-zér-vê iun tá-blê pur dê pér-són sê soár",
+        "meaningPt": "Eu gostaria de reservar uma mesa para duas pessoas hoje à noite.",
+        "acceptedVariants": ["je voudrais reserver une table pour deux personnes ce soir"],
+        "phoneticTip": "'ce soir' = hoje à noite."
+      },
+      {
+        "id": "fr-a2-restaurante-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'O que o senhor me recomenda?'",
+        "targetText": "Qu'est-ce que vous me conseillez",
+        "reading": "kés-kê vu mê côn-ssé-iê",
+        "meaningPt": "O que o senhor me recomenda?",
+        "tokens": ["Qu'est-ce", "que", "vous", "me", "conseillez", "menu"],
+        "phoneticTip": "Em 'conseillez', o 'ill' soa como 'i' rápido: 'côn-ssé-iê'."
+      },
+      {
+        "id": "fr-a2-restaurante-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o garçom e escolha o que ele perguntou.",
+        "targetText": "Vous avez choisi",
+        "reading": "vu za-vê choá-zi",
+        "meaningPt": "Já escolheram?",
+        "phoneticTip": "'vous avez' tem ligação: 'vu-za-vê'.",
+        "choices": [
+          {
+            "text": "Já escolheram?",
+            "reading": "Vous avez choisi ?",
+            "meaningPt": "Pergunta do garçom.",
+            "isCorrect": true
+          },
+          {
+            "text": "Querem a conta?",
+            "reading": "Vous voulez l'addition ?",
+            "meaningPt": "Outra pergunta.",
+            "isCorrect": false
+          },
+          {
+            "text": "Está tudo bem?",
+            "reading": "Tout va bien ?",
+            "meaningPt": "Outra pergunta.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-restaurante-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu sou alérgico a frutos do mar.'",
+        "targetText": "Je suis allergique aux fruits de mer",
+        "reading": "jê sui za-lér-jic ô frui dê mér",
+        "meaningPt": "Eu sou alérgico a frutos do mar.",
+        "acceptedVariants": ["je suis allergique aux fruits de mer"],
+        "phoneticTip": "'suis allergique' tem ligação: 'sui-za-lér-jic'."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-farmacia",
+    "language": "fr",
+    "level": "basico",
+    "order": 9,
+    "title": "Saúde e Farmácia",
+    "scenario": "Descrever sintomas e entender a posologia",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-a2-farmacia-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Estou com dor de cabeça.'",
+        "targetText": "J'ai mal à la tête",
+        "reading": "jé mal a la tét",
+        "meaningPt": "Estou com dor de cabeça.",
+        "acceptedVariants": ["j'ai mal a la tete"],
+        "phoneticTip": "'avoir mal à' + parte do corpo = sentir dor: 'mal à la gorge' (garganta), 'mal au ventre' (barriga)."
+      },
+      {
+        "id": "fr-a2-farmacia-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Vocês têm algo para a tosse?'",
+        "targetText": "Avez-vous quelque chose contre la toux",
+        "reading": "a-vê vu kél-kê chôz côn-trê la tu",
+        "meaningPt": "Vocês têm algo para a tosse?",
+        "tokens": ["Avez-vous", "quelque", "chose", "contre", "la", "toux", "pour"],
+        "phoneticTip": "'toux' (tosse) soa 'tu': o 'x' final é mudo."
+      },
+      {
+        "id": "fr-a2-farmacia-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o farmacêutico e escolha a orientação correta.",
+        "targetText": "Prenez un comprimé trois fois par jour",
+        "reading": "prê-nê ãn côn-pri-mê troá foá par jur",
+        "meaningPt": "Tome um comprimido três vezes ao dia.",
+        "phoneticTip": "'trois fois par jour' = três vezes por dia.",
+        "choices": [
+          {
+            "text": "Tome um comprimido três vezes ao dia.",
+            "reading": "trois fois par jour",
+            "meaningPt": "Orientação do áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "Tome dois comprimidos antes de dormir.",
+            "reading": "avant de dormir",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Volte amanhã de manhã.",
+            "reading": "revenez demain matin",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-farmacia-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Onde fica a farmácia mais próxima?'",
+        "targetText": "Où est la pharmacie la plus proche",
+        "reading": "u é la far-ma-ci la plu próch",
+        "meaningPt": "Onde fica a farmácia mais próxima?",
+        "acceptedVariants": ["ou est la pharmacie la plus proche"],
+        "phoneticTip": "O 's' de 'plus' é mudo aqui: 'plu próch'."
+      }
+    ]
+  },
+  {
+    "id": "fr-b1-planos",
+    "language": "fr",
+    "level": "intermediario",
+    "order": 10,
+    "title": "Planos, Desejos e Hipóteses",
+    "scenario": "Condicional, opiniões e planos de viagem",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-b1-planos-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Se eu tivesse mais tempo, aprenderia japonês.'",
+        "targetText": "Si j'avais plus de temps, j'apprendrais le japonais",
+        "reading": "si ja-vé plu dê tãn, ja-prãn-dré lê ja-pô-né",
+        "meaningPt": "Se eu tivesse mais tempo, aprenderia japonês.",
+        "acceptedVariants": ["si j'avais plus de temps j'apprendrais le japonais"],
+        "phoneticTip": "Hipótese: 'si' + imparfait (avais) + conditionnel (apprendrais)."
+      },
+      {
+        "id": "fr-b1-planos-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu gostaria de morar em Paris um dia.'",
+        "targetText": "J'aimerais vivre à Paris un jour",
+        "reading": "jé-mê-ré vi-vrê a pa-ri ãn jur",
+        "meaningPt": "Eu gostaria de morar em Paris um dia.",
+        "tokens": ["J'aimerais", "vivre", "à", "Paris", "un", "jour", "en"],
+        "phoneticTip": "'J'aimerais' (eu gostaria) soa mais suave que 'je veux' (eu quero)."
+      },
+      {
+        "id": "fr-b1-planos-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a resposta da amiga sobre o passeio e escolha o sentido.",
+        "targetText": "Ça dépend de la météo",
+        "reading": "ça dê-pãn dê la mê-tê-ô",
+        "meaningPt": "Depende do tempo.",
+        "phoneticTip": "'la météo' = a previsão do tempo.",
+        "choices": [
+          {
+            "text": "Depende do tempo (clima).",
+            "reading": "ça dépend de la météo",
+            "meaningPt": "Sentido correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "Já está decidido.",
+            "reading": "c'est déjà décidé",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Prefiro ficar em casa.",
+            "reading": "je préfère rester chez moi",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-b1-planos-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Na minha opinião, é melhor viajar fora de temporada.'",
+        "targetText": "À mon avis, il vaut mieux voyager hors saison",
+        "reading": "a môn na-vi, il vô miê voa-ia-jê ór sé-zôn",
+        "meaningPt": "Na minha opinião, é melhor viajar fora de temporada.",
+        "acceptedVariants": ["a mon avis il vaut mieux voyager hors saison"],
+        "phoneticTip": "'il vaut mieux' = é melhor. Em 'hors', o 'h' e o 's' são mudos: 'ór'."
+      }
+    ]
   }
 ]

@@ -464,7 +464,7 @@ export function AIConversationStudio({
             </div>
 
             <div className="border-t border-[#E4E6EA] pt-4 text-xs text-[#64748B] leading-relaxed">
-              Cada turno respondido soma <strong className="text-[#141619]">+10 XP</strong> no seu progresso diário e no ranking da liga.
+              Cada turno respondido soma <strong className="text-[#141619]">+10 XP</strong> no seu progresso diário.
             </div>
           </aside>
         </div>

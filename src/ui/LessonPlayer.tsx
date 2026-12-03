@@ -10,10 +10,11 @@ import {
   Volume2,
   XCircle,
 } from 'lucide-react';
-import {comparePronunciation} from '../correction/compare';
+import {comparePronunciation, normalizeText} from '../correction/compare';
 import {LANGUAGES, LEVEL_LABELS} from '../data/curriculum';
 import {VoiceRecognizer, isSpeechRecognitionSupported} from '../speech/recognition';
 import {speakPhrase, stopSpeaking} from '../speech/synthesis';
+import {cardSeedsFromExercise} from '../storage/review';
 import type {LessonUnit, PronunciationComparison} from '../types/language';
 import {PronunciationDiffView} from './PronunciationDiffView';
 
@@ -26,6 +27,8 @@ interface LessonPlayerProps {
     targetText: string;
     reading: string;
     meaningPt: string;
+    acceptedVariants?: string[];
+    phoneticTip?: string;
     accuracy: number;
   }) => void;
   onCompleteLesson: (lessonId: string, earnedXp: number, avgAccuracy: number) => void;
@@ -116,7 +119,9 @@ export function LessonPlayer({
       language: lesson.language,
       targetText: currentExercise.targetText,
       reading: currentExercise.reading,
-      meaningPt: currentExercise.promptPt,
+      meaningPt: cardSeedsFromExercise(currentExercise, lesson.language)[0]?.meaningPt ?? currentExercise.promptPt,
+      acceptedVariants: currentExercise.acceptedVariants,
+      phoneticTip: currentExercise.phoneticTip,
       accuracy: result.accuracy,
     });
     if (result.passed) {
@@ -170,11 +175,13 @@ export function LessonPlayer({
     if (!currentExercise?.tokens) return;
     const joiner = lesson.language === 'fr' || lesson.language === 'ko' ? ' ' : '';
     const assembled = selectedTokens.map((i) => currentExercise.tokens![i]).join(joiner);
-    const result = comparePronunciation(assembled, currentExercise.targetText, lesson.language, [
-      selectedTokens.map((i) => currentExercise.tokens![i]).join(' '),
-    ]);
-    setBuildChecked(result.passed);
-    if (result.passed) {
+    // Montagem exige a ordem exata (ignorando pontuação e espaços).
+    const squash = (t: string) => normalizeText(t).replace(/\s+/g, '');
+    const passed = [currentExercise.targetText, ...(currentExercise.acceptedVariants ?? [])].some(
+      (candidate) => squash(candidate) === squash(assembled)
+    );
+    setBuildChecked(passed);
+    if (passed) {
       setStepCompleted(true);
       setSessionScores((prev) => [...prev, 100]);
       handlePlayAudio(false);
@@ -219,7 +226,7 @@ export function LessonPlayer({
             {lesson.title}
           </h2>
           <p className="text-sm text-[#475569] leading-relaxed">
-            Excelente consistência. Seu progresso, ofensiva e pontuação no ranking diário foram atualizados automaticamente.
+            Excelente consistência. Seu progresso e sua ofensiva foram atualizados, e as frases desta lição entraram na sua revisão espaçada.
           </p>
         </div>
 

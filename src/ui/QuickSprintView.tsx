@@ -163,7 +163,7 @@ export function QuickSprintView({
             Sprint de Reflexo Auditivo e Pronúncia
           </h2>
           <p className="text-sm text-[#475569] leading-relaxed">
-            Responda o máximo de desafios curtos em 60 segundos alternando fala e escuta. Sequências de acertos ativam multiplicadores de combo até 3x para acelerar sua subida no ranking diário.
+            Responda o máximo de desafios curtos em 60 segundos alternando fala e escuta. Sequências de acertos ativam multiplicadores de combo até 3x.
           </p>
         </div>
 

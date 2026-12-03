@@ -353,6 +353,7 @@ export interface RewardMilestone {
     bestSprintScore: number;
     dailyXp: number;
     dailyGoalXp: number;
+    reviewsDone: number;
   }) => boolean;
 }
 
@@ -407,64 +408,21 @@ export const REWARD_MILESTONES: RewardMilestone[] = [
     grantsShield: true,
     isUnlocked: (p) => p.streakDays >= 7,
   },
+  {
+    id: 'rw-reviews-50',
+    title: 'Memória em Construção',
+    description: 'Faça 50 revisões espaçadas. É a revisão que transforma frase vista em frase lembrada.',
+    requirementLabel: '50 revisões',
+    rewardXp: 40,
+    isUnlocked: (p) => p.reviewsDone >= 50,
+  },
+  {
+    id: 'rw-reviews-300',
+    title: 'Memória de Longo Prazo',
+    description: 'Chegue a 300 revisões espaçadas somando todos os idiomas.',
+    requirementLabel: '300 revisões',
+    rewardXp: 120,
+    grantsShield: true,
+    isUnlocked: (p) => p.reviewsDone >= 300,
+  },
 ];
-
-export interface LeaderboardEntry {
-  id: string;
-  name: string;
-  focusLanguage: string;
-  streakDays: number;
-  dailyXp: number;
-  isCurrentUser?: boolean;
-}
-
-export function getLeagueInfo(totalXp: number): {
-  leagueName: string;
-  nextLeagueName: string;
-  xpForNext: number;
-} {
-  if (totalXp >= 1200) {
-    return {leagueName: 'Liga Safira', nextLeagueName: 'Mestre Poliglota', xpForNext: 2000};
-  }
-  if (totalXp >= 600) {
-    return {leagueName: 'Liga Lótus', nextLeagueName: 'Liga Safira', xpForNext: 1200};
-  }
-  if (totalXp >= 250) {
-    return {leagueName: 'Liga Ouro', nextLeagueName: 'Liga Lótus', xpForNext: 600};
-  }
-  if (totalXp >= 100) {
-    return {leagueName: 'Liga Prata', nextLeagueName: 'Liga Ouro', xpForNext: 250};
-  }
-  return {leagueName: 'Liga Bronze', nextLeagueName: 'Liga Prata', xpForNext: 100};
-}
-
-export function getDailyLeaderboard(
-  userDailyXp: number,
-  userStreak: number,
-  displayName: string,
-  selectedLanguage: LanguageCode
-): LeaderboardEntry[] {
-  const daySeed = new Date().getDate();
-  const peers: LeaderboardEntry[] = [
-    {id: 'p1', name: 'Helena Duarte', focusLanguage: 'Francês · Japonês', streakDays: 14, dailyXp: 145 + (daySeed % 20)},
-    {id: 'p2', name: 'Mateus Sato', focusLanguage: 'Japonês', streakDays: 11, dailyXp: 118 + (daySeed % 15)},
-    {id: 'p3', name: 'Clara Monteiro', focusLanguage: 'Coreano · Francês', streakDays: 9, dailyXp: 92 + (daySeed % 12)},
-    {id: 'p4', name: 'Rafael Lin', focusLanguage: 'Mandarim', streakDays: 6, dailyXp: 68 + (daySeed % 10)},
-    {id: 'p5', name: 'Beatriz Laurent', focusLanguage: 'Francês', streakDays: 5, dailyXp: 46 + (daySeed % 8)},
-    {id: 'p6', name: 'Thiago Park', focusLanguage: 'Coreano', streakDays: 4, dailyXp: 30 + (daySeed % 6)},
-    {id: 'p7', name: 'Sofia Chen', focusLanguage: 'Mandarim · Japonês', streakDays: 2, dailyXp: 15 + (daySeed % 5)},
-    {
-      id: 'current-user',
-      name: displayName.trim() || 'Você',
-      focusLanguage: LANGUAGES[selectedLanguage].name,
-      streakDays: userStreak,
-      dailyXp: userDailyXp,
-      isCurrentUser: true,
-    },
-  ];
-
-  return peers.sort((a, b) => {
-    if (b.dailyXp !== a.dailyXp) return b.dailyXp - a.dailyXp;
-    return a.isCurrentUser ? -1 : 1;
-  });
-}

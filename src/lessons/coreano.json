@@ -97,5 +97,509 @@
         "phoneticTip": "Ligue as sílabas em '맛있어요' -> pronuncie 'ma-si-sseo-yo'."
       }
     ]
+  },
+  {
+    "id": "ko-a1-apresentacao",
+    "language": "ko",
+    "level": "iniciante",
+    "order": 3,
+    "title": "Apresentações",
+    "scenario": "Nome, nacionalidade e profissão",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a1-apresentacao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu sou a Maria.'",
+        "targetText": "저는 마리아예요",
+        "reading": "Jeoneun Maria-yeyo",
+        "meaningPt": "Eu sou a Maria.",
+        "acceptedVariants": ["jeoneun mariayeyo", "저는 마리아입니다"],
+        "phoneticTip": "Use '예요' depois de vogal e '이에요' depois de consoante. Troque pelo seu nome."
+      },
+      {
+        "id": "ko-a1-apresentacao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Sou brasileiro(a).'",
+        "targetText": "브라질 사람이에요",
+        "reading": "Beurajil saramieyo",
+        "meaningPt": "Sou brasileiro(a).",
+        "tokens": ["브라질", "사람이에요", "한국"],
+        "phoneticTip": "País + '사람' (saram, pessoa) = nacionalidade."
+      },
+      {
+        "id": "ko-a1-apresentacao-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha uma resposta adequada.",
+        "targetText": "무슨 일을 하세요",
+        "reading": "Museun ireul haseyo?",
+        "meaningPt": "O que você faz (de trabalho)?",
+        "phoneticTip": "'일' (il) = trabalho.",
+        "choices": [
+          {
+            "text": "회사원이에요.",
+            "reading": "Hoesawonieyo.",
+            "meaningPt": "Sou funcionário(a) de empresa.",
+            "isCorrect": true
+          },
+          {
+            "text": "서울에 살아요.",
+            "reading": "Seoure sarayo.",
+            "meaningPt": "Moro em Seul.",
+            "isCorrect": false
+          },
+          {
+            "text": "커피 주세요.",
+            "reading": "Keopi juseyo.",
+            "meaningPt": "Um café, por favor.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a1-apresentacao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Prazer em conhecer.'",
+        "targetText": "만나서 반가워요",
+        "reading": "Mannaseo bangawoyo",
+        "meaningPt": "Prazer em conhecer.",
+        "acceptedVariants": ["mannaseo bangawoyo"],
+        "phoneticTip": "Versão um pouco menos formal de '반갑습니다'."
+      }
+    ]
+  },
+  {
+    "id": "ko-a1-conveniencia",
+    "language": "ko",
+    "level": "iniciante",
+    "order": 4,
+    "title": "Loja de Conveniência",
+    "scenario": "Preços, sacola e pagamento",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a1-conveniencia-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Quanto custa isto?'",
+        "targetText": "이거 얼마예요",
+        "reading": "Igeo eolmayeyo?",
+        "meaningPt": "Quanto custa isto?",
+        "acceptedVariants": ["igeo eolmayeyo", "이거 얼마에요"],
+        "phoneticTip": "'얼마' (eolma) = quanto."
+      },
+      {
+        "id": "ko-a1-conveniencia-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Não preciso de sacola.'",
+        "targetText": "봉투 필요 없어요",
+        "reading": "Bongtu piryo eopseoyo",
+        "meaningPt": "Não preciso de sacola.",
+        "tokens": ["봉투", "필요", "없어요", "있어요"],
+        "phoneticTip": "'없어요' soa 'eop-sseo-yo'."
+      },
+      {
+        "id": "ko-a1-conveniencia-3",
+        "kind": "listen_choice",
+        "promptPt": "O caixa faz uma pergunta. Escolha a resposta.",
+        "targetText": "영수증 드릴까요",
+        "reading": "Yeongsujeung deurilkkayo?",
+        "meaningPt": "Quer o recibo?",
+        "phoneticTip": "'영수증' (yeongsujeung) = recibo.",
+        "choices": [
+          {
+            "text": "아니요, 괜찮아요.",
+            "reading": "Aniyo, gwaenchanayo.",
+            "meaningPt": "Não, tudo bem (não precisa).",
+            "isCorrect": true
+          },
+          {
+            "text": "삼천 원이에요.",
+            "reading": "Samcheon wonieyo.",
+            "meaningPt": "São 3.000 wons.",
+            "isCorrect": false
+          },
+          {
+            "text": "화장실이 어디예요?",
+            "reading": "Hwajangsiri eodiyeyo?",
+            "meaningPt": "Onde fica o banheiro?",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a1-conveniencia-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Vou pagar com cartão.'",
+        "targetText": "카드로 계산할게요",
+        "reading": "Kadeuro gyesanhalgeyo",
+        "meaningPt": "Vou pagar com cartão.",
+        "acceptedVariants": ["kadeuro gyesanhalgeyo"],
+        "phoneticTip": "'(으)로' indica o meio: '카드로' = com cartão."
+      }
+    ]
+  },
+  {
+    "id": "ko-a1-transporte",
+    "language": "ko",
+    "level": "iniciante",
+    "order": 5,
+    "title": "Metrô e Táxi em Seul",
+    "scenario": "Chegar ao destino e descer no lugar certo",
+    "durationMin": 4,
+    "xpReward": 40,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a1-transporte-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Até a estação Gangnam, por favor.'",
+        "targetText": "강남역까지 가 주세요",
+        "reading": "Gangnamyeok-kkaji ga juseyo",
+        "meaningPt": "Até a estação Gangnam, por favor.",
+        "acceptedVariants": ["gangnamyeokkkaji ga juseyo", "gangnamyeokkaji ga juseyo", "강남역까지 가주세요"],
+        "phoneticTip": "'까지' (kkaji) = até."
+      },
+      {
+        "id": "ko-a1-transporte-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Onde fica a estação de metrô?'",
+        "targetText": "지하철역이 어디예요",
+        "reading": "Jihacheollyeogi eodiyeyo?",
+        "meaningPt": "Onde fica a estação de metrô?",
+        "tokens": ["지하철역이", "어디예요", "언제"],
+        "phoneticTip": "'지하철' = metrô; '역' = estação."
+      },
+      {
+        "id": "ko-a1-transporte-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o aviso do metrô e escolha o sentido.",
+        "targetText": "이번 역은 시청역입니다",
+        "reading": "Ibeon yeogeun Sicheongyeogimnida",
+        "meaningPt": "Esta estação é Sicheong (Prefeitura).",
+        "phoneticTip": "'이번 역' = esta estação (a que está chegando).",
+        "choices": [
+          {
+            "text": "Esta estação é Sicheong (Prefeitura).",
+            "reading": "Sicheong-yeok",
+            "meaningPt": "Aviso correto.",
+            "isCorrect": true
+          },
+          {
+            "text": "O metrô está atrasado.",
+            "reading": "neujeoyo",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Faça baldeação aqui.",
+            "reading": "garatayo",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a1-transporte-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Pode me deixar aqui, por favor.'",
+        "targetText": "여기서 내려 주세요",
+        "reading": "Yeogiseo naeryeo juseyo",
+        "meaningPt": "Pode me deixar aqui, por favor.",
+        "acceptedVariants": ["yeogiseo naeryeo juseyo", "여기서 내려주세요"],
+        "phoneticTip": "Use no táxi para descer onde quiser."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-restaurante",
+    "language": "ko",
+    "level": "basico",
+    "order": 6,
+    "title": "Restaurante Coreano",
+    "scenario": "Cardápio, pedido e nível de pimenta",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a2-restaurante-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Pode me dar o cardápio, por favor?'",
+        "targetText": "여기 메뉴판 좀 주세요",
+        "reading": "Yeogi menyupan jom juseyo",
+        "meaningPt": "Pode me dar o cardápio, por favor?",
+        "acceptedVariants": ["yeogi menyupan jom juseyo"],
+        "phoneticTip": "'좀' (jom) suaviza o pedido."
+      },
+      {
+        "id": "ko-a2-restaurante-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Um bibimbap e água, por favor.'",
+        "targetText": "비빔밥 하나하고 물 주세요",
+        "reading": "Bibimbap hanahago mul juseyo",
+        "meaningPt": "Um bibimbap e água, por favor.",
+        "tokens": ["비빔밥", "하나하고", "물", "주세요", "둘"],
+        "phoneticTip": "'하고' (hago) = 'e' entre substantivos."
+      },
+      {
+        "id": "ko-a2-restaurante-3",
+        "kind": "listen_choice",
+        "promptPt": "A atendente faz uma pergunta. Escolha a resposta.",
+        "targetText": "맵게 해 드릴까요",
+        "reading": "Maepge hae deurilkkayo?",
+        "meaningPt": "Quer que eu faça apimentado?",
+        "phoneticTip": "'맵다' (maepda) = ser apimentado.",
+        "choices": [
+          {
+            "text": "아니요, 안 맵게 해 주세요.",
+            "reading": "Aniyo, an maepge hae juseyo.",
+            "meaningPt": "Não, sem pimenta, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "네, 두 명이에요.",
+            "reading": "Ne, du myeongieyo.",
+            "meaningPt": "Sim, somos duas pessoas.",
+            "isCorrect": false
+          },
+          {
+            "text": "지하철로 가요.",
+            "reading": "Jihacheollo gayo.",
+            "meaningPt": "Vou de metrô.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-restaurante-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Está muito gostoso!'",
+        "targetText": "정말 맛있어요",
+        "reading": "Jeongmal masisseoyo",
+        "meaningPt": "Está muito gostoso!",
+        "acceptedVariants": ["jeongmal masisseoyo", "진짜 맛있어요"],
+        "phoneticTip": "'맛있어요' soa 'ma-shi-sseo-yo'."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-rotina",
+    "language": "ko",
+    "level": "basico",
+    "order": 7,
+    "title": "Rotina e Fim de Semana",
+    "scenario": "Horários, passado e o tempo",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a2-rotina-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Eu normalmente acordo às sete.'",
+        "targetText": "저는 보통 일곱 시에 일어나요",
+        "reading": "Jeoneun botong ilgop sie ireonayo",
+        "meaningPt": "Eu normalmente acordo às sete.",
+        "acceptedVariants": ["jeoneun botong ilgop sie ireonayo"],
+        "phoneticTip": "Horas usam números nativos: 한 시, 두 시, 일곱 시."
+      },
+      {
+        "id": "ko-a2-rotina-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'No fim de semana encontro amigos.'",
+        "targetText": "주말에 친구를 만나요",
+        "reading": "Jumare chingureul mannayo",
+        "meaningPt": "No fim de semana encontro amigos.",
+        "tokens": ["주말에", "친구를", "만나요", "가요"],
+        "phoneticTip": "'에' marca o tempo; '를' marca o objeto."
+      },
+      {
+        "id": "ko-a2-rotina-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta e escolha a resposta que faz sentido.",
+        "targetText": "어제 뭐 했어요",
+        "reading": "Eoje mwo haesseoyo?",
+        "meaningPt": "O que você fez ontem?",
+        "phoneticTip": "'했어요' é o passado de '해요' (fazer).",
+        "choices": [
+          {
+            "text": "집에서 한국어를 공부했어요.",
+            "reading": "Jibeseo hangugeoreul gongbuhaesseoyo.",
+            "meaningPt": "Estudei coreano em casa.",
+            "isCorrect": true
+          },
+          {
+            "text": "내일 시간 있어요.",
+            "reading": "Naeil sigan isseoyo.",
+            "meaningPt": "Amanhã tenho tempo.",
+            "isCorrect": false
+          },
+          {
+            "text": "커피를 좋아해요.",
+            "reading": "Keopireul joahaeyo.",
+            "meaningPt": "Gosto de café.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-rotina-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'O tempo está ótimo hoje, né?'",
+        "targetText": "오늘 날씨가 정말 좋네요",
+        "reading": "Oneul nalssiga jeongmal jonneyo",
+        "meaningPt": "O tempo está ótimo hoje, né?",
+        "acceptedVariants": ["oneul nalssiga jeongmal jonneyo"],
+        "phoneticTip": "'좋네요' soa 'jon-ne-yo'."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-compras",
+    "language": "ko",
+    "level": "basico",
+    "order": 8,
+    "title": "Compras de Roupas",
+    "scenario": "Provar, pedir tamanho e negociar",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-a2-compras-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Posso experimentar isto?'",
+        "targetText": "이거 입어 봐도 돼요",
+        "reading": "Igeo ibeo bwado dwaeyo?",
+        "meaningPt": "Posso experimentar isto?",
+        "acceptedVariants": ["igeo ibeo bwado dwaeyo", "이거 입어봐도 돼요"],
+        "phoneticTip": "'~아/어도 돼요?' = posso ~?"
+      },
+      {
+        "id": "ko-a2-compras-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Tem um tamanho maior?'",
+        "targetText": "더 큰 사이즈 있어요",
+        "reading": "Deo keun saijeu isseoyo?",
+        "meaningPt": "Tem um tamanho maior?",
+        "tokens": ["더", "큰", "사이즈", "있어요", "작은"],
+        "phoneticTip": "'더' (deo) = mais; '큰' (keun) = grande."
+      },
+      {
+        "id": "ko-a2-compras-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a vendedora e escolha a informação certa.",
+        "targetText": "탈의실은 저쪽에 있어요",
+        "reading": "Taruisireun jeojjoge isseoyo",
+        "meaningPt": "O provador fica ali.",
+        "phoneticTip": "'탈의실' (taruisil) = provador.",
+        "choices": [
+          {
+            "text": "O provador fica ali.",
+            "reading": "taruisil · jeojjok",
+            "meaningPt": "Informação do áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "Hoje está tudo em promoção.",
+            "reading": "seil",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          },
+          {
+            "text": "Só aceitamos dinheiro.",
+            "reading": "hyeongeum",
+            "meaningPt": "Não foi dito.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a2-compras-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Pode me dar um desconto?'",
+        "targetText": "좀 깎아 주세요",
+        "reading": "Jom kkakka juseyo",
+        "meaningPt": "Pode me dar um desconto?",
+        "acceptedVariants": ["jom kkakka juseyo", "좀 깎아주세요"],
+        "phoneticTip": "Comum em mercados como Dongdaemun. 'ㄲ' é tenso, sem sopro."
+      }
+    ]
+  },
+  {
+    "id": "ko-b1-opiniao",
+    "language": "ko",
+    "level": "intermediario",
+    "order": 9,
+    "title": "Planos e Opiniões",
+    "scenario": "Interesses, desejos e pedir calma na conversa",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "ko-b1-opiniao-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Tenho muito interesse pela cultura coreana.'",
+        "targetText": "한국 문화에 관심이 많아요",
+        "reading": "Hanguk munhwae gwansimi manayo",
+        "meaningPt": "Tenho muito interesse pela cultura coreana.",
+        "acceptedVariants": ["hanguk munhwae gwansimi manayo"],
+        "phoneticTip": "Em '많아요' o 'ㅎ' quase desaparece: 'ma-na-yo'."
+      },
+      {
+        "id": "ko-b1-opiniao-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Quero ir à Coreia no ano que vem.'",
+        "targetText": "내년에 한국에 가고 싶어요",
+        "reading": "Naenyeone hanguge gago sipeoyo",
+        "meaningPt": "Quero ir à Coreia no ano que vem.",
+        "tokens": ["내년에", "한국에", "가고", "싶어요", "왔어요"],
+        "phoneticTip": "'~고 싶어요' = quero ~."
+      },
+      {
+        "id": "ko-b1-opiniao-3",
+        "kind": "listen_choice",
+        "promptPt": "Um amigo pede sua opinião. Escolha a resposta.",
+        "targetText": "어떻게 생각해요",
+        "reading": "Eotteoke saenggakhaeyo?",
+        "meaningPt": "O que você acha?",
+        "phoneticTip": "'생각하다' = pensar.",
+        "choices": [
+          {
+            "text": "좋은 생각인 것 같아요.",
+            "reading": "Joeun saenggagin geot gatayo.",
+            "meaningPt": "Acho que é uma boa ideia.",
+            "isCorrect": true
+          },
+          {
+            "text": "세 시에 만나요.",
+            "reading": "Se sie mannayo.",
+            "meaningPt": "Nos vemos às três.",
+            "isCorrect": false
+          },
+          {
+            "text": "지하철로 가요.",
+            "reading": "Jihacheollo gayo.",
+            "meaningPt": "Vou de metrô.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-b1-opiniao-4",
+        "kind": "speak",
+        "promptPt": "Diga: 'Poderia falar mais devagar, por favor?'",
+        "targetText": "천천히 말씀해 주시겠어요",
+        "reading": "Cheoncheonhi malsseumhae jusigesseoyo?",
+        "meaningPt": "Poderia falar mais devagar, por favor?",
+        "acceptedVariants": ["cheoncheonhi malsseumhae jusigesseoyo", "천천히 말해 주세요"],
+        "phoneticTip": "Forma bem educada, ideal com desconhecidos."
+      }
+    ]
   }
 ]

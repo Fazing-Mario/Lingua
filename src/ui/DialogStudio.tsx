@@ -29,6 +29,8 @@ interface DialogStudioProps {
     targetText: string;
     reading: string;
     meaningPt: string;
+    acceptedVariants?: string[];
+    phoneticTip?: string;
     accuracy: number;
   }) => void;
   onCompleteDialog: (dialogId: string, xp: number) => void;
@@ -179,6 +181,8 @@ export function DialogStudio({
       targetText: activeTurn.text,
       reading: activeTurn.reading,
       meaningPt: activeTurn.translationPt,
+      acceptedVariants: activeTurn.acceptedVariants,
+      phoneticTip: activeTurn.hintPt,
       accuracy: result.accuracy,
     });
 
