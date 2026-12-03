@@ -1,0 +1,220 @@
+[
+  {
+    "id": "dlg-fr-bistro",
+    "language": "fr",
+    "level": "iniciante",
+    "title": "Almoço em um Bistrô em Paris",
+    "location": "Le Marais, Paris",
+    "summaryPt": "Peça uma mesa, escolha o prato do dia e encerre pedindo a conta em francês.",
+    "xpReward": 55,
+    "sizeKb": 24,
+    "turns": [
+      {
+        "id": "t1",
+        "speaker": "partner",
+        "partnerName": "Camille (Garçonete)",
+        "text": "Bonjour ! Une table pour combien de personnes ?",
+        "reading": "bôn-jur! une ta-ble pur côm-bi-ãn dê per-sôn?",
+        "translationPt": "Bom dia! Uma mesa para quantas pessoas?"
+      },
+      {
+        "id": "t2",
+        "speaker": "user",
+        "text": "Bonjour, une table pour deux personnes s'il vous plaît",
+        "reading": "bôn-jur, une ta-ble pur dê per-sôn sil vu plé",
+        "translationPt": "Bom dia, uma mesa para duas pessoas, por favor.",
+        "acceptedVariants": ["Bonjour une table pour deux personnes s'il vous plait", "Une table pour deux s'il vous plait"],
+        "hintPt": "Comece com 'Bonjour' e termine sempre com 's'il vous plaît'."
+      },
+      {
+        "id": "t3",
+        "speaker": "partner",
+        "partnerName": "Camille (Garçonete)",
+        "text": "Parfait, suivez-moi. Qu'est-ce que vous souhaitez boire ?",
+        "reading": "par-fé, sui-vê moá. quês-quê vu su-ê-tê boár?",
+        "translationPt": "Perfeito, siga-me. O que você gostaria de beber?"
+      },
+      {
+        "id": "t4",
+        "speaker": "user",
+        "text": "Je voudrais une carafe d'eau et un café",
+        "reading": "jê vu-dré une ca-ra-fe dô ê ãn ca-fê",
+        "translationPt": "Eu gostaria de uma jarra de água e um café.",
+        "acceptedVariants": ["Je voudrais de l'eau et un cafe", "Un café et de l'eau s'il vous plaît"],
+        "hintPt": "Em Paris, 'une carafe d'eau' pede água filtrada gratuita da casa."
+      },
+      {
+        "id": "t5",
+        "speaker": "partner",
+        "partnerName": "Camille (Garçonete)",
+        "text": "Très bien, je vous apporte ça tout de suite.",
+        "reading": "tré bi-ãn, jê vu za-por-te sá tu dê su-i-te.",
+        "translationPt": "Muito bem, eu trago isso imediatamente."
+      },
+      {
+        "id": "t6",
+        "speaker": "user",
+        "text": "Merci beaucoup, c'est très gentil",
+        "reading": "mer-ci bô-cu, cé tré jãn-ti",
+        "translationPt": "Muito obrigado, é muita gentileza.",
+        "acceptedVariants": ["Merci beaucoup c'est tres gentil", "Merci beaucoup"],
+        "hintPt": "Em 'gentil', o 'l' final não é pronunciado."
+      }
+    ]
+  },
+  {
+    "id": "dlg-ja-ramen",
+    "language": "ja",
+    "level": "iniciante",
+    "title": "Casa de Chá e Ramen em Kyoto",
+    "location": "Gion, Kyoto",
+    "summaryPt": "Pratique entrar em um restaurante japonês, fazer o pedido e agradecer ao sair.",
+    "xpReward": 55,
+    "sizeKb": 25,
+    "turns": [
+      {
+        "id": "j1",
+        "speaker": "partner",
+        "partnerName": "Kenji (Atendente)",
+        "text": "いらっしゃいませ！ご注文はお決まりですか？",
+        "reading": "Irasshaimase! Go-chuumon wa okimari desu ka?",
+        "translationPt": "Bem-vindo! Já decidiu o seu pedido?"
+      },
+      {
+        "id": "j2",
+        "speaker": "user",
+        "text": "はい、ラーメンを一つお願いします",
+        "reading": "Hai, rāmen o hitotsu onegaishimasu",
+        "translationPt": "Sim, um ramen, por favor.",
+        "acceptedVariants": ["はいラーメンをひとつおねがいします", "hai ramen o hitotsu onegaishimasu"],
+        "hintPt": "'Hitotsu' significa 'uma unidade' ao pedir pratos no restaurante."
+      },
+      {
+        "id": "j3",
+        "speaker": "partner",
+        "partnerName": "Kenji (Atendente)",
+        "text": "かしこまりました。お飲み物はいかがですか？",
+        "reading": "Kashikomarimashita. Onomimono wa ikaga desu ka?",
+        "translationPt": "Certamente. Gostaria de alguma bebida?"
+      },
+      {
+        "id": "j4",
+        "speaker": "user",
+        "text": "冷たいお茶をください",
+        "reading": "Tsumetai ocha o kudasai",
+        "translationPt": "Um chá gelado, por favor.",
+        "acceptedVariants": ["つめたいおちゃをください", "tsumetai ocha o kudasai"],
+        "hintPt": "'Tsumetai' = gelado; 'ocha' = chá."
+      },
+      {
+        "id": "j5",
+        "speaker": "partner",
+        "partnerName": "Kenji (Atendente)",
+        "text": "お待たせしました。ごゆっくりどうぞ。",
+        "reading": "Omatase shimashita. Goyukkuri douzo.",
+        "translationPt": "Desculpe a espera. Aproveite com calma."
+      },
+      {
+        "id": "j6",
+        "speaker": "user",
+        "text": "いただきます、ありがとうございます",
+        "reading": "Itadakimasu, arigatou gozaimasu",
+        "translationPt": "Bom apetite (gratidão pela refeição), muito obrigado.",
+        "acceptedVariants": ["itadakimasu arigatou gozaimasu", "ありがとうございます"],
+        "hintPt": "Diga 'Itadakimasu' sempre antes de começar a comer no Japão."
+      }
+    ]
+  },
+  {
+    "id": "dlg-ko-cafe",
+    "language": "ko",
+    "level": "iniciante",
+    "title": "Cafeteria Artesanal em Seul",
+    "location": "Seongsu-dong, Seul",
+    "summaryPt": "Peça sua bebida favorita, informe que vai ficar no local e confirme o pagamento.",
+    "xpReward": 55,
+    "sizeKb": 23,
+    "turns": [
+      {
+        "id": "k1",
+        "speaker": "partner",
+        "partnerName": "Min-ji (Barista)",
+        "text": "어서 오세요! 무엇을 도와드릴까요?",
+        "reading": "Eoseo oseyo! Mueoseul dowadeurilkkayo?",
+        "translationPt": "Bem-vindo! Como posso ajudar você?"
+      },
+      {
+        "id": "k2",
+        "speaker": "user",
+        "text": "안녕하세요 아이스 라떼 한 잔 주세요",
+        "reading": "Annyeonghaseyo, aiseu ratte han jan juseyo",
+        "translationPt": "Olá, um latte gelado, por favor.",
+        "acceptedVariants": ["annyeonghaseyo aiseu ratte han jan juseyo", "아이스 라떼 한 잔 주세요"],
+        "hintPt": "Em coreano, 'latte' soa 'rat-te' com 't' suave e firme."
+      },
+      {
+        "id": "k3",
+        "speaker": "partner",
+        "partnerName": "Min-ji (Barista)",
+        "text": "네, 매장에서 드시고 가시나요?",
+        "reading": "Ne, maejang-eseo deusigo gasinayo?",
+        "translationPt": "Sim, vai consumir aqui na loja?"
+      },
+      {
+        "id": "k4",
+        "speaker": "user",
+        "text": "네 여기서 마실게요 감사합니다",
+        "reading": "Ne, yeogiseo masilgeyo, gamsahamnida",
+        "translationPt": "Sim, vou beber aqui, obrigado.",
+        "acceptedVariants": ["ne yeogiseo masilgeyo gamsahamnida", "네 여기서 마실게요"],
+        "hintPt": "Use '여기서' (yeogiseo = aqui) seguido de '마실게요' (vou beber)."
+      }
+    ]
+  },
+  {
+    "id": "dlg-zh-estacao",
+    "language": "zh",
+    "level": "iniciante",
+    "title": "Casa de Chá e Bilheteria em Xangai",
+    "location": "Xintiandi, Xangai",
+    "summaryPt": "Peça informações educadamente, pergunte o preço e agradeça usando os tons corretos.",
+    "xpReward": 55,
+    "sizeKb": 24,
+    "turns": [
+      {
+        "id": "z1",
+        "speaker": "partner",
+        "partnerName": "Mei (Atendente)",
+        "text": "你好！欢迎光临，请问您需要什么？",
+        "reading": "Nǐ hǎo! Huānyíng guānglín, qǐngwèn nín xūyào shénme?",
+        "translationPt": "Olá! Bem-vindo, com licença, do que você precisa?"
+      },
+      {
+        "id": "z2",
+        "speaker": "user",
+        "text": "你好，我要一杯热绿茶",
+        "reading": "Nǐ hǎo, wǒ yào yì bēi rè lǜchá",
+        "translationPt": "Olá, eu quero uma xícara de chá verde quente.",
+        "acceptedVariants": ["ni hao wo yao yi bei re lvcha", "ni hao wo yao yi bei re lucha", "我要一杯热绿茶"],
+        "hintPt": "Mantenha os lábios bem fechados e arredondados no 'ü' de 'lǜchá'."
+      },
+      {
+        "id": "z3",
+        "speaker": "partner",
+        "partnerName": "Mei (Atendente)",
+        "text": "好的，一共二十五块钱。",
+        "reading": "Hǎo de, yígòng èrshíwǔ kuài qián.",
+        "translationPt": "Certo, no total são 25 yuans."
+      },
+      {
+        "id": "z4",
+        "speaker": "user",
+        "text": "好的，谢谢你",
+        "reading": "Hǎo de, xièxie nǐ",
+        "translationPt": "Certo, obrigado.",
+        "acceptedVariants": ["hao de xiexie ni", "谢谢你"],
+        "hintPt": "A segunda sílaba de 'xièxie' tem tom neutro e curto."
+      }
+    ]
+  }
+]

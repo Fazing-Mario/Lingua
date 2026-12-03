@@ -1,0 +1,200 @@
+[
+  {
+    "id": "fr-a1-cafe",
+    "language": "fr",
+    "level": "iniciante",
+    "order": 1,
+    "title": "Primeiro Café em Paris",
+    "scenario": "Cumprimentos e pedidos educados na boulangerie",
+    "durationMin": 4,
+    "xpReward": 35,
+    "sizeKb": 28,
+    "exercises": [
+      {
+        "id": "fr-a1-cafe-1",
+        "kind": "speak",
+        "promptPt": "Cumprimente o atendente e peça um café expresso, por favor.",
+        "targetText": "Bonjour, un café s'il vous plaît",
+        "reading": "bôn-jur, ãn ca-fê sil vu plé",
+        "acceptedVariants": ["Bonjour un cafe s'il vous plait", "Bonjour un café s'il vous plaît"],
+        "phoneticTip": "O 'r' em 'bonjour' nasce suave na garganta e o 't' final de 'plaît' não é pronunciado."
+      },
+      {
+        "id": "fr-a1-cafe-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu gostaria de um croissant, por favor.'",
+        "targetText": "Je voudrais un croissant s'il vous plaît",
+        "reading": "jê vu-dré ãn croa-ssãn sil vu plé",
+        "tokens": ["Je", "voudrais", "un", "croissant", "s'il vous plaît", "merci"],
+        "phoneticTip": "Em 'voudrais', a terminação '-ais' soa aberta como 'é', sem pronunciar o 's'."
+      },
+      {
+        "id": "fr-a1-cafe-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a frase do garçom e escolha a resposta mais natural.",
+        "targetText": "Vous prenez autre chose ?",
+        "reading": "vu prê-nê ô-trê chô-ze?",
+        "phoneticTip": "A pergunta sobe suavemente a entonação na última sílaba ('chose').",
+        "choices": [
+          {
+            "text": "Non merci, l'addition s'il vous plaît.",
+            "reading": "nôn mer-ci, la-di-ci-ôn sil vu plé",
+            "meaningPt": "Não obrigado, a conta por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "Je m'appelle Lucas, enchanté.",
+            "reading": "jê ma-pel Lu-cá, ãn-chãn-tê",
+            "meaningPt": "Meu nome é Lucas, muito prazer.",
+            "isCorrect": false
+          },
+          {
+            "text": "La gare est à gauche.",
+            "reading": "la gar é tá gô-che",
+            "meaningPt": "A estação fica à esquerda.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a1-cafe-4",
+        "kind": "speak",
+        "promptPt": "Agradeça e deseje um bom dia ao sair do café.",
+        "targetText": "Merci beaucoup, bonne journée",
+        "reading": "mer-ci bô-cu, bôn jur-nê",
+        "acceptedVariants": ["Merci beaucoup bonne journee"],
+        "phoneticTip": "'Eau' em 'beaucoup' sempre soa como 'ô' fechado; o 'p' final é mudo."
+      }
+    ]
+  },
+  {
+    "id": "fr-a1-apresentacao",
+    "language": "fr",
+    "level": "iniciante",
+    "order": 2,
+    "title": "Apresentações com Naturalidade",
+    "scenario": "Dizer quem você é, de onde vem e perguntar sobre a outra pessoa",
+    "durationMin": 5,
+    "xpReward": 40,
+    "sizeKb": 31,
+    "exercises": [
+      {
+        "id": "fr-a1-apr-1",
+        "kind": "speak",
+        "promptPt": "Diga que você vem do Brasil e está aprendendo francês.",
+        "targetText": "Je viens du Brésil et j'apprends le français",
+        "reading": "jê vi-ãn du brê-zil ê ja-prãn lê frãn-cé",
+        "acceptedVariants": ["Je viens du Bresil et j'apprends le francais"],
+        "phoneticTip": "Faça a ligação natural em 'j'apprends' e não pronuncie o 'ds' final."
+      },
+      {
+        "id": "fr-a1-apr-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Prazer em conhecer você, tudo bem?'",
+        "targetText": "Enchanté de vous rencontrer, comment allez-vous",
+        "reading": "ãn-chãn-tê dê vu rãn-côn-trê, co-mãn ta-lê vu",
+        "tokens": ["Enchanté", "de", "vous", "rencontrer,", "comment", "allez-vous", "bonsoir"],
+        "phoneticTip": "Faça a liaison em 'comment allez-vous': o 't' liga com 'allez' (co-mãn ta-lê-vu)."
+      },
+      {
+        "id": "fr-a1-apr-3",
+        "kind": "speak",
+        "promptPt": "Peça educadamente para a pessoa falar um pouco mais devagar.",
+        "targetText": "Pouvez-vous parler plus lentement",
+        "reading": "pu-vê vu par-lê plu lãn-tê-mãn",
+        "acceptedVariants": ["Pouvez vous parler plus lentement"],
+        "phoneticTip": "O 'ou' em 'pouvez' soa como 'u' em português; o 'u' de 'plus' exige lábios arredondados."
+      }
+    ]
+  },
+  {
+    "id": "fr-a2-metro",
+    "language": "fr",
+    "level": "basico",
+    "order": 3,
+    "title": "Metrô e Direções em Lyon",
+    "scenario": "Comprar bilhetes, perguntar baldeações e localizar ruas",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 34,
+    "exercises": [
+      {
+        "id": "fr-a2-met-1",
+        "kind": "speak",
+        "promptPt": "Pergunte com licença onde fica a estação de metrô mais próxima.",
+        "targetText": "Excusez-moi, où est la station de métro",
+        "reading": "eks-cu-zê moá, u é la sta-ci-ôn dê mê-trô",
+        "acceptedVariants": ["Excusez moi ou est la station de metro"],
+        "phoneticTip": "O dígrafo 'oi' em 'moi' sempre soa como 'oá'."
+      },
+      {
+        "id": "fr-a2-met-2",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a orientação de um morador e identifique o caminho correto.",
+        "targetText": "Allez tout droit puis tournez à droite",
+        "reading": "a-lê tu droá pui tur-nê á droá-te",
+        "phoneticTip": "Note a diferença: 'droit' termina sem 't' sonoro, já 'droite' pronuncia o 't' suavemente.",
+        "choices": [
+          {
+            "text": "Siga em frente e depois vire à direita.",
+            "reading": "Allez tout droit → tournez à droite",
+            "meaningPt": "Direção correta indicada no áudio.",
+            "isCorrect": true
+          },
+          {
+            "text": "Volte duas quadras e pegue o ônibus.",
+            "reading": "Revenez en arrière",
+            "meaningPt": "Não corresponde ao áudio.",
+            "isCorrect": false
+          },
+          {
+            "text": "Vire à esquerda logo após a ponte.",
+            "reading": "Tournez à gauche",
+            "meaningPt": "Direção oposta ao áudio.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "fr-a2-met-3",
+        "kind": "speak",
+        "promptPt": "Diga que você precisa descer na próxima parada.",
+        "targetText": "Je dois descendre au prochain arrêt",
+        "reading": "jê doá dê-ssãn-drê ô prô-chãn na-ré",
+        "acceptedVariants": ["Je dois descendre au prochain arret"],
+        "phoneticTip": "A ligação sonora 'prochain arrêt' soa quase junta: 'prô-chãn na-ré'."
+      }
+    ]
+  },
+  {
+    "id": "fr-b1-opiniao",
+    "language": "fr",
+    "level": "intermediario",
+    "order": 4,
+    "title": "Conversa Cultural e Opiniões",
+    "scenario": "Expressar preferências sobre cinema, viagens e trabalho",
+    "durationMin": 6,
+    "xpReward": 65,
+    "sizeKb": 36,
+    "exercises": [
+      {
+        "id": "fr-b1-op-1",
+        "kind": "speak",
+        "promptPt": "Diga que, na sua opinião, aprender línguas abre novas perspectivas.",
+        "targetText": "À mon avis, apprendre des langues ouvre l'esprit",
+        "reading": "á môn na-vi, a-prãn-drê dê lãn-gu u-vrê les-pri",
+        "acceptedVariants": ["A mon avis apprendre des langues ouvre l'esprit"],
+        "phoneticTip": "Faça a liaison em 'mon avis' (môn na-vi) e mantenha 'l'esprit' fluido sem pausar."
+      },
+      {
+        "id": "fr-b1-op-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu prefiro viajar de trem porque é mais calmo.'",
+        "targetText": "Je préfère voyager en train parce que c'est plus calme",
+        "reading": "jê prê-fér voa-ia-jê ãn trãn par-cê quê cé plu cal-me",
+        "tokens": ["Je", "préfère", "voyager", "en train", "parce que", "c'est", "plus calme", "demain"],
+        "phoneticTip": "Em 'parce que', o 'e' do meio quase desaparece na fala cotidiana ('par-s-quê')."
+      }
+    ]
+  }
+]

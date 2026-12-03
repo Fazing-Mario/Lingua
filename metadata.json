@@ -1,0 +1,6 @@
+{
+  "name": "Parle & Ori",
+  "description": "App gamificado para aprender francês, japonês, coreano e mandarim com reconhecimento de voz, tutor de IA em tempo real, ranking diário, acesso offline e lembretes inteligentes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

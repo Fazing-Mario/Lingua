@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ko-a1-seul",
+    "language": "ko",
+    "level": "iniciante",
+    "order": 1,
+    "title": "Chegada em Seul",
+    "scenario": "Cumprimentos formais, agradecimentos e apresentações",
+    "durationMin": 4,
+    "xpReward": 35,
+    "sizeKb": 28,
+    "exercises": [
+      {
+        "id": "ko-a1-seu-1",
+        "kind": "speak",
+        "promptPt": "Cumprimente alguém e diga prazer em conhecer.",
+        "targetText": "안녕하세요 만나서 반갑습니다",
+        "reading": "Annyeonghaseyo, mannaseo bangapseumnida",
+        "acceptedVariants": ["annyeonghaseyo mannaseo bangapseumnida", "안녕하세요, 만나서 반갑습니다"],
+        "phoneticTip": "Em '반갑습니다', o 'ㅂ' antes de 'ㄴ' soa como 'm': 'ban-gap-seum-ni-da'."
+      },
+      {
+        "id": "ko-a1-seu-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Um café americano gelado, por favor.'",
+        "targetText": "아이스 아메리카노 한 잔 주세요",
+        "reading": "Aiseu amerikano han jan juseyo",
+        "tokens": ["아이스", "아메리카노", "한 잔", "주세요", "감사합니다"],
+        "phoneticTip": "'한 잔' significa 'um copo/xícara' e vem logo antes de '주세요' (por favor, dê-me)."
+      },
+      {
+        "id": "ko-a1-seu-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a pergunta na cafeteria em Hongdae e responda.",
+        "targetText": "매장에서 드시고 가시나요",
+        "reading": "Maejang-eseo deusigo gasinayo?",
+        "phoneticTip": "Pergunta padrão em cafeterias coreanas: 'Vai consumir aqui no local?'",
+        "choices": [
+          {
+            "text": "네, 여기서 마실게요.",
+            "reading": "Ne, yeogiseo masilgeyo.",
+            "meaningPt": "Sim, vou beber aqui.",
+            "isCorrect": true
+          },
+          {
+            "text": "지금 몇 시예요?",
+            "reading": "Jigeum myeot siyeyo?",
+            "meaningPt": "Que horas são agora?",
+            "isCorrect": false
+          },
+          {
+            "text": "저는 학생이에요.",
+            "reading": "Jeoneun haksaeng-ieyo.",
+            "meaningPt": "Eu sou estudante.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ko-a1-seu-4",
+        "kind": "speak",
+        "promptPt": "Agradeça educadamente: 'Muito obrigado.'",
+        "targetText": "정말 감사합니다",
+        "reading": "Jeongmal gamsahamnida",
+        "acceptedVariants": ["jeongmal gamsahamnida", "감사합니다"],
+        "phoneticTip": "'감사합니다' soa como 'gam-sa-ham-ni-da', com o final suave e estável."
+      }
+    ]
+  },
+  {
+    "id": "ko-a2-mercado",
+    "language": "ko",
+    "level": "basico",
+    "order": 2,
+    "title": "Mercado de Comida em Myeongdong",
+    "scenario": "Perguntar preços, elogiar pratos e pedir recomendações",
+    "durationMin": 5,
+    "xpReward": 48,
+    "sizeKb": 31,
+    "exercises": [
+      {
+        "id": "ko-a2-mer-1",
+        "kind": "speak",
+        "promptPt": "Pergunte quanto custa este item.",
+        "targetText": "이거 얼마예요",
+        "reading": "Igeo eolmayeyo?",
+        "acceptedVariants": ["igeo eolmayeyo", "이것 얼마예요"],
+        "phoneticTip": "O 'eo' (ㅓ) é uma vogal aberta parecida com 'ó' relaxado, sem arredondar os lábios."
+      },
+      {
+        "id": "ko-a2-mer-2",
+        "kind": "speak",
+        "promptPt": "Diga que a comida coreana é muito gostosa.",
+        "targetText": "한국 음식이 정말 맛있어요",
+        "reading": "Hanguk eumsig-i jeongmal masisseoyo",
+        "acceptedVariants": ["hanguk eumsigi jeongmal masisseoyo"],
+        "phoneticTip": "Ligue as sílabas em '맛있어요' -> pronuncie 'ma-si-sseo-yo'."
+      }
+    ]
+  }
+]

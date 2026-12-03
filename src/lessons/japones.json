@@ -1,0 +1,141 @@
+[
+  {
+    "id": "ja-a1-saudacoes",
+    "language": "ja",
+    "level": "iniciante",
+    "order": 1,
+    "title": "Etiqueta e Cumprimentos em Tóquio",
+    "scenario": "Saudações corteses ao entrar em lojas e conhecer pessoas",
+    "durationMin": 4,
+    "xpReward": 35,
+    "sizeKb": 29,
+    "exercises": [
+      {
+        "id": "ja-a1-sau-1",
+        "kind": "speak",
+        "promptPt": "Apresente-se com cortesia: 'Prazer em conhecer, muito obrigado pela atenção.'",
+        "targetText": "はじめまして、よろしくお願いします",
+        "reading": "Hajimemashite, yoroshiku onegaishimasu",
+        "acceptedVariants": ["初めましてよろしくお願いします", "hajimemashite yoroshiku onegaishimasu"],
+        "phoneticTip": "O 'u' em 'masu' é quase sussurrado no japonês natural (onegaishimas)."
+      },
+      {
+        "id": "ja-a1-sau-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Com licença, eu gostaria de pedir um chá verde.'",
+        "targetText": "すみません、お茶をください",
+        "reading": "Sumimasen, ocha o kudasai",
+        "tokens": ["すみません、", "お茶", "を", "ください", "ありがとう"],
+        "phoneticTip": "A partícula を é escrita como 'wo', mas pronunciada simplesmente como 'o'."
+      },
+      {
+        "id": "ja-a1-sau-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça o atendente em Kyoto e escolha a resposta adequada.",
+        "targetText": "いらっしゃいませ、何名様ですか",
+        "reading": "Irasshaimase, nanmeisama desu ka?",
+        "phoneticTip": "'Nanmeisama' pergunta educadamente para quantas pessoas é a mesa.",
+        "choices": [
+          {
+            "text": "二人です、お願いします。",
+            "reading": "Futari desu, onegaishimasu.",
+            "meaningPt": "Somos duas pessoas, por favor.",
+            "isCorrect": true
+          },
+          {
+            "text": "おやすみなさい。",
+            "reading": "Oyasuminasai.",
+            "meaningPt": "Boa noite (ao ir dormir).",
+            "isCorrect": false
+          },
+          {
+            "text": "駅はどこですか。",
+            "reading": "Eki wa doko desu ka?",
+            "meaningPt": "Onde fica a estação?",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "ja-a1-sau-4",
+        "kind": "speak",
+        "promptPt": "Agradeça educadamente pela ajuda.",
+        "targetText": "ありがとうございます",
+        "reading": "Arigatou gozaimasu",
+        "acceptedVariants": ["arigatou gozaimasu", "arigato gozaimasu"],
+        "phoneticTip": "Prolongue levemente o 'o' em 'arigatou' (a-ri-ga-tôo) para manter o ritmo certo."
+      }
+    ]
+  },
+  {
+    "id": "ja-a1-izakaya",
+    "language": "ja",
+    "level": "iniciante",
+    "order": 2,
+    "title": "Pedindo Ramen e Chá",
+    "scenario": "Fazer pedidos em restaurantes e pedir a conta",
+    "durationMin": 5,
+    "xpReward": 45,
+    "sizeKb": 32,
+    "exercises": [
+      {
+        "id": "ja-a1-iza-1",
+        "kind": "speak",
+        "promptPt": "Diga: 'Um ramen e uma água, por favor.'",
+        "targetText": "ラーメンと水をください",
+        "reading": "Rāmen to mizu o kudasai",
+        "acceptedVariants": ["ラーメンとみずをください", "ramen to mizu o kudasai"],
+        "phoneticTip": "A vogal longa em 'Rāmen' dura dois tempos curtos ('raa-men')."
+      },
+      {
+        "id": "ja-a1-iza-2",
+        "kind": "speak",
+        "promptPt": "Elogie a comida: 'Está muito delicioso!'",
+        "targetText": "とてもおいしいです",
+        "reading": "Totemo oishii desu",
+        "acceptedVariants": ["とても美味しいです", "totemo oishii desu"],
+        "phoneticTip": "Mantenha os dois 'i' finais em 'oishii' audíveis antes de 'desu'."
+      },
+      {
+        "id": "ja-a1-iza-3",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'A conta, por favor.'",
+        "targetText": "お会計をお願いします",
+        "reading": "Okaikei o onegaishimasu",
+        "tokens": ["お会計", "を", "お願いします", "すみません"],
+        "phoneticTip": "'Okaikei' é a forma polida padrão para pedir a conta em qualquer restaurante."
+      }
+    ]
+  },
+  {
+    "id": "ja-a2-shinkansen",
+    "language": "ja",
+    "level": "basico",
+    "order": 3,
+    "title": "Estação e Trem-Bala",
+    "scenario": "Confirmar plataformas, horários e destinos",
+    "durationMin": 5,
+    "xpReward": 55,
+    "sizeKb": 33,
+    "exercises": [
+      {
+        "id": "ja-a2-shi-1",
+        "kind": "speak",
+        "promptPt": "Pergunte onde fica a plataforma do trem para Kyoto.",
+        "targetText": "京都行きのホームはどこですか",
+        "reading": "Kyōto-iki no hōmu wa doko desu ka",
+        "acceptedVariants": ["きょうといきのホームはどこですか", "kyoto iki no homu wa doko desu ka"],
+        "phoneticTip": "Suba levemente a entonação na partícula 'ka' para sinalizar pergunta."
+      },
+      {
+        "id": "ja-a2-shi-2",
+        "kind": "speak",
+        "promptPt": "Diga que você está estudando japonês todos os dias.",
+        "targetText": "毎日日本語を勉強しています",
+        "reading": "Mainichi nihongo o benkyou shite imasu",
+        "acceptedVariants": ["まいにちにほんごをべんきょうしています", "mainichi nihongo o benkyou shite imasu"],
+        "phoneticTip": "O ritmo do japonês é silábico regular: evite acentuar forte demais uma única sílaba."
+      }
+    ]
+  }
+]

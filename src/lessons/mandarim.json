@@ -1,0 +1,101 @@
+[
+  {
+    "id": "zh-a1-tons",
+    "language": "zh",
+    "level": "iniciante",
+    "order": 1,
+    "title": "Saudações e Tons em Xangai",
+    "scenario": "Cumprimentos essenciais, chá e apresentações com foco nos 4 tons",
+    "durationMin": 4,
+    "xpReward": 35,
+    "sizeKb": 29,
+    "exercises": [
+      {
+        "id": "zh-a1-ton-1",
+        "kind": "speak",
+        "promptPt": "Cumprimente alguém e diga 'Muito prazer em conhecer você.'",
+        "targetText": "你好，很高兴认识你",
+        "reading": "Nǐ hǎo, hěn gāoxìng rènshi nǐ",
+        "acceptedVariants": ["ni hao hen gaoxing renshi ni", "你好很高兴认识你"],
+        "phoneticTip": "Em 'nǐ hǎo', dois terceiros tons seguidos fazem o primeiro subir como 2º tom ('ní hǎo')."
+      },
+      {
+        "id": "zh-a1-ton-2",
+        "kind": "build",
+        "promptPt": "Monte a frase: 'Eu quero uma xícara de chá quente, obrigado.'",
+        "targetText": "我要一杯热茶谢谢",
+        "reading": "Wǒ yào yì bēi rè chá, xièxie",
+        "tokens": ["我要", "一杯", "热茶", "谢谢", "再见"],
+        "phoneticTip": "'bēi' tem 1º tom alto e reto; 'chá' sobe firme no 2º tom."
+      },
+      {
+        "id": "zh-a1-ton-3",
+        "kind": "listen_choice",
+        "promptPt": "Ouça a frase do atendente e selecione a resposta certa.",
+        "targetText": "请问您要喝点什么",
+        "reading": "Qǐngwèn nín yào hē diǎn shénme?",
+        "phoneticTip": "'Qǐngwèn' significa 'com licença, posso perguntar?' e abre pedidos educados.",
+        "choices": [
+          {
+            "text": "我要一杯绿茶，谢谢。",
+            "reading": "Wǒ yào yì bēi lǜchá, xièxie.",
+            "meaningPt": "Eu quero um chá verde, obrigado.",
+            "isCorrect": true
+          },
+          {
+            "text": "明天见。",
+            "reading": "Míngtiān jiàn.",
+            "meaningPt": "Até amanhã.",
+            "isCorrect": false
+          },
+          {
+            "text": "今天天气很好。",
+            "reading": "Jīntiān tiānqì hěn hǎo.",
+            "meaningPt": "O tempo está muito bom hoje.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "zh-a1-ton-4",
+        "kind": "speak",
+        "promptPt": "Pergunte educadamente quanto custa.",
+        "targetText": "请问这个多少钱",
+        "reading": "Qǐngwèn zhège duōshao qián",
+        "acceptedVariants": ["qingwen zhege duoshao qian"],
+        "phoneticTip": "'q' em 'qǐng' e 'qián' tem um sopro de ar nítido (parecido com 'tch' bem leve)."
+      }
+    ]
+  },
+  {
+    "id": "zh-a2-viagem",
+    "language": "zh",
+    "level": "basico",
+    "order": 2,
+    "title": "Explorando o Metrô e Restaurantes",
+    "scenario": "Pedir indicações e confirmar pratos sem pimenta",
+    "durationMin": 5,
+    "xpReward": 50,
+    "sizeKb": 31,
+    "exercises": [
+      {
+        "id": "zh-a2-via-1",
+        "kind": "speak",
+        "promptPt": "Diga que você está aprendendo mandarim há pouco tempo.",
+        "targetText": "我正在学中文",
+        "reading": "Wǒ zhèngzài xué Zhōngwén",
+        "acceptedVariants": ["wo zhengzai xue zhongwen"],
+        "phoneticTip": "Em 'zhèngzài', desça ambos os 4ºs tons com firmeza e clareza."
+      },
+      {
+        "id": "zh-a2-via-2",
+        "kind": "speak",
+        "promptPt": "Peça para falar um pouco mais devagar, por favor.",
+        "targetText": "请说慢一点",
+        "reading": "Qǐng shuō màn yìdiǎn",
+        "acceptedVariants": ["qing shuo man yidian"],
+        "phoneticTip": "'màn' é 4º tom descendente; 'yìdiǎn' suaviza o pedido ('um pouquinho')."
+      }
+    ]
+  }
+]
